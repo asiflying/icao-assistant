@@ -1,0 +1,62 @@
+name: icao_assistant
+description: "阿思ICAO助手 - 航空英语听写练习应用"
+publish_to: 'none'
+
+version: 1.1.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 状态管理
+  flutter_riverpod: ^2.5.1
+
+  # 声明式路由
+  go_router: ^14.2.0
+
+  # 音频播放引擎（Android 底层使用 ExoPlayer/Media3，原生支持 Opus）
+  just_audio: ^0.9.39
+
+  # 轻量级持久化（主题/播放模式/倍速/播放位置）
+  shared_preferences: ^2.3.0
+
+  # Android 12+ 动态取色
+  dynamic_color: ^1.7.0
+
+  # Cupertino Icons
+  cupertino_icons: ^1.0.8
+
+  # === v3 新增 ===
+
+  # HTTP 客户端（API 请求 + APK 下载）
+  dio: ^5.7.0
+
+  # 获取应用版本号
+  package_info_plus: ^8.0.2
+
+  # 打开网盘链接（手动更新）
+  url_launcher: ^6.3.1
+
+  # 获取文件存储路径
+  path_provider: ^2.1.4
+
+  # 触发 APK 安装
+  open_filex: ^4.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Flutter 官方代码规范
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  # 资源声明
+  assets:
+    - assets/data/
+    - assets/audio/

@@ -1,0 +1,184 @@
+%% 阿思ICAO助手 - 时序图
+%% 生成者：架构师高见远（Gao）
+%% 包含6个关键流程的时序图
+
+%% ========== 流程1：应用初始化 ==========
+sequenceDiagram
+    participant User
+    participant main as main.dart
+    participant PS as ProviderScope
+    participant TN as ThemeNotifier
+    participant SN as SettingsNotifier
+    participant SLN as SentenceListNotifier
+    participant SR as SentenceRepository
+
+    User->>main: 启动应用
+    main->>PS: 初始化 ProviderScope
+    main->>TN: 触发 build()
+    TN->>TN: 从 SharedPreferences 读取 themeMode
+    TN-->>TN: 默认 system 模式
+    main->>SN: 触发 build()
+    SN->>SN: 从 SharedPreferences 读取 playMode + speed
+    SN-->>SN: 默认 autoNext + 1.0x
+    main->>SLN: 触发 build()
+    SLN->>SLN: loadData()
+    SLN->>SR: loadSentences()
+    SR->>SR: rootBundle.loadString('assets/data/sentences.json')
+    SR->>SR: json.decode + 解析为 List<Sentence>
+    SR-->>SLN: 721 条 Sentence 对象
+    SLN->>SLN: 按 blueBookOrder 排序（默认）
+    main->>main: 构建 MaterialApp，绑定 theme + router
+    main-->>User: 显示听音频列表界面
+
+%% ========== 流程2：播放列表加载与排序切换 ==========
+sequenceDiagram
+    participant User
+    participant ALP as AudioListPage
+    participant SLN as SentenceListNotifier
+    participant SR as SentenceRepository
+
+    User->>ALP: 切换到"听音频"Tab
+    ALP->>SLN: ref.watch(sentenceListProvider)
+    Note over SLN: 如果数据已加载，直接返回缓存
+    SLN-->>ALP: SentenceListState(sentences, sortMode=blueBook, isLoading=false)
+    ALP->>ALP: 渲染排序选择器 + ListView.builder
+    Note over ALP: ListView.builder 懒加载，仅渲染可见项
+    ALP-->>User: 显示721条句子列表（按小蓝本顺序）
+
+    User->>ALP: 点击"按等级排序"
+    ALP->>SLN: ref.read().setSortMode(SortMode.level)
+    SLN->>SLN: 按 levelOrder 升序重新排序
+    SLN-->>ALP: SentenceListState(sortMode=level, sortedSentences=[...])
+    ALP-->>User: 列表重新渲染（按等级顺序）
+
+%% ========== 流程3：音频播放流程（进入详情页 → 播放 → 暂停） ==========
+sequenceDiagram
+    participant User
+    participant ALP as AudioListPage
+    participant AR as AppRouter
+    participant ADP as AudioDetailPage
+    participant APN as AudioPlayerNotifier
+    participant SN as SettingsNotifier
+    participant AP as AudioPlayer(ExoPlayer)
+
+    User->>ALP: 点击列表中某个句子
+    ALP->>AR: context.go('/detail/$index')
+    AR->>ADP: 构建 AudioDetailPage(index: index)
+    Note over AR: detail 路由在 ShellRoute 之外，底部导航栏自动隐藏
+
+    User->>ADP: 点击播放按钮
+    ADP->>APN: ref.read().playIndex(index)
+    
+    APN->>SN: ref.watch(settingsProvider).speed
+    SN-->>APN: speed = 1.0
+    
+    APN->>APN: 获取 sortedSentences[index]
+    APN->>APN: 获取 sentence.audioAssetPath
+    APN->>AP: setAsset('assets/audio/001.opus')
+    APN->>AP: setSpeed(1.0)
+    APN->>AP: play()
+    
+    AP-->>APN: positionStream 发送进度更新
+    APN-->>ADP: AudioPlayerState(isPlaying=true, currentSentence=...)
+    ADP-->>User: 显示暂停图标 + 英文/中文文本 + 进度
+
+    User->>ADP: 点击暂停按钮
+    ADP->>APN: ref.read().togglePlayPause()
+    APN->>AP: pause()
+    APN-->>ADP: AudioPlayerState(isPlaying=false)
+    ADP-->>User: 显示播放图标
+
+%% ========== 流程4：上一句/下一句导航 ==========
+sequenceDiagram
+    participant User
+    participant ADP as AudioDetailPage
+    participant APN as AudioPlayerNotifier
+    participant SLN as SentenceListNotifier
+    participant AP as AudioPlayer(ExoPlayer)
+
+    User->>ADP: 点击"下一句"
+    ADP->>APN: ref.read().playNext()
+    
+    APN->>SLN: 获取当前排序列表
+    SLN-->>APN: sortedSentences (721条)
+    
+    APN->>APN: nextIndex = currentIndex + 1
+    alt nextIndex < sortedSentences.length
+        APN->>APN: 获取 sortedSentences[nextIndex]
+        APN->>AP: setAsset(nextSentence.audioAssetPath)
+        APN->>AP: play()
+        APN-->>ADP: AudioPlayerState(currentIndex=nextIndex, currentSentence=nextSentence)
+        ADP-->>User: 更新英文/中文文本 + 播放状态
+    else nextIndex >= length (已到最后一句)
+        APN->>APN: 保持当前状态不变
+        APN-->>ADP: 状态不变
+    end
+
+    User->>ADP: 点击"上一句"
+    ADP->>APN: ref.read().playPrevious()
+    APN->>APN: prevIndex = currentIndex - 1
+    alt prevIndex >= 0
+        APN->>AP: setAsset(prevSentence.audioAssetPath)
+        APN->>AP: play()
+        APN-->>ADP: AudioPlayerState(currentIndex=prevIndex)
+    else prevIndex < 0 (已是第一句)
+        APN->>APN: 保持当前状态不变
+    end
+
+%% ========== 流程5：音频播放完成 → 播放模式处理 ==========
+sequenceDiagram
+    participant AP as AudioPlayer(ExoPlayer)
+    participant APN as AudioPlayerNotifier
+    participant SN as SettingsNotifier
+    participant ADP as AudioDetailPage
+
+    AP->>APN: processingStateStream 发送 completed
+    APN->>SN: ref.read(settingsProvider).playMode
+    SN-->>APN: playMode
+
+    alt playMode == autoNext (自动播放下一句)
+        APN->>APN: playNext()
+        APN->>AP: setAsset(nextAudioPath)
+        APN->>AP: play()
+        APN-->>ADP: 更新 currentSentence + isPlaying=true
+    else playMode == loopCurrent (连续循环播放)
+        APN->>AP: seek(Duration.zero)
+        APN->>AP: play()
+        Note over AP: 从头重新播放当前音频
+    else playMode == pauseAfter (播放完自动暂停)
+        APN->>AP: stop()
+        APN->>APN: state = isPlaying(false)
+        APN-->>ADP: 显示播放按钮（已暂停）
+    end
+
+%% ========== 流程6：设置变更 → 影响播放器 ==========
+sequenceDiagram
+    participant User
+    participant SP as SettingsPage
+    participant SN as SettingsNotifier
+    participant SPref as SharedPreferences
+    participant APN as AudioPlayerNotifier
+    participant AP as AudioPlayer(ExoPlayer)
+    participant TN as ThemeNotifier
+
+    User->>SP: 选择倍速 1.5x
+    SP->>SN: ref.read().setSpeed(1.5)
+    SN->>SPref: 保存 speed=1.5
+    SN-->>SN: state = SettingsState(speed=1.5)
+    
+    Note over APN: 监听 settingsProvider 变化
+    APN->>APN: 检测到 speed 变更
+    APN->>AP: setSpeed(1.5)
+    Note over AP: 实时生效，当前播放立即调整倍速
+
+    User->>SP: 选择播放模式 = 连续循环
+    SP->>SN: ref.read().setPlayMode(PlayMode.loopCurrent)
+    SN->>SPref: 保存 playMode=loopCurrent
+    SN-->>APN: playMode 变更通知
+    Note over APN: 下次音频完成时将循环播放
+
+    User->>SP: 选择主题 = 深色模式
+    SP->>TN: ref.read().setMode(ThemeModePreference.dark)
+    TN->>SPref: 保存 themeMode=dark
+    TN-->>TN: state = ThemeModePreference.dark
+    Note over SP: MaterialApp 监听 themeProvider，重建为 darkTheme

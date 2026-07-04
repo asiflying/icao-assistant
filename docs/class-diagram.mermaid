@@ -1,0 +1,168 @@
+%% 阿思ICAO助手 - 类图
+%% 生成者：架构师高见远（Gao）
+
+classDiagram
+    class Sentence {
+        +int blueBookOrder
+        +int levelOrder
+        +int level
+        +String englishText
+        +String chineseText
+        +String audioAssetPath
+        +String levelLabel
+        +fromJson(Map~String,dynamic~ json) Sentence
+    }
+
+    class SortMode {
+        <<enumeration>>
+        blueBook
+        level
+        +String label
+    }
+
+    class PlayMode {
+        <<enumeration>>
+        autoNext
+        loopCurrent
+        pauseAfter
+        +String label
+    }
+
+    class ThemeModePreference {
+        <<enumeration>>
+        system
+        light
+        dark
+        +toThemeMode() ThemeMode
+    }
+
+    class SentenceRepository {
+        +loadSentences() Future~List~Sentence~~
+        -_parseJson(String jsonStr) List~Sentence~
+    }
+
+    class AudioPathUtil {
+        +getAudioPath(int blueBookOrder) String
+    }
+
+    class SentenceListState {
+        +List~Sentence~ sentences
+        +SortMode sortMode
+        +List~Sentence~ sortedSentences
+        +bool isLoading
+        +String? errorMessage
+    }
+
+    class SentenceListNotifier {
+        -SentenceRepository _repository
+        +loadData() Future~void~
+        +setSortMode(SortMode mode) void
+        -_sortSentences() List~Sentence~
+    }
+
+    class AudioPlayerState {
+        +int? currentIndex
+        +bool isPlaying
+        +Duration position
+        +Duration duration
+        +Sentence? currentSentence
+        +bool isLoading
+    }
+
+    class AudioPlayerNotifier {
+        -AudioPlayer _player
+        +playIndex(int index) Future~void~
+        +togglePlayPause() Future~void~
+        +playNext() Future~void~
+        +playPrevious() Future~void~
+        +seekTo(Duration position) Future~void~
+        -_onAudioComplete() void
+        -_applySpeed(double speed) void
+        -_loadAsset(String path) Future~void~
+    }
+
+    class SettingsState {
+        +PlayMode playMode
+        +double speed
+    }
+
+    class SettingsNotifier {
+        +setPlayMode(PlayMode mode) Future~void~
+        +setSpeed(double speed) Future~void~
+        -_loadSettings() Future~void~
+        -_saveSettings() Future~void~
+    }
+
+    class ThemeNotifier {
+        +ThemeModePreference mode
+        +setMode(ThemeModePreference mode) Future~void~
+        -_loadMode() Future~void~
+        -_saveMode() Future~void~
+    }
+
+    class AppRouter {
+        +GoRouter config
+        -_buildRoutes() List~RouteBase~
+    }
+
+    class AppTheme {
+        +ThemeData lightTheme
+        +ThemeData darkTheme
+    }
+
+    class AppConstants {
+        +String sentencesJsonPath
+        +String audioAssetsDir
+        +List~double~ availableSpeeds
+    }
+
+    class HomePage {
+        +StatefulNavigationShell navigationShell
+        -_onTabTapped(int index) void
+    }
+
+    class AudioListPage {
+        +build(BuildContext context) Widget
+        -_buildSortSelector() Widget
+        -_buildSentenceList() Widget
+    }
+
+    class AudioDetailPage {
+        +int index
+        +build(BuildContext context) Widget
+        -_buildEnglishPanel() Widget
+        -_buildChinesePanel() Widget
+        -_buildControls() Widget
+    }
+
+    class SettingsPage {
+        +build(BuildContext context) Widget
+        -_buildThemeSection() Widget
+        -_buildPlayModeSection() Widget
+        -_buildSpeedSection() Widget
+    }
+
+    class QuotePage {
+        +build(BuildContext context) Widget
+    }
+
+    %% Relationships
+    SentenceRepository --> Sentence : creates
+    SentenceListNotifier --> SentenceListState : manages
+    SentenceListState --> Sentence : contains
+    SentenceListState --> SortMode : uses
+    SentenceListNotifier --> SentenceRepository : uses
+    AudioPlayerNotifier --> AudioPlayerState : manages
+    AudioPlayerState --> Sentence : references
+    AudioPlayerNotifier ..> AudioPathUtil : uses
+    AudioPlayerNotifier ..> SettingsNotifier : watches
+    SettingsNotifier --> SettingsState : manages
+    SettingsState --> PlayMode : uses
+    ThemeNotifier --> ThemeModePreference : manages
+    AudioListPage --> SentenceListNotifier : watches
+    AudioListPage --> AudioPlayerNotifier : uses
+    AudioDetailPage --> AudioPlayerNotifier : watches
+    AudioDetailPage --> SettingsNotifier : watches
+    SettingsPage --> ThemeNotifier : watches
+    SettingsPage --> SettingsNotifier : watches
+    HomePage --> AppRouter : uses

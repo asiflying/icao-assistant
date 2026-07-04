@@ -1,0 +1,57 @@
+# Codemagic CI/CD 配置文件
+# 文档: https://docs.codemagic.io/yaml-basic-configuration/yaml-getting-started/
+#
+# 使用方法:
+# 1. 将 pa/ 目录作为 GitHub 仓库根目录推送
+# 2. 在 Codemagic 中连接你的 GitHub 仓库
+# 3. Codemagic 会自动识别此 codemagic.yaml
+# 4. 在 Codemagic 环境变量中设置签名参数（见下方注释）
+
+workflows:
+  # ===== iOS 构建工作流 =====
+  ios-workflow:
+    name: iOS Build
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+
+    environment:
+      flutter: stable
+      xcode: latest
+      vars:
+        BUNDLE_ID: com.asi.icao.assistant
+
+    triggering:
+      events:
+        - push
+      branch_patterns:
+        - pattern: main
+          include: true
+        - pattern: master
+          include: true
+      cancel_previous_builds: true
+
+    scripts:
+      - name: Install dependencies
+        script: |
+          flutter pub get
+
+      - name: Flutter analyze
+        script: |
+          flutter analyze --no-fatal-infos --no-fatal-warnings
+        ignore_failure: true
+
+      - name: Build iOS (unsigned)
+        script: |
+          flutter build ios --release --no-codesign
+
+    artifacts:
+      - build/ios/iphoneos/Runner.app
+      - build/ios/archive/Runner.xcarchive
+
+    publishing:
+      email:
+        recipients:
+          - your-email@example.com
+        notify:
+          success: true
+          failure: true

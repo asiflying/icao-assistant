@@ -1,0 +1,5049 @@
+[
+  {
+    "blueBookOrder": 1,
+    "levelOrder": 14,
+    "level": 2,
+    "englishText": "Maintaining FL310.",
+    "chineseText": "保持高度层 310"
+  },
+  {
+    "blueBookOrder": 2,
+    "levelOrder": 82,
+    "level": 2,
+    "englishText": "Descending to FL290.",
+    "chineseText": "下降到高度层 290"
+  },
+  {
+    "blueBookOrder": 3,
+    "levelOrder": 78,
+    "level": 2,
+    "englishText": "Reaching FL190.",
+    "chineseText": "到达高度层 190"
+  },
+  {
+    "blueBookOrder": 4,
+    "levelOrder": 105,
+    "level": 2,
+    "englishText": "Maintaining FL90 over WXJ.",
+    "chineseText": "过 WXJ 时保持高度层 90"
+  },
+  {
+    "blueBookOrder": 5,
+    "levelOrder": 231,
+    "level": 3,
+    "englishText": "Continue descent to 3000 feet, QNH 1012.",
+    "chineseText": "继续下降到高度 3000 英尺，QNH1012"
+  },
+  {
+    "blueBookOrder": 6,
+    "levelOrder": 99,
+    "level": 2,
+    "englishText": "Passing FL180 for FL310.",
+    "chineseText": "通过高度层 180 ，上升到高度层 310"
+  },
+  {
+    "blueBookOrder": 7,
+    "levelOrder": 364,
+    "level": 3,
+    "englishText": "Cleared to enter controlled airspace not above FL100.",
+    "chineseText": "可以进入管制空域，但不高于高度层 100"
+  },
+  {
+    "blueBookOrder": 8,
+    "levelOrder": 32,
+    "level": 2,
+    "englishText": "Request further climb.",
+    "chineseText": "请求进一步上升"
+  },
+  {
+    "blueBookOrder": 9,
+    "levelOrder": 265,
+    "level": 3,
+    "englishText": "Fly direct to SHA, not below FL180.",
+    "chineseText": "直飞 SHA ，不低于高度层 180"
+  },
+  {
+    "blueBookOrder": 10,
+    "levelOrder": 211,
+    "level": 2,
+    "englishText": "After passing CGO descend to FL80.",
+    "chineseText": "过 CGO 后下降到高度层 180"
+  },
+  {
+    "blueBookOrder": 11,
+    "levelOrder": 96,
+    "level": 2,
+    "englishText": "Stop descent at FL210.",
+    "chineseText": "在 210 高度层停止下降"
+  },
+  {
+    "blueBookOrder": 12,
+    "levelOrder": 208,
+    "level": 2,
+    "englishText": "Descending to reach FL150 by WXI.",
+    "chineseText": "到 WXI 前下降到高度层 150"
+  },
+  {
+    "blueBookOrder": 13,
+    "levelOrder": 342,
+    "level": 3,
+    "englishText": "Unable to reach FL150 by ZHO due performance.",
+    "chineseText": "由于性能原因，到 ZHO 前不能到达高度层 150"
+  },
+  {
+    "blueBookOrder": 14,
+    "levelOrder": 331,
+    "level": 3,
+    "englishText": "Climbing to FL290, to be level by 55.",
+    "chineseText": "上升到高度层 290,55 分前改平飞"
+  },
+  {
+    "blueBookOrder": 15,
+    "levelOrder": 202,
+    "level": 2,
+    "englishText": "Descend at 2000 feet per minute.",
+    "chineseText": "以 2000 英尺每分钟的下降率下降"
+  },
+  {
+    "blueBookOrder": 16,
+    "levelOrder": 336,
+    "level": 3,
+    "englishText": "Climbing at 1000 feet per minute or greater.",
+    "chineseText": "以 1000 英尺每分钟或更大的爬升率上升"
+  },
+  {
+    "blueBookOrder": 17,
+    "levelOrder": 335,
+    "level": 3,
+    "englishText": "When ready, descend to FL210, level at PLT.",
+    "chineseText": "准备好时下降到高度层 210 ，在 PTL 改平飞"
+  },
+  {
+    "blueBookOrder": 18,
+    "levelOrder": 567,
+    "level": 4,
+    "englishText": "Right heading 330, descending to 3000 feet, cleared for ILS approach Runway 36R.",
+    "chineseText": "右转航向 330 ，下降到 3000 英尺，可以盲降进近，跑道 36 右"
+  },
+  {
+    "blueBookOrder": 19,
+    "levelOrder": 348,
+    "level": 3,
+    "englishText": "Descend to 3000 feet, information P is current.",
+    "chineseText": "下降到 3000 英尺，最新通波 P"
+  },
+  {
+    "blueBookOrder": 20,
+    "levelOrder": 108,
+    "level": 2,
+    "englishText": "Expedite descent to FL180.",
+    "chineseText": "加速下降到高度层 180"
+  },
+  {
+    "blueBookOrder": 21,
+    "levelOrder": 102,
+    "level": 2,
+    "englishText": "Expedite climb to FL190.",
+    "chineseText": "加速上升到高度层 190"
+  },
+  {
+    "blueBookOrder": 22,
+    "levelOrder": 295,
+    "level": 3,
+    "englishText": "Climb to FL280 expedite until passing FL180.",
+    "chineseText": "上升到高度层 180 ，加速直到通过高度层 180"
+  },
+  {
+    "blueBookOrder": 23,
+    "levelOrder": 215,
+    "level": 2,
+    "englishText": "Unable to expedite climb due weight.",
+    "chineseText": "由于重量原因不能加速爬升"
+  },
+  {
+    "blueBookOrder": 24,
+    "levelOrder": 249,
+    "level": 3,
+    "englishText": "Descending immediately to FL200 due traffic.",
+    "chineseText": "由于冲突的飞机，立即下降到高度 200"
+  },
+  {
+    "blueBookOrder": 25,
+    "levelOrder": 358,
+    "level": 3,
+    "englishText": "When ready, climb to FL280, report leaving FL200.",
+    "chineseText": "准备好时上升到高度层 280 ，离开高度层 200 时报告"
+  },
+  {
+    "blueBookOrder": 26,
+    "levelOrder": 162,
+    "level": 2,
+    "englishText": "Leaving FL200, climbing to FL280.",
+    "chineseText": "离开高度层 200 ，上升到高度层 280"
+  },
+  {
+    "blueBookOrder": 27,
+    "levelOrder": 325,
+    "level": 3,
+    "englishText": "Maintaining own separation and VMC, descending to FL80.",
+    "chineseText": "保持自己间隔，和目视气象条件，下降到高度层 80"
+  },
+  {
+    "blueBookOrder": 28,
+    "levelOrder": 243,
+    "level": 3,
+    "englishText": "Reaching 8000 feet, request further climb.",
+    "chineseText": "到达 8000 英尺，请求进一步爬升"
+  },
+  {
+    "blueBookOrder": 29,
+    "levelOrder": 498,
+    "level": 4,
+    "englishText": "Cancel SID, track direct to LLK, climb to and maintain FL110.",
+    "chineseText": "取消标准离场，直飞 LLK ，爬升并保持高度层 110"
+  },
+  {
+    "blueBookOrder": 30,
+    "levelOrder": 259,
+    "level": 3,
+    "englishText": "Experiencing icing condition. Request further descent.",
+    "chineseText": "遭遇结冰，请求进一步下降"
+  },
+  {
+    "blueBookOrder": 31,
+    "levelOrder": 258,
+    "level": 3,
+    "englishText": "Icing condition encountered. Request further climb.",
+    "chineseText": "遭遇结冰，请求进一步爬升"
+  },
+  {
+    "blueBookOrder": 32,
+    "levelOrder": 260,
+    "level": 3,
+    "englishText": "Experiencing severe turbulence. Request further descent.",
+    "chineseText": "遭遇严重颠簸，请求进一步下降"
+  },
+  {
+    "blueBookOrder": 33,
+    "levelOrder": 203,
+    "level": 2,
+    "englishText": "Reduce speed to Mach decimal 76.",
+    "chineseText": "减速到马赫数 0.76"
+  },
+  {
+    "blueBookOrder": 34,
+    "levelOrder": 210,
+    "level": 2,
+    "englishText": "Maintain Mach point 84 or greater.",
+    "chineseText": "保持马赫数 0,86 或更大"
+  },
+  {
+    "blueBookOrder": 35,
+    "levelOrder": 200,
+    "level": 2,
+    "englishText": "Maintain Mach point 80 or less.",
+    "chineseText": "保持马赫数 0,80 或更小"
+  },
+  {
+    "blueBookOrder": 36,
+    "levelOrder": 38,
+    "level": 2,
+    "englishText": "Maintain present speed.",
+    "chineseText": "保持当前速度"
+  },
+  {
+    "blueBookOrder": 37,
+    "levelOrder": 143,
+    "level": 2,
+    "englishText": "Maintain 250 knots or greater.",
+    "chineseText": "保持 250 节或更大"
+  },
+  {
+    "blueBookOrder": 38,
+    "levelOrder": 140,
+    "level": 2,
+    "englishText": "Reduce to minimum clean speed.",
+    "chineseText": "减速到最小净空速"
+  },
+  {
+    "blueBookOrder": 39,
+    "levelOrder": 157,
+    "level": 2,
+    "englishText": "Reduce to minimum approach speed.",
+    "chineseText": "减小到最小进近速度"
+  },
+  {
+    "blueBookOrder": 40,
+    "levelOrder": 276,
+    "level": 3,
+    "englishText": "Maintain 160 knots until 4 miles final.",
+    "chineseText": "保持 160 节直到五边四英里"
+  },
+  {
+    "blueBookOrder": 41,
+    "levelOrder": 224,
+    "level": 3,
+    "englishText": "Maintain 160 knots until outer marker.",
+    "chineseText": "保持 160 节直到外指点标"
+  },
+  {
+    "blueBookOrder": 42,
+    "levelOrder": 357,
+    "level": 3,
+    "englishText": "Descend to FL120, on speed conversion, 250 knots.",
+    "chineseText": "下降到 120 ，  速度转换至 250 节"
+  },
+  {
+    "blueBookOrder": 43,
+    "levelOrder": 374,
+    "level": 3,
+    "englishText": "Cancel speed restriction, continue descent to 7000 feet.",
+    "chineseText": "取消速度限制，继续下降到7000 英尺"
+  },
+  {
+    "blueBookOrder": 44,
+    "levelOrder": 379,
+    "level": 3,
+    "englishText": "LMN-02 Departure, passing 2500 feet climbing to 9000 feet.\nLMN-02",
+    "chineseText": "离场，通过 2500 英尺，爬升到 9000 英尺"
+  },
+  {
+    "blueBookOrder": 45,
+    "levelOrder": 387,
+    "level": 3,
+    "englishText": "Maintaining FL350, cleared to destination, flight planned route.",
+    "chineseText": "保持高度层 350 ，  准许飞往目的地，飞行计划航路"
+  },
+  {
+    "blueBookOrder": 46,
+    "levelOrder": 409,
+    "level": 3,
+    "englishText": "Request radar vectors for visual approach Runway 22.",
+    "chineseText": "请求雷达引导， 目视进近，跑道 22"
+  },
+  {
+    "blueBookOrder": 47,
+    "levelOrder": 152,
+    "level": 2,
+    "englishText": "Request join downwind Runway 31.",
+    "chineseText": "请求加入三边，跑道 31"
+  },
+  {
+    "blueBookOrder": 48,
+    "levelOrder": 279,
+    "level": 3,
+    "englishText": "Request taxi to holding point Runway 13.",
+    "chineseText": "请求滑行至 13 号跑道等待点"
+  },
+  {
+    "blueBookOrder": 49,
+    "levelOrder": 226,
+    "level": 3,
+    "englishText": "Request taxi to south maintenance ramp.",
+    "chineseText": "请求滑行道南边的维护机坪"
+  },
+  {
+    "blueBookOrder": 50,
+    "levelOrder": 43,
+    "level": 2,
+    "englishText": "Request frequency change.",
+    "chineseText": "请求转换频率"
+  },
+  {
+    "blueBookOrder": 51,
+    "levelOrder": 411,
+    "level": 3,
+    "englishText": "15NM to HRB, FL290, tracking to JMU, squawking 6543.",
+    "chineseText": "距离 HBR15nm ，高度层 290 ，  直飞 JMU ，应答机编码 6543"
+  },
+  {
+    "blueBookOrder": 52,
+    "levelOrder": 104,
+    "level": 2,
+    "englishText": "Contact Control on 118.9.",
+    "chineseText": "联系区调 118.9"
+  },
+  {
+    "blueBookOrder": 53,
+    "levelOrder": 522,
+    "level": 4,
+    "englishText": "Position OBLIK at 0646, maintaining FL310, estimating ZF 0658, WUH next.",
+    "chineseText": "当前位置 OBLIK ，当前时间 0646 ，  保持高度 310 ，  预计到达 ZF 时间为 0658 ，下\n一位置 WUH"
+  },
+  {
+    "blueBookOrder": 54,
+    "levelOrder": 89,
+    "level": 2,
+    "englishText": "Next report at WXA.",
+    "chineseText": "下一报告点 WXA"
+  },
+  {
+    "blueBookOrder": 55,
+    "levelOrder": 33,
+    "level": 2,
+    "englishText": "Omit position reports.",
+    "chineseText": "省略位置报告"
+  },
+  {
+    "blueBookOrder": 56,
+    "levelOrder": 232,
+    "level": 3,
+    "englishText": "Omit position reports on this frequency.",
+    "chineseText": "本频率省略位置报告"
+  },
+  {
+    "blueBookOrder": 57,
+    "levelOrder": 45,
+    "level": 2,
+    "englishText": "Resume position reporting.",
+    "chineseText": "恢复位置报告"
+  },
+  {
+    "blueBookOrder": 58,
+    "levelOrder": 248,
+    "level": 3,
+    "englishText": "Delay not determined due runway obstruction.",
+    "chineseText": "由于报道障碍物，延误待定"
+  },
+  {
+    "blueBookOrder": 59,
+    "levelOrder": 234,
+    "level": 3,
+    "englishText": "Approach time not determined due weather.",
+    "chineseText": "由于天气原因，进近时间待定"
+  },
+  {
+    "blueBookOrder": 60,
+    "levelOrder": 286,
+    "level": 3,
+    "englishText": "Slot time not determined due flow control.",
+    "chineseText": "由于流控，离场时间待定"
+  },
+  {
+    "blueBookOrder": 61,
+    "levelOrder": 118,
+    "level": 2,
+    "englishText": "Revised slot time at 56.",
+    "chineseText": "修改离场时间为 56 分"
+  },
+  {
+    "blueBookOrder": 62,
+    "levelOrder": 403,
+    "level": 3,
+    "englishText": "Expect hold at HUR VOR for 10 minutes due traffic.",
+    "chineseText": "由冲突，预计在 HUR VOR 等待 10 分钟"
+  },
+  {
+    "blueBookOrder": 63,
+    "levelOrder": 106,
+    "level": 2,
+    "englishText": "Expected approach time 44.",
+    "chineseText": "预计进近时间44 分"
+  },
+  {
+    "blueBookOrder": 64,
+    "levelOrder": 164,
+    "level": 2,
+    "englishText": "Revised expected approach time 54.",
+    "chineseText": "修改预计进近时间54 分"
+  },
+  {
+    "blueBookOrder": 65,
+    "levelOrder": 21,
+    "level": 2,
+    "englishText": "No delay expected.",
+    "chineseText": "预计无延误"
+  },
+  {
+    "blueBookOrder": 66,
+    "levelOrder": 446,
+    "level": 4,
+    "englishText": "Delay not determined, numerous aircraft holding for weather improvement.",
+    "chineseText": "延误待定，大量飞机等待天气好转"
+  },
+  {
+    "blueBookOrder": 67,
+    "levelOrder": 576,
+    "level": 4,
+    "englishText": "Cleared to exit the hold, fly direct to ML. Contact Approach on 128.35.",
+    "chineseText": "可以离开等待，直飞 ML ，联系进近 128.35"
+  },
+  {
+    "blueBookOrder": 69,
+    "levelOrder": 23,
+    "level": 2,
+    "englishText": "Ready for approach.",
+    "chineseText": "准备进近"
+  },
+  {
+    "blueBookOrder": 70,
+    "levelOrder": 163,
+    "level": 2,
+    "englishText": "Request leave the holding pattern.",
+    "chineseText": "请求离开等待程序"
+  },
+  {
+    "blueBookOrder": 71,
+    "levelOrder": 679,
+    "level": 4,
+    "englishText": "After passing SY VOR, leave the hold on heading 250, cleared for VOR approach\nRunway 06.",
+    "chineseText": "过了 SY VOR 之后，沿着航向250 离开等待，可以 VOR 近进，跑道 06"
+  },
+  {
+    "blueBookOrder": 72,
+    "levelOrder": 125,
+    "level": 2,
+    "englishText": "Leave JFK VOR heading 210.",
+    "chineseText": "离开 JFK VOR  航向 210"
+  },
+  {
+    "blueBookOrder": 73,
+    "levelOrder": 711,
+    "level": 4,
+    "englishText": "Cleared to LHR, hold at LHR as published. Maintain 8000 feet. Expect further clearance at 18.",
+    "chineseText": "可以去 LHR ，  按公布的程序在 LHR  等待，保持 8000ft ，预计下一步许可时间为18 分"
+  },
+  {
+    "blueBookOrder": 76,
+    "levelOrder": 465,
+    "level": 4,
+    "englishText": "Information P received, stand 03, ready to copy ATC clearance.",
+    "chineseText": "通波 P 已收到，停机位 03 号，  准备抄收放行许可"
+  },
+  {
+    "blueBookOrder": 77,
+    "levelOrder": 418,
+    "level": 3,
+    "englishText": "Gate 26, request clearance to London with information F.",
+    "chineseText": "停机位 26 号，请求去伦敦的放行许可，通波 F"
+  },
+  {
+    "blueBookOrder": 79,
+    "levelOrder": 701,
+    "level": 4,
+    "englishText": "Cleared to destination via ZAM, flight planned route, D03 Departure, cruising level 230,\nsquawk 3763",
+    "chineseText": "可以经由 ZAM  计划航路飞往目的地，  D03 离场，巡航高度 230 ，  应答机 3763"
+  },
+  {
+    "blueBookOrder": 83,
+    "levelOrder": 569,
+    "level": 4,
+    "englishText": "Recleared to destination via ZF01 Departure, Runway 36R, rest of clearance unchanged.",
+    "chineseText": "重新许可经由 ZF-01 标准离场程序飞往目的地，跑道 36R ，其余许可不变"
+  },
+  {
+    "blueBookOrder": 84,
+    "levelOrder": 516,
+    "level": 4,
+    "englishText": "Recleared to destination via B213,WHA, R343, rest of route unchanged.",
+    "chineseText": "重新允许经由 B213 ，  WHA ，R343 飞往目的地，剩余路线不变。"
+  },
+  {
+    "blueBookOrder": 86,
+    "levelOrder": 408,
+    "level": 3,
+    "englishText": "Gate15, information C, ready to copy ATC clearance.",
+    "chineseText": "停机位 15 ，通波代码 C ，准备抄收放行许可"
+  },
+  {
+    "blueBookOrder": 87,
+    "levelOrder": 615,
+    "level": 4,
+    "englishText": "Cleared to destination, BK02 RNAV Departure, initially 3000 feet, departure frequency\n125.4, squawk 3311.",
+    "chineseText": "准许飞往目的地机场，BK02 号 RNAV 离场，起始爬升高度 3000 英尺，离场频率\n125.4 ，应答机编码 3311"
+  },
+  {
+    "blueBookOrder": 88,
+    "levelOrder": 198,
+    "level": 2,
+    "englishText": "Say again all after 3000 feet.\n3000",
+    "chineseText": "英尺后的内容再说一次"
+  },
+  {
+    "blueBookOrder": 89,
+    "levelOrder": 235,
+    "level": 3,
+    "englishText": "Say again all before departure frequency.",
+    "chineseText": "离场频率前的内容再说一次"
+  },
+  {
+    "blueBookOrder": 90,
+    "levelOrder": 144,
+    "level": 2,
+    "englishText": "Say again the initial altitude.",
+    "chineseText": "再说一遍初始爬升高度"
+  },
+  {
+    "blueBookOrder": 91,
+    "levelOrder": 416,
+    "level": 3,
+    "englishText": "Unable to cross LX FL150 due weight, maintaining FL130.",
+    "chineseText": "由于重量原因，不能在高度层 150 穿越 LX ，保持高度层 130"
+  },
+  {
+    "blueBookOrder": 92,
+    "levelOrder": 189,
+    "level": 2,
+    "englishText": "Destination Beijing, request departure information.",
+    "chineseText": "目的地北京，请求离场信息"
+  },
+  {
+    "blueBookOrder": 93,
+    "levelOrder": 101,
+    "level": 2,
+    "englishText": "Bay24, request start-up.",
+    "chineseText": "停机位 24 ，请求开车"
+  },
+  {
+    "blueBookOrder": 94,
+    "levelOrder": 138,
+    "level": 2,
+    "englishText": "Start up approved, QNH 29.91.",
+    "chineseText": "可以开车，QNH29.91"
+  },
+  {
+    "blueBookOrder": 95,
+    "levelOrder": 247,
+    "level": 3,
+    "englishText": "Start up approved, altimeter setting 29.91.",
+    "chineseText": "可以开车，高度表设定值 29.91  (英寸汞柱)"
+  },
+  {
+    "blueBookOrder": 96,
+    "levelOrder": 191,
+    "level": 2,
+    "englishText": "Start up at 35, QNH 997.",
+    "chineseText": "开车时间 35 ，QNH997"
+  },
+  {
+    "blueBookOrder": 97,
+    "levelOrder": 263,
+    "level": 3,
+    "englishText": "Expect start up at 35, QNH 1030.",
+    "chineseText": "预计开车时间 35 ，QNH1030"
+  },
+  {
+    "blueBookOrder": 98,
+    "levelOrder": 497,
+    "level": 4,
+    "englishText": "Expect departure at 49, start up at own discretion, QNH 1004.",
+    "chineseText": "预计离场时间49 分，开车时间自己掌握，QNH1004"
+  },
+  {
+    "blueBookOrder": 99,
+    "levelOrder": 92,
+    "level": 2,
+    "englishText": "Radio check on 118.3.",
+    "chineseText": "无线电检查 118.3"
+  },
+  {
+    "blueBookOrder": 100,
+    "levelOrder": 51,
+    "level": 2,
+    "englishText": "I read you 5.",
+    "chineseText": "我听你信号 5 个"
+  },
+  {
+    "blueBookOrder": 101,
+    "levelOrder": 24,
+    "level": 2,
+    "englishText": "You are unreadable.",
+    "chineseText": "无法听见你的声音"
+  },
+  {
+    "blueBookOrder": 102,
+    "levelOrder": 53,
+    "level": 2,
+    "englishText": "Can you speak slower?",
+    "chineseText": "你能说慢点吗"
+  },
+  {
+    "blueBookOrder": 103,
+    "levelOrder": 52,
+    "level": 2,
+    "englishText": "How do you read?",
+    "chineseText": "你听我声音怎样？"
+  },
+  {
+    "blueBookOrder": 104,
+    "levelOrder": 261,
+    "level": 3,
+    "englishText": "QNH 997, I say again, QNH 997.\nQNH997",
+    "chineseText": "，我再说一次 ，QNH997"
+  },
+  {
+    "blueBookOrder": 105,
+    "levelOrder": 127,
+    "level": 2,
+    "englishText": "Stand 27, request pushback.",
+    "chineseText": "停机位 27 ，请求推出"
+  },
+  {
+    "blueBookOrder": 106,
+    "levelOrder": 135,
+    "level": 2,
+    "englishText": "Pushback approved, Runway 31.",
+    "chineseText": "同意推出，跑道 31"
+  },
+  {
+    "blueBookOrder": 107,
+    "levelOrder": 22,
+    "level": 2,
+    "englishText": "Stand by pushback.",
+    "chineseText": "推出稍等"
+  },
+  {
+    "blueBookOrder": 108,
+    "levelOrder": 66,
+    "level": 2,
+    "englishText": "Pushback at own discretion.",
+    "chineseText": "推出时间自己决定"
+  },
+  {
+    "blueBookOrder": 109,
+    "levelOrder": 72,
+    "level": 2,
+    "englishText": "Pushback approved, long pushback.",
+    "chineseText": "可以退推出，多推一点"
+  },
+  {
+    "blueBookOrder": 110,
+    "levelOrder": 145,
+    "level": 2,
+    "englishText": "Pushback to taxiway A approved.",
+    "chineseText": "可以推出至滑行道 A"
+  },
+  {
+    "blueBookOrder": 111,
+    "levelOrder": 70,
+    "level": 2,
+    "englishText": "Pushback approved, facing west.",
+    "chineseText": "可以推出，面朝西"
+  },
+  {
+    "blueBookOrder": 112,
+    "levelOrder": 250,
+    "level": 3,
+    "englishText": "Cancel pushback, we have maintenance problem.",
+    "chineseText": "取消推出，我们出现问题需要维护"
+  },
+  {
+    "blueBookOrder": 113,
+    "levelOrder": 169,
+    "level": 2,
+    "englishText": "Ground, Cockpit. Ready for pushback.",
+    "chineseText": "地面管制，驾驶舱，准备推出"
+  },
+  {
+    "blueBookOrder": 114,
+    "levelOrder": 9,
+    "level": 2,
+    "englishText": "Brakes released.",
+    "chineseText": "刹车松开"
+  },
+  {
+    "blueBookOrder": 115,
+    "levelOrder": 27,
+    "level": 2,
+    "englishText": "Starting Number One.",
+    "chineseText": "启动一发"
+  },
+  {
+    "blueBookOrder": 116,
+    "levelOrder": 39,
+    "level": 2,
+    "englishText": "Brakes set, disconnect.",
+    "chineseText": "刹车刹住，断开"
+  },
+  {
+    "blueBookOrder": 117,
+    "levelOrder": 3,
+    "level": 2,
+    "englishText": "Request taxi.",
+    "chineseText": "请求滑行"
+  },
+  {
+    "blueBookOrder": 118,
+    "levelOrder": 393,
+    "level": 3,
+    "englishText": "Taxi via taxiway C to holding point Runway 24.",
+    "chineseText": "经过滑行道 C 滑行至 24 跑道等待点"
+  },
+  {
+    "blueBookOrder": 119,
+    "levelOrder": 402,
+    "level": 3,
+    "englishText": "Taxi to holding point Runway 24, traffic in sight.",
+    "chineseText": "滑行至 24 跑道等待点，飞机可见"
+  },
+  {
+    "blueBookOrder": 120,
+    "levelOrder": 238,
+    "level": 3,
+    "englishText": "Request taxi back for maintenance purpose.",
+    "chineseText": "请求滑回，以进行维护"
+  },
+  {
+    "blueBookOrder": 121,
+    "levelOrder": 398,
+    "level": 3,
+    "englishText": "Negative. We need 10 minutes to cool the brakes.",
+    "chineseText": "不行，我们需要 10 分钟冷却刹车"
+  },
+  {
+    "blueBookOrder": 122,
+    "levelOrder": 322,
+    "level": 3,
+    "englishText": "Approaching holding point, request crossing Runway 24.",
+    "chineseText": "靠近等待点，请求穿越跑道 24"
+  },
+  {
+    "blueBookOrder": 123,
+    "levelOrder": 119,
+    "level": 2,
+    "englishText": "Hold short of Runway 24.\n24",
+    "chineseText": "号跑道外等待"
+  },
+  {
+    "blueBookOrder": 124,
+    "levelOrder": 65,
+    "level": 2,
+    "englishText": "Holding, traffic in sight.",
+    "chineseText": "等待，飞机可见"
+  },
+  {
+    "blueBookOrder": 125,
+    "levelOrder": 229,
+    "level": 3,
+    "englishText": "Cross Runway 24, report runway vacated.",
+    "chineseText": "穿越跑道 24 ，退出跑道报告"
+  },
+  {
+    "blueBookOrder": 126,
+    "levelOrder": 415,
+    "level": 3,
+    "englishText": "Unable to vacate via A2, request full length of runway.",
+    "chineseText": "不能经由滑行道 A2,退出跑道，请求全长跑道"
+  },
+  {
+    "blueBookOrder": 127,
+    "levelOrder": 121,
+    "level": 2,
+    "englishText": "Crossing Runway 24, wilco.",
+    "chineseText": "穿越跑道 24 ，照办"
+  },
+  {
+    "blueBookOrder": 128,
+    "levelOrder": 6,
+    "level": 2,
+    "englishText": "Runway vacated.",
+    "chineseText": "已退出跑道"
+  },
+  {
+    "blueBookOrder": 129,
+    "levelOrder": 394,
+    "level": 3,
+    "englishText": "Giving way to B747 passing from left to right.",
+    "chineseText": "给从左向右穿过的747 让路"
+  },
+  {
+    "blueBookOrder": 130,
+    "levelOrder": 345,
+    "level": 3,
+    "englishText": "Follow the greens to holding point Runway 05R.",
+    "chineseText": "沿着绿灯滑行至 05 右跑道等待点"
+  },
+  {
+    "blueBookOrder": 131,
+    "levelOrder": 434,
+    "level": 3,
+    "englishText": "Cross red stop-bar at A1, we understand stop-bar unserviceable.",
+    "chineseText": "在 A1 穿越红色停止灯，我们已了解停止灯不工作"
+  },
+  {
+    "blueBookOrder": 132,
+    "levelOrder": 377,
+    "level": 3,
+    "englishText": "After landing Airbus320, cross Runway 24, report vacated.",
+    "chineseText": "空客 320 落地后，穿越跑道 24 ，脱离报"
+  },
+  {
+    "blueBookOrder": 133,
+    "levelOrder": 270,
+    "level": 3,
+    "englishText": "Taxi to holding point C3, Runway 36.",
+    "chineseText": "滑行至 36 号跑道 C3 等待点"
+  },
+  {
+    "blueBookOrder": 134,
+    "levelOrder": 584,
+    "level": 4,
+    "englishText": "Behind Boeing747 passing left to right, taxi to holding point A1 Runway 24.",
+    "chineseText": "在从左向右通过的波音 747 后，滑行至 24 号跑道 A1 等待点"
+  },
+  {
+    "blueBookOrder": 135,
+    "levelOrder": 28,
+    "level": 2,
+    "englishText": "Ready for departure.",
+    "chineseText": "准备起飞"
+  },
+  {
+    "blueBookOrder": 136,
+    "levelOrder": 369,
+    "level": 3,
+    "englishText": "After departure, climb straight ahead until 3000 feet.",
+    "chineseText": "起飞后直线爬升直到3000 英尺"
+  },
+  {
+    "blueBookOrder": 137,
+    "levelOrder": 171,
+    "level": 2,
+    "englishText": "Cancel SID, maintain runway heading.",
+    "chineseText": "取消标准离场程序，保持跑道航向"
+  },
+  {
+    "blueBookOrder": 138,
+    "levelOrder": 90,
+    "level": 2,
+    "englishText": "Lining up Runway 01C.",
+    "chineseText": "进入 01C 跑道"
+  },
+  {
+    "blueBookOrder": 139,
+    "levelOrder": 68,
+    "level": 2,
+    "englishText": "Ready for immediate departure.",
+    "chineseText": "准备立即起飞"
+  },
+  {
+    "blueBookOrder": 140,
+    "levelOrder": 69,
+    "level": 2,
+    "englishText": "Cleared for immediate takeoff.",
+    "chineseText": "可以立即起飞"
+  },
+  {
+    "blueBookOrder": 141,
+    "levelOrder": 311,
+    "level": 3,
+    "englishText": "Runway 06, cleared for takeoff. Report airborne.",
+    "chineseText": "跑道 06 ，可以起飞，升空报"
+  },
+  {
+    "blueBookOrder": 142,
+    "levelOrder": 222,
+    "level": 3,
+    "englishText": "Cleared for takeoff, Runway 06, wilco.",
+    "chineseText": "可以起飞，跑道 06 ，照办"
+  },
+  {
+    "blueBookOrder": 143,
+    "levelOrder": 284,
+    "level": 3,
+    "englishText": "Airborne, passing 500 feet for 4000 feet.",
+    "chineseText": "离地，正通过 500 英尺，爬升至 4000 英尺"
+  },
+  {
+    "blueBookOrder": 144,
+    "levelOrder": 196,
+    "level": 2,
+    "englishText": "The airbus on final in sight.",
+    "chineseText": "看见五边上的空客"
+  },
+  {
+    "blueBookOrder": 145,
+    "levelOrder": 337,
+    "level": 3,
+    "englishText": "Behind Airbus on short final, line up behind.",
+    "chineseText": "在短五边的空客后，进跑道"
+  },
+  {
+    "blueBookOrder": 146,
+    "levelOrder": 521,
+    "level": 4,
+    "englishText": "After departure, turn left heading 190, Runway 24R, cleared for takeoff.",
+    "chineseText": "起飞后，左转航向 190 ，跑道 24R ，可以起飞"
+  },
+  {
+    "blueBookOrder": 147,
+    "levelOrder": 296,
+    "level": 3,
+    "englishText": "Request right turn when airborne due weather.",
+    "chineseText": "由于天气，离地后请求右转"
+  },
+  {
+    "blueBookOrder": 148,
+    "levelOrder": 338,
+    "level": 3,
+    "englishText": "Take off immediately or hold short of runway.",
+    "chineseText": "立即起飞，或在跑到外等待"
+  },
+  {
+    "blueBookOrder": 149,
+    "levelOrder": 220,
+    "level": 3,
+    "englishText": "Take off immediately or vacate runway.",
+    "chineseText": "立刻起飞，或退出跑道"
+  },
+  {
+    "blueBookOrder": 150,
+    "levelOrder": 422,
+    "level": 3,
+    "englishText": "Hold position, cancel takeoff, I say again, cancel takeoff.",
+    "chineseText": "原地等待，取消起飞，我再说一次，取消起飞"
+  },
+  {
+    "blueBookOrder": 151,
+    "levelOrder": 12,
+    "level": 2,
+    "englishText": "Holding position.",
+    "chineseText": "原地等待"
+  },
+  {
+    "blueBookOrder": 152,
+    "levelOrder": 34,
+    "level": 2,
+    "englishText": "Stopping! Engine fire.",
+    "chineseText": "停止！发动机起火"
+  },
+  {
+    "blueBookOrder": 153,
+    "levelOrder": 58,
+    "level": 2,
+    "englishText": "Request return to ramp.",
+    "chineseText": "请求返回机坪"
+  },
+  {
+    "blueBookOrder": 154,
+    "levelOrder": 239,
+    "level": 3,
+    "englishText": "Tire burst, possible evacuation on runway.",
+    "chineseText": "爆胎，可能需要在跑道上撤离"
+  },
+  {
+    "blueBookOrder": 155,
+    "levelOrder": 185,
+    "level": 2,
+    "englishText": "Negative intersection departure due performance.",
+    "chineseText": "由于性能限制，不能在交叉口起飞"
+  },
+  {
+    "blueBookOrder": 156,
+    "levelOrder": 366,
+    "level": 3,
+    "englishText": "Affirm. We can accept intersection departure from C2.",
+    "chineseText": "同意，我们能接受从交叉口C2 起飞"
+  },
+  {
+    "blueBookOrder": 157,
+    "levelOrder": 227,
+    "level": 3,
+    "englishText": "Request intersection departure from C2.",
+    "chineseText": "请求从交叉口C2 起飞"
+  },
+  {
+    "blueBookOrder": 158,
+    "levelOrder": 328,
+    "level": 3,
+    "englishText": "Request Takeoff Runway Available (TORA) from intersection C2.",
+    "chineseText": "请求从 C2 起飞的可用起飞滑跑长度"
+  },
+  {
+    "blueBookOrder": 159,
+    "levelOrder": 388,
+    "level": 3,
+    "englishText": "Request Accelerate-Stop Distance Available (ASDA) from intersection D1.",
+    "chineseText": "请求交叉口 D1 的加速停止可用距离"
+  },
+  {
+    "blueBookOrder": 160,
+    "levelOrder": 330,
+    "level": 3,
+    "englishText": "Request Takeoff Distance Available(TODA) from intersection E3.",
+    "chineseText": "请求从 E3 进跑道的可用起飞距离"
+  },
+  {
+    "blueBookOrder": 161,
+    "levelOrder": 495,
+    "level": 4,
+    "englishText": "Line up and wait. Understand one aircraft to depart from A2.",
+    "chineseText": "进跑道等待，明白有飞机从 A2 离场"
+  },
+  {
+    "blueBookOrder": 162,
+    "levelOrder": 341,
+    "level": 3,
+    "englishText": "Taxi via A2, backtrack and line-up Runway 18.",
+    "chineseText": "经 A2 滑行，180 度掉头，进入跑道 18"
+  },
+  {
+    "blueBookOrder": 163,
+    "levelOrder": 292,
+    "level": 3,
+    "englishText": "Airbus 330 heavy, 8000 feet, Information X.",
+    "chineseText": "空客 330 ，重型机，8000 英尺，通波 X 收到"
+  },
+  {
+    "blueBookOrder": 164,
+    "levelOrder": 172,
+    "level": 2,
+    "englishText": "Join right-hand downwind, Runway 34.",
+    "chineseText": "加入右起落三边，跑道 24"
+  },
+  {
+    "blueBookOrder": 165,
+    "levelOrder": 272,
+    "level": 3,
+    "englishText": "Number Two, follow airbus 330 on base.",
+    "chineseText": "第二个，跟着四边的空客 330"
+  },
+  {
+    "blueBookOrder": 166,
+    "levelOrder": 136,
+    "level": 2,
+    "englishText": "Number Two, traffic in sight.",
+    "chineseText": "第二个，看见飞机了"
+  },
+  {
+    "blueBookOrder": 167,
+    "levelOrder": 178,
+    "level": 2,
+    "englishText": "Straight-in visual approach, Runway 34.",
+    "chineseText": "直接目视进近，跑道 34"
+  },
+  {
+    "blueBookOrder": 168,
+    "levelOrder": 355,
+    "level": 3,
+    "englishText": "Extend downwind, Number Two, airbus 320 in sight.",
+    "chineseText": "延长三边，第二个，空客 320 可见"
+  },
+  {
+    "blueBookOrder": 169,
+    "levelOrder": 59,
+    "level": 2,
+    "englishText": "Orbit right. Number Two.",
+    "chineseText": "右转一圈，第二个"
+  },
+  {
+    "blueBookOrder": 170,
+    "levelOrder": 217,
+    "level": 2,
+    "englishText": "Number Two, follow airbus 320 ahead.",
+    "chineseText": "第二个，跟着前面的空客 320"
+  },
+  {
+    "blueBookOrder": 171,
+    "levelOrder": 56,
+    "level": 2,
+    "englishText": "Make a short approach.",
+    "chineseText": "做一个小航线进近"
+  },
+  {
+    "blueBookOrder": 172,
+    "levelOrder": 141,
+    "level": 2,
+    "englishText": "Long final, airfield in sight.",
+    "chineseText": "长五边，机场可见"
+  },
+  {
+    "blueBookOrder": 173,
+    "levelOrder": 131,
+    "level": 2,
+    "englishText": "Continue approach Runway 25.",
+    "chineseText": "继续进近，跑道 25"
+  },
+  {
+    "blueBookOrder": 174,
+    "levelOrder": 128,
+    "level": 2,
+    "englishText": "Runway 27, cleared to land.",
+    "chineseText": "跑道 27 ，可以落地"
+  },
+  {
+    "blueBookOrder": 175,
+    "levelOrder": 149,
+    "level": 2,
+    "englishText": "Short final, request wind check.",
+    "chineseText": "短五边，请求风向风速"
+  },
+  {
+    "blueBookOrder": 176,
+    "levelOrder": 363,
+    "level": 3,
+    "englishText": "Request low pass due unsafe landing gear indication.",
+    "chineseText": "由于不安全起落架指示，请求低空通场"
+  },
+  {
+    "blueBookOrder": 177,
+    "levelOrder": 400,
+    "level": 3,
+    "englishText": "Low pass approved Runway 27, not below 500 feet.",
+    "chineseText": "同意低空通场，跑道 27 ，不低于 500 英尺"
+  },
+  {
+    "blueBookOrder": 178,
+    "levelOrder": 183,
+    "level": 2,
+    "englishText": "Landing clearance canceled. Continue approach.",
+    "chineseText": "取消落地许可，继续进近"
+  },
+  {
+    "blueBookOrder": 179,
+    "levelOrder": 273,
+    "level": 3,
+    "englishText": "Behind the Boeing737, cleared to land.",
+    "chineseText": "在波音 737 后，可以落地"
+  },
+  {
+    "blueBookOrder": 180,
+    "levelOrder": 30,
+    "level": 2,
+    "englishText": "Request low approach.",
+    "chineseText": "请求低空进场"
+  },
+  {
+    "blueBookOrder": 181,
+    "levelOrder": 209,
+    "level": 2,
+    "englishText": "Runway not in sight, going around.",
+    "chineseText": "跑道不可见，复飞"
+  },
+  {
+    "blueBookOrder": 182,
+    "levelOrder": 216,
+    "level": 2,
+    "englishText": "No contact at minimum, going around.",
+    "chineseText": "决断高不可见跑道，复飞"
+  },
+  {
+    "blueBookOrder": 183,
+    "levelOrder": 60,
+    "level": 2,
+    "englishText": "Wind shear, going around.",
+    "chineseText": "风切变，复飞"
+  },
+  {
+    "blueBookOrder": 184,
+    "levelOrder": 115,
+    "level": 2,
+    "englishText": "Going around, localizer fluctuation.",
+    "chineseText": "复飞，航向道波动"
+  },
+  {
+    "blueBookOrder": 185,
+    "levelOrder": 478,
+    "level": 4,
+    "englishText": "Follow the standard missed approach procedure, climbing to 3000 feet.",
+    "chineseText": "按照标准复飞程序，爬升至 3000 英尺"
+  },
+  {
+    "blueBookOrder": 186,
+    "levelOrder": 370,
+    "level": 3,
+    "englishText": "Take first right. When vacated, contact Ground 118.35.",
+    "chineseText": "第一个路口右转，脱离跑道后，联系地面 118.35"
+  },
+  {
+    "blueBookOrder": 187,
+    "levelOrder": 167,
+    "level": 2,
+    "englishText": "After vacated contact Ground 121.6.",
+    "chineseText": "脱离跑道后，联系地面 121.6"
+  },
+  {
+    "blueBookOrder": 188,
+    "levelOrder": 262,
+    "level": 3,
+    "englishText": "Taxi to Stand 27 via Taxiway A.",
+    "chineseText": "经由滑行道 A 滑行至 27 停机位"
+  },
+  {
+    "blueBookOrder": 189,
+    "levelOrder": 192,
+    "level": 2,
+    "englishText": "Taxi to the end of Runway.",
+    "chineseText": "滑行至跑道末端"
+  },
+  {
+    "blueBookOrder": 190,
+    "levelOrder": 303,
+    "level": 3,
+    "englishText": "Confirm construction work adjacent to Gate 37.",
+    "chineseText": "证实 37 停机位附近正在施工"
+  },
+  {
+    "blueBookOrder": 191,
+    "levelOrder": 188,
+    "level": 2,
+    "englishText": "Confirm centerline taxiway lighting unserviceable.",
+    "chineseText": "证实滑行道中线灯不工作"
+  },
+  {
+    "blueBookOrder": 192,
+    "levelOrder": 73,
+    "level": 2,
+    "englishText": "Confirm PAPI light unserviceable.",
+    "chineseText": "证实坡度指示器不工作"
+  },
+  {
+    "blueBookOrder": 193,
+    "levelOrder": 396,
+    "level": 3,
+    "englishText": "The Runway light is too bright. Request dim it.",
+    "chineseText": "跑道灯太亮，请求调暗"
+  },
+  {
+    "blueBookOrder": 194,
+    "levelOrder": 197,
+    "level": 2,
+    "englishText": "Flock of birds 3 miles final.",
+    "chineseText": "五边 3 英里处有鸟群"
+  },
+  {
+    "blueBookOrder": 195,
+    "levelOrder": 327,
+    "level": 3,
+    "englishText": "Runway covered with patches of water, braking action medium.",
+    "chineseText": "跑道覆盖积水，刹车效应中等"
+  },
+  {
+    "blueBookOrder": 196,
+    "levelOrder": 319,
+    "level": 3,
+    "englishText": "Confirm airport rescue and fire facilities category.",
+    "chineseText": "证实机场救援以及防火设施的类别"
+  },
+  {
+    "blueBookOrder": 197,
+    "levelOrder": 240,
+    "level": 3,
+    "englishText": "Is the weather improving or deteriorating?",
+    "chineseText": "天气在好转还是恶化？"
+  },
+  {
+    "blueBookOrder": 198,
+    "levelOrder": 630,
+    "level": 4,
+    "englishText": "Thicker patches of fog exist further along the runway. RVR significantly reduced.",
+    "chineseText": "跑道后端有浓雾，跑道视程显著减少"
+  },
+  {
+    "blueBookOrder": 199,
+    "levelOrder": 285,
+    "level": 3,
+    "englishText": "Confirm current RVR less than 400 meters.",
+    "chineseText": "证实当前跑道视程少于 400m"
+  },
+  {
+    "blueBookOrder": 200,
+    "levelOrder": 180,
+    "level": 2,
+    "englishText": "Confirm visibility more than 1000 meters.",
+    "chineseText": "证实能见度大于 1000m"
+  },
+  {
+    "blueBookOrder": 201,
+    "levelOrder": 194,
+    "level": 2,
+    "englishText": "Is mid-point RVR available?",
+    "chineseText": "请求中点跑道视程"
+  },
+  {
+    "blueBookOrder": 202,
+    "levelOrder": 95,
+    "level": 2,
+    "englishText": "Confirm RVR Runway 27.",
+    "chineseText": "证实跑道 27 的跑道视程"
+  },
+  {
+    "blueBookOrder": 203,
+    "levelOrder": 195,
+    "level": 2,
+    "englishText": "RVR Runway 27 is 600 meters.\n27",
+    "chineseText": "号跑道的跑道视程是 600m"
+  },
+  {
+    "blueBookOrder": 204,
+    "levelOrder": 304,
+    "level": 3,
+    "englishText": "Confirm touchdown RVR greater than 350 meters.",
+    "chineseText": "证实接地点跑道视程大于 350m"
+  },
+  {
+    "blueBookOrder": 205,
+    "levelOrder": 156,
+    "level": 2,
+    "englishText": "Confirm stop-end RVR 150 meters.",
+    "chineseText": "证实停止端跑道视程 150m"
+  },
+  {
+    "blueBookOrder": 206,
+    "levelOrder": 291,
+    "level": 3,
+    "englishText": "Confirm midpoint RVR more than 550 meters.",
+    "chineseText": "证实中间段跑道视程大于 550m"
+  },
+  {
+    "blueBookOrder": 207,
+    "levelOrder": 176,
+    "level": 2,
+    "englishText": "Confirm threshold Runway 27 displaced.",
+    "chineseText": "证实 27 号跑道入口内移"
+  },
+  {
+    "blueBookOrder": 208,
+    "levelOrder": 350,
+    "level": 3,
+    "englishText": "The runway surface is damp. Braking action good.",
+    "chineseText": "跑道表面潮湿，刹车效应好"
+  },
+  {
+    "blueBookOrder": 209,
+    "levelOrder": 297,
+    "level": 3,
+    "englishText": "Confirm the reason for our flight suspension.",
+    "chineseText": "证实航班暂停原因"
+  },
+  {
+    "blueBookOrder": 210,
+    "levelOrder": 479,
+    "level": 4,
+    "englishText": "Confirm our flight has been suspended due bio-hazards at destination.",
+    "chineseText": "证实航班暂停是由于目的地机场生化物泄露"
+  },
+  {
+    "blueBookOrder": 211,
+    "levelOrder": 306,
+    "level": 3,
+    "englishText": "Confirm the reason for impounding our aircraft.",
+    "chineseText": "证实扣押我们飞机的原因"
+  },
+  {
+    "blueBookOrder": 212,
+    "levelOrder": 266,
+    "level": 3,
+    "englishText": "Tow approved via A to remote apron.",
+    "chineseText": "同意经滑行道 A 拖至远机坪"
+  },
+  {
+    "blueBookOrder": 213,
+    "levelOrder": 13,
+    "level": 2,
+    "englishText": "Request de-icing.",
+    "chineseText": "请求除冰"
+  },
+  {
+    "blueBookOrder": 214,
+    "levelOrder": 274,
+    "level": 3,
+    "englishText": "Request frost removal only at the gate.",
+    "chineseText": "请求只在停机位除霜"
+  },
+  {
+    "blueBookOrder": 215,
+    "levelOrder": 74,
+    "level": 2,
+    "englishText": "De-icing completed. Request taxi.",
+    "chineseText": "除冰完成，请求滑行"
+  },
+  {
+    "blueBookOrder": 216,
+    "levelOrder": 205,
+    "level": 2,
+    "englishText": "Request start engine at the gate.",
+    "chineseText": "请求在停机位开车"
+  },
+  {
+    "blueBookOrder": 217,
+    "levelOrder": 25,
+    "level": 2,
+    "englishText": "Request time check.",
+    "chineseText": "请求校正时间"
+  },
+  {
+    "blueBookOrder": 218,
+    "levelOrder": 15,
+    "level": 2,
+    "englishText": "Request backtrack.",
+    "chineseText": "请求 180 度掉头"
+  },
+  {
+    "blueBookOrder": 219,
+    "levelOrder": 323,
+    "level": 3,
+    "englishText": "Unable BK-1A Departure due performance. Request BK-1B.",
+    "chineseText": "由于性能原因，不能 BK-1A 离场，请求 BK-1B"
+  },
+  {
+    "blueBookOrder": 220,
+    "levelOrder": 49,
+    "level": 2,
+    "englishText": "Request departure instruction.",
+    "chineseText": "请求离场指令"
+  },
+  {
+    "blueBookOrder": 221,
+    "levelOrder": 486,
+    "level": 4,
+    "englishText": "When airborne, track extended center-line, cleared for takeoff, Runway 18.",
+    "chineseText": "离地后，按照跑道中心延长线，可以起飞，跑道 18"
+  },
+  {
+    "blueBookOrder": 222,
+    "levelOrder": 86,
+    "level": 2,
+    "englishText": "Contact Arrival 118.050.",
+    "chineseText": "联系进场频率 118.050"
+  },
+  {
+    "blueBookOrder": 223,
+    "levelOrder": 251,
+    "level": 3,
+    "englishText": "Request remote apron for maintenance purpose.",
+    "chineseText": "请求在远机坪进行维护"
+  },
+  {
+    "blueBookOrder": 224,
+    "levelOrder": 44,
+    "level": 2,
+    "englishText": "Continue present heading.",
+    "chineseText": "继续当前航向"
+  },
+  {
+    "blueBookOrder": 225,
+    "levelOrder": 132,
+    "level": 2,
+    "englishText": "Resume own navigation to BK.",
+    "chineseText": "恢复自主领航至 BK"
+  },
+  {
+    "blueBookOrder": 226,
+    "levelOrder": 47,
+    "level": 2,
+    "englishText": "Confirm identification lost.",
+    "chineseText": "证实识别丢失"
+  },
+  {
+    "blueBookOrder": 227,
+    "levelOrder": 283,
+    "level": 3,
+    "englishText": "Identified, position 50 miles east of BK.",
+    "chineseText": "已识别，位置 BK 以东50 英里"
+  },
+  {
+    "blueBookOrder": 228,
+    "levelOrder": 312,
+    "level": 3,
+    "englishText": "30 miles from touchdown, contact Approach 118.1.",
+    "chineseText": "距离接地点 30 英里，联系进近 118.1"
+  },
+  {
+    "blueBookOrder": 229,
+    "levelOrder": 57,
+    "level": 2,
+    "englishText": "Three sixty turn left.",
+    "chineseText": "左转 360 度"
+  },
+  {
+    "blueBookOrder": 230,
+    "levelOrder": 54,
+    "level": 2,
+    "englishText": "Orbit left for delay.",
+    "chineseText": "左转以推延"
+  },
+  {
+    "blueBookOrder": 231,
+    "levelOrder": 1,
+    "level": 2,
+    "englishText": "Looking out.",
+    "chineseText": "注意"
+  },
+  {
+    "blueBookOrder": 232,
+    "levelOrder": 20,
+    "level": 2,
+    "englishText": "Traffic in sight.",
+    "chineseText": "飞机可见"
+  },
+  {
+    "blueBookOrder": 233,
+    "levelOrder": 61,
+    "level": 2,
+    "englishText": "Negative contact due IMC.",
+    "chineseText": "由于仪表气象条件，看不见"
+  },
+  {
+    "blueBookOrder": 234,
+    "levelOrder": 62,
+    "level": 2,
+    "englishText": "Traffic passed and clear.",
+    "chineseText": "冲突飞机以通过无影响"
+  },
+  {
+    "blueBookOrder": 235,
+    "levelOrder": 76,
+    "level": 2,
+    "englishText": "Squawk 7563.",
+    "chineseText": "应答机 7563"
+  },
+  {
+    "blueBookOrder": 236,
+    "levelOrder": 80,
+    "level": 2,
+    "englishText": "Reset squawk 5101.",
+    "chineseText": "重置应答机 5101"
+  },
+  {
+    "blueBookOrder": 237,
+    "levelOrder": 4,
+    "level": 2,
+    "englishText": "Squawk ident.",
+    "chineseText": "应答机识别"
+  },
+  {
+    "blueBookOrder": 238,
+    "levelOrder": 7,
+    "level": 2,
+    "englishText": "Squawk standby.",
+    "chineseText": "应答机待机模式"
+  },
+  {
+    "blueBookOrder": 239,
+    "levelOrder": 111,
+    "level": 2,
+    "englishText": "Squawk Charlie and code 5120.",
+    "chineseText": "应答机 C 模式，编码 5120"
+  },
+  {
+    "blueBookOrder": 240,
+    "levelOrder": 40,
+    "level": 2,
+    "englishText": "Stopping squawk Charlie.",
+    "chineseText": "关闭应答机 C 模式"
+  },
+  {
+    "blueBookOrder": 241,
+    "levelOrder": 81,
+    "level": 2,
+    "englishText": "Affirm squawk 7500.",
+    "chineseText": "确认应答机 7500"
+  },
+  {
+    "blueBookOrder": 242,
+    "levelOrder": 85,
+    "level": 2,
+    "englishText": "Altimeter 1003 8000ft.",
+    "chineseText": "高度表 1003 ，高度 8000 英尺"
+  },
+  {
+    "blueBookOrder": 243,
+    "levelOrder": 253,
+    "level": 3,
+    "englishText": "Negative squawk ident due transponder failure.",
+    "chineseText": "由于应答机失效，无法识别应答机"
+  },
+  {
+    "blueBookOrder": 244,
+    "levelOrder": 98,
+    "level": 2,
+    "englishText": "Turn right heading 340.",
+    "chineseText": "右转航向 340"
+  },
+  {
+    "blueBookOrder": 245,
+    "levelOrder": 93,
+    "level": 2,
+    "englishText": "Turn right 20 degrees.",
+    "chineseText": "右转 20 度"
+  },
+  {
+    "blueBookOrder": 246,
+    "levelOrder": 91,
+    "level": 2,
+    "englishText": "Leave BK heading 190.",
+    "chineseText": "离开 BK 航向 190"
+  },
+  {
+    "blueBookOrder": 247,
+    "levelOrder": 79,
+    "level": 2,
+    "englishText": "Fly heading 285.",
+    "chineseText": "航向 285"
+  },
+  {
+    "blueBookOrder": 248,
+    "levelOrder": 94,
+    "level": 2,
+    "englishText": "Stop turn heading 070.",
+    "chineseText": "停止转向航向 070"
+  },
+  {
+    "blueBookOrder": 249,
+    "levelOrder": 153,
+    "level": 2,
+    "englishText": "Request heading 180 due weather.",
+    "chineseText": "由于天气，请求航向 180"
+  },
+  {
+    "blueBookOrder": 250,
+    "levelOrder": 148,
+    "level": 2,
+    "englishText": "Confirm danger area 113 active.",
+    "chineseText": "证实危险区域 113 有活动"
+  },
+  {
+    "blueBookOrder": 251,
+    "levelOrder": 581,
+    "level": 4,
+    "englishText": "Your radar vector appears to be taking us to the prohibited area, confirm.",
+    "chineseText": "雷达引导似乎把我们带入禁飞区，证实"
+  },
+  {
+    "blueBookOrder": 252,
+    "levelOrder": 499,
+    "level": 4,
+    "englishText": "50 miles right of track approved, when able, proceed direct TB.",
+    "chineseText": "可以向右偏离航迹 50mile ，如可能，直飞 TB"
+  },
+  {
+    "blueBookOrder": 253,
+    "levelOrder": 107,
+    "level": 2,
+    "englishText": "Indicated speed 270 knots.",
+    "chineseText": "指示空速 270 节"
+  },
+  {
+    "blueBookOrder": 254,
+    "levelOrder": 129,
+    "level": 2,
+    "englishText": "Maintain 300 knots or less.",
+    "chineseText": "保持 300 节或更小"
+  },
+  {
+    "blueBookOrder": 255,
+    "levelOrder": 353,
+    "level": 3,
+    "englishText": "Maintain 180 knots until 8 miles from touchdown.",
+    "chineseText": "保持 180 节直到离接地点8 英里"
+  },
+  {
+    "blueBookOrder": 256,
+    "levelOrder": 367,
+    "level": 3,
+    "englishText": "Maintain Mach decimal 82, transition speed 310 knots.",
+    "chineseText": "保持马赫数 0.82 ，  转换速度 310 节"
+  },
+  {
+    "blueBookOrder": 257,
+    "levelOrder": 360,
+    "level": 3,
+    "englishText": "Maintain speed 280 knots or greater for separation.",
+    "chineseText": "保持速度 280 节或更大以调整间隔"
+  },
+  {
+    "blueBookOrder": 258,
+    "levelOrder": 190,
+    "level": 2,
+    "englishText": "Cross CK at 35 or later.",
+    "chineseText": "穿越 CK 在 35 分或以后"
+  },
+  {
+    "blueBookOrder": 259,
+    "levelOrder": 193,
+    "level": 2,
+    "englishText": "Cross DG at 24 or earlier.",
+    "chineseText": "在 24 分或 24 分之前穿越 DG"
+  },
+  {
+    "blueBookOrder": 260,
+    "levelOrder": 120,
+    "level": 2,
+    "englishText": "Do not exceed 280 knots.",
+    "chineseText": "速度不要超过 280 节"
+  },
+  {
+    "blueBookOrder": 261,
+    "levelOrder": 124,
+    "level": 2,
+    "englishText": "Reduce speed to 240 knots.",
+    "chineseText": "减速到 240 节"
+  },
+  {
+    "blueBookOrder": 262,
+    "levelOrder": 275,
+    "level": 3,
+    "englishText": "Increase speed to 300 knots or greater.",
+    "chineseText": "增速到300 节或更大"
+  },
+  {
+    "blueBookOrder": 263,
+    "levelOrder": 130,
+    "level": 2,
+    "englishText": "Increase speed by 10 knots.",
+    "chineseText": "速度增加 10 节"
+  },
+  {
+    "blueBookOrder": 264,
+    "levelOrder": 29,
+    "level": 2,
+    "englishText": "Resume normal speed.",
+    "chineseText": "恢复正常速度"
+  },
+  {
+    "blueBookOrder": 265,
+    "levelOrder": 35,
+    "level": 2,
+    "englishText": "No speed restrictions.",
+    "chineseText": "无速度限制"
+  },
+  {
+    "blueBookOrder": 266,
+    "levelOrder": 244,
+    "level": 3,
+    "englishText": "Request speed 200 knots due configuration.",
+    "chineseText": "由于构型问题，请求速度 200 节"
+  },
+  {
+    "blueBookOrder": 267,
+    "levelOrder": 230,
+    "level": 3,
+    "englishText": "Request speed 250 knots due turbulence.",
+    "chineseText": "由于颠簸，请求速度 250 节"
+  },
+  {
+    "blueBookOrder": 268,
+    "levelOrder": 147,
+    "level": 2,
+    "englishText": "Omit position reports until LN.",
+    "chineseText": "省略位置报告直到 LN"
+  },
+  {
+    "blueBookOrder": 269,
+    "levelOrder": 88,
+    "level": 2,
+    "englishText": "Next report at IP.",
+    "chineseText": "下一报告点 IP"
+  },
+  {
+    "blueBookOrder": 270,
+    "levelOrder": 158,
+    "level": 2,
+    "englishText": "Report required only at boundary.",
+    "chineseText": "只要求在交接点报告"
+  },
+  {
+    "blueBookOrder": 271,
+    "levelOrder": 573,
+    "level": 4,
+    "englishText": "We have traffic at our 12 o",
+    "chineseText": "’clock, 5 miles, 500 feet below, climbing.\n我们有冲突活动，在 12 点方位，无英里，  低于我们500 英尺，正在爬升"
+  },
+  {
+    "blueBookOrder": 272,
+    "levelOrder": 520,
+    "level": 4,
+    "englishText": "Traffic indication at our 1o",
+    "chineseText": "’clock, 4 miles, same altitude, converging.\n显示飞机活动在 1 点钟方向，4 英里，相同高度，正在汇聚"
+  },
+  {
+    "blueBookOrder": 273,
+    "levelOrder": 10,
+    "level": 2,
+    "englishText": "Request vectors.",
+    "chineseText": "请求引导"
+  },
+  {
+    "blueBookOrder": 274,
+    "levelOrder": 313,
+    "level": 3,
+    "englishText": "Unable to receive transmission on that frequency.",
+    "chineseText": "在那个频率无法收到发话"
+  },
+  {
+    "blueBookOrder": 275,
+    "levelOrder": 97,
+    "level": 2,
+    "englishText": "Request 15 miles final.",
+    "chineseText": "请求五边 15 英里"
+  },
+  {
+    "blueBookOrder": 276,
+    "levelOrder": 315,
+    "level": 3,
+    "englishText": "Maintain 3000 feet until glide path interception.",
+    "chineseText": "保持 3000 英尺，直到切入下滑道"
+  },
+  {
+    "blueBookOrder": 277,
+    "levelOrder": 464,
+    "level": 4,
+    "englishText": "NOTAM says glide slope for Runway15 is unserviceable, confirm.",
+    "chineseText": "飞行员通告表明跑道 15 下滑道故障，证实"
+  },
+  {
+    "blueBookOrder": 278,
+    "levelOrder": 218,
+    "level": 3,
+    "englishText": "Confirm ILS frequency for Runway 17L.",
+    "chineseText": "证实 17 左跑道盲降频率"
+  },
+  {
+    "blueBookOrder": 279,
+    "levelOrder": 349,
+    "level": 3,
+    "englishText": "In case of going around, turn left heading 210.",
+    "chineseText": "如复飞，左转航向 210"
+  },
+  {
+    "blueBookOrder": 280,
+    "levelOrder": 50,
+    "level": 2,
+    "englishText": "Advise transponder capability.",
+    "chineseText": "告知应答机可用模式"
+  },
+  {
+    "blueBookOrder": 281,
+    "levelOrder": 16,
+    "level": 2,
+    "englishText": "Transponder Charlie.",
+    "chineseText": "应答机 C 模式"
+  },
+  {
+    "blueBookOrder": 282,
+    "levelOrder": 17,
+    "level": 2,
+    "englishText": "Transponder unserviceable.",
+    "chineseText": "应答机故障"
+  },
+  {
+    "blueBookOrder": 283,
+    "levelOrder": 184,
+    "level": 2,
+    "englishText": "ADS-B transmitter 1090 (ten-ninety) data link.\nADS-B",
+    "chineseText": "发射机 1090 数据链"
+  },
+  {
+    "blueBookOrder": 284,
+    "levelOrder": 181,
+    "level": 2,
+    "englishText": "ADS-B receiver 1090 (ten-ninety) data link.\nADS-B",
+    "chineseText": "接收机 1090 数据链"
+  },
+  {
+    "blueBookOrder": 285,
+    "levelOrder": 8,
+    "level": 2,
+    "englishText": "Negative ADS-B.",
+    "chineseText": "没有 ADS-B"
+  },
+  {
+    "blueBookOrder": 286,
+    "levelOrder": 116,
+    "level": 2,
+    "englishText": "Re-enter ADS-B aircraft identification.",
+    "chineseText": "重新输入 ADS-B 飞机识别码"
+  },
+  {
+    "blueBookOrder": 287,
+    "levelOrder": 41,
+    "level": 2,
+    "englishText": "Stop ADS-B transmission.",
+    "chineseText": "停止 ADS-B 发话"
+  },
+  {
+    "blueBookOrder": 288,
+    "levelOrder": 150,
+    "level": 2,
+    "englishText": "Stop squawk transmit ADS-B only.",
+    "chineseText": "停止应答机，只使用 ADS-B 发话"
+  },
+  {
+    "blueBookOrder": 289,
+    "levelOrder": 339,
+    "level": 3,
+    "englishText": "Fly no further west of your current position.",
+    "chineseText": "当前位置不要再往西飞了"
+  },
+  {
+    "blueBookOrder": 290,
+    "levelOrder": 320,
+    "level": 3,
+    "englishText": "Unable identify the waypoint, request radar vectors.",
+    "chineseText": "不能识别此航路点，请求雷达引导"
+  },
+  {
+    "blueBookOrder": 291,
+    "levelOrder": 293,
+    "level": 3,
+    "englishText": "Right heading 120, my own terrain clearance.",
+    "chineseText": "右转航向 120 ， 自行避让地形"
+  },
+  {
+    "blueBookOrder": 292,
+    "levelOrder": 112,
+    "level": 2,
+    "englishText": "Heading 120, correction, 140.",
+    "chineseText": "航向 120 ，更正，航向 140"
+  },
+  {
+    "blueBookOrder": 293,
+    "levelOrder": 675,
+    "level": 4,
+    "englishText": "We are too low to the surrounding terrain. Confirm we are still being radar vectored.",
+    "chineseText": "我们过低于周围的地形，证实我们仍然被雷达引导"
+  },
+  {
+    "blueBookOrder": 294,
+    "levelOrder": 423,
+    "level": 3,
+    "englishText": "Confirm we are still above your minimum vectoring altitude.",
+    "chineseText": "证实我们仍然高于你们的最低引导高度"
+  },
+  {
+    "blueBookOrder": 295,
+    "levelOrder": 530,
+    "level": 4,
+    "englishText": "Right heading 040 until passing FL70 then track direct to BK.",
+    "chineseText": "右转航向040 直到通过高度层 70 ，然后直飞 BK"
+  },
+  {
+    "blueBookOrder": 296,
+    "levelOrder": 199,
+    "level": 2,
+    "englishText": "Direct to JO, descend to FL50.",
+    "chineseText": "直飞 JO ，下降到高度层 50"
+  },
+  {
+    "blueBookOrder": 297,
+    "levelOrder": 77,
+    "level": 2,
+    "englishText": "Passing FL70.",
+    "chineseText": "通过高度层 70"
+  },
+  {
+    "blueBookOrder": 298,
+    "levelOrder": 466,
+    "level": 4,
+    "englishText": "Descending to 4000 feet QNH1005, expect ILS approach Runway24.",
+    "chineseText": "下降到 400 英尺，QNH1005 ，预计盲降进近，跑道 24"
+  },
+  {
+    "blueBookOrder": 299,
+    "levelOrder": 246,
+    "level": 3,
+    "englishText": "Request straight-in ILS approach Runway 24.",
+    "chineseText": "请求直接盲降进近，跑道 24"
+  },
+  {
+    "blueBookOrder": 300,
+    "levelOrder": 524,
+    "level": 4,
+    "englishText": "Cleared straight-in ILS approach Runway 24, descend to 3000 feet, QNH1011.",
+    "chineseText": "可以直接盲降进近，跑道 24 ，下降到 3000 英尺，QNH1011"
+  },
+  {
+    "blueBookOrder": 301,
+    "levelOrder": 245,
+    "level": 3,
+    "englishText": "Airfield in sight, request visual approach.",
+    "chineseText": "机场可见，请求目视进近"
+  },
+  {
+    "blueBookOrder": 302,
+    "levelOrder": 463,
+    "level": 4,
+    "englishText": "When established on the localizer, descend on the glide path.",
+    "chineseText": "建立好航向道后，沿下滑道下降"
+  },
+  {
+    "blueBookOrder": 303,
+    "levelOrder": 110,
+    "level": 2,
+    "englishText": "Established on the localizer.",
+    "chineseText": "已建立航向道"
+  },
+  {
+    "blueBookOrder": 304,
+    "levelOrder": 109,
+    "level": 2,
+    "englishText": "Fully established Runway 24.",
+    "chineseText": "完全建立跑道 24"
+  },
+  {
+    "blueBookOrder": 305,
+    "levelOrder": 477,
+    "level": 4,
+    "englishText": "Cleared VOR-DME approach Runway 24, descending to 3000 feet QNH1007.",
+    "chineseText": "可以 VOR-DME 进近，跑道 24 ，下降到 3000 英尺，QNH1007"
+  },
+  {
+    "blueBookOrder": 306,
+    "levelOrder": 18,
+    "level": 2,
+    "englishText": "Runway in sight.",
+    "chineseText": "跑道可见"
+  },
+  {
+    "blueBookOrder": 307,
+    "levelOrder": 154,
+    "level": 2,
+    "englishText": "Number One, contact Tower 118.7.",
+    "chineseText": "第一个，联系塔台 118.7"
+  },
+  {
+    "blueBookOrder": 308,
+    "levelOrder": 31,
+    "level": 2,
+    "englishText": "Passing outer marker.",
+    "chineseText": "通过外指点标"
+  },
+  {
+    "blueBookOrder": 309,
+    "levelOrder": 83,
+    "level": 2,
+    "englishText": "Report MQR outbound.\nMQR",
+    "chineseText": "背台报告"
+  },
+  {
+    "blueBookOrder": 310,
+    "levelOrder": 186,
+    "level": 2,
+    "englishText": "Procedure turn completed, localizer established.",
+    "chineseText": "程序转弯已完成，并建立好航向道"
+  },
+  {
+    "blueBookOrder": 311,
+    "levelOrder": 42,
+    "level": 2,
+    "englishText": "Request visual approach.",
+    "chineseText": "请求目视进近"
+  },
+  {
+    "blueBookOrder": 312,
+    "levelOrder": 165,
+    "level": 2,
+    "englishText": "Cleared visual approach Runway 24.",
+    "chineseText": "可以目视进近，跑道 24"
+  },
+  {
+    "blueBookOrder": 313,
+    "levelOrder": 48,
+    "level": 2,
+    "englishText": "Request holding instructions.",
+    "chineseText": "请求等待指令"
+  },
+  {
+    "blueBookOrder": 314,
+    "levelOrder": 696,
+    "level": 4,
+    "englishText": "Hold over BKM VOR at FL100, inbound track 280 degrees, left hand pattern, outbound\ntime 1 minute.",
+    "chineseText": "在 BKMVOR 上空高度层 100 等待，  入航航迹 280 ，左等待，出航时间 1 分钟"
+  },
+  {
+    "blueBookOrder": 315,
+    "levelOrder": 46,
+    "level": 2,
+    "englishText": "Request holding procedure.",
+    "chineseText": "请求等待程序"
+  },
+  {
+    "blueBookOrder": 318,
+    "levelOrder": 318,
+    "level": 3,
+    "englishText": "Overhead YV, maintaining 3000 feet, entering hold.",
+    "chineseText": "飞越 YV ，保持 3000 英尺，进入等待"
+  },
+  {
+    "blueBookOrder": 319,
+    "levelOrder": 133,
+    "level": 2,
+    "englishText": "Leaving BKM VOR heading 110.",
+    "chineseText": "离开 BKM VOR ，航向 110"
+  },
+  {
+    "blueBookOrder": 320,
+    "levelOrder": 308,
+    "level": 3,
+    "englishText": "Leaving FL60, descending to 2500 feet, QNH1008.",
+    "chineseText": "离开高度层 60 ，下降到 2500 英尺，QNH1008"
+  },
+  {
+    "blueBookOrder": 321,
+    "levelOrder": 267,
+    "level": 3,
+    "englishText": "Position 10 miles north east of LN.",
+    "chineseText": "位置 LN 东北 10mile"
+  },
+  {
+    "blueBookOrder": 322,
+    "levelOrder": 268,
+    "level": 3,
+    "englishText": "Turn right heading180 for base leg.",
+    "chineseText": "右转航向 180 加入四边"
+  },
+  {
+    "blueBookOrder": 323,
+    "levelOrder": 690,
+    "level": 4,
+    "englishText": "Reduce to minimum approach speed, turn right heading 230, cleared for ILS approach\nRunway 27.",
+    "chineseText": "减速至最小进近速度，右转航向 230 ，许可 ILS 进近，跑道 27"
+  },
+  {
+    "blueBookOrder": 324,
+    "levelOrder": 307,
+    "level": 3,
+    "englishText": "No ATC speed restrictions. Contact Tower 118.9.",
+    "chineseText": "无管制速度限制，联系塔台 118.9"
+  },
+  {
+    "blueBookOrder": 325,
+    "levelOrder": 201,
+    "level": 2,
+    "englishText": "Three sixty turn left for delay.",
+    "chineseText": "左转一圈，以推延"
+  },
+  {
+    "blueBookOrder": 326,
+    "levelOrder": 442,
+    "level": 4,
+    "englishText": "Continue present heading, expect through the localizer for spacing.",
+    "chineseText": "继续当前航向，预计穿越航向道，以调整间隔"
+  },
+  {
+    "blueBookOrder": 327,
+    "levelOrder": 382,
+    "level": 3,
+    "englishText": "Surveillance radar approach Runway 27, maintaining 2200 feet.",
+    "chineseText": "监视雷达进近，跑道 27 ，保持 2200 英尺"
+  },
+  {
+    "blueBookOrder": 328,
+    "levelOrder": 225,
+    "level": 3,
+    "englishText": "QNH1003, threshold elevation 196 feet.\nQNH1003",
+    "chineseText": "，跑道入口标高 196 英尺"
+  },
+  {
+    "blueBookOrder": 329,
+    "levelOrder": 526,
+    "level": 4,
+    "englishText": "Precision radar approach Runway 27 heading 260, descending to 2500 feet, QNH1014.",
+    "chineseText": "精密雷达进近，跑道 27 ，  航向 260 ，下降到 2500 英尺，QNH1014"
+  },
+  {
+    "blueBookOrder": 330,
+    "levelOrder": 213,
+    "level": 2,
+    "englishText": "Cleared to JEMMY via BK 1A Arrival.",
+    "chineseText": "可以经由 BK—1A  去往 JEMMY"
+  },
+  {
+    "blueBookOrder": 331,
+    "levelOrder": 207,
+    "level": 2,
+    "englishText": "Descend to reach 5000 feet by BK.\nBK",
+    "chineseText": "点之前下降到高度 5000 英尺"
+  },
+  {
+    "blueBookOrder": 332,
+    "levelOrder": 361,
+    "level": 3,
+    "englishText": "When ready, descend to FL200. Report leaving FL300.",
+    "chineseText": "准备好时，下降到高度层 200 ，离开高度层 300 报告"
+  },
+  {
+    "blueBookOrder": 333,
+    "levelOrder": 87,
+    "level": 2,
+    "englishText": "Descend immediately FL250.",
+    "chineseText": "立即下降到高度层 250"
+  },
+  {
+    "blueBookOrder": 334,
+    "levelOrder": 280,
+    "level": 3,
+    "englishText": "Descend to altitude 12000 feet QNH 1000.",
+    "chineseText": "下降到高度 12000 英尺，QNH1000"
+  },
+  {
+    "blueBookOrder": 335,
+    "levelOrder": 356,
+    "level": 3,
+    "englishText": "Descend to height 2000 feet QFE 997 hectopascals.",
+    "chineseText": "下降到场高 2000 英尺，QFE997 百帕"
+  },
+  {
+    "blueBookOrder": 336,
+    "levelOrder": 492,
+    "level": 4,
+    "englishText": "Descend to 8000 feet at 1000 feet per minute or greater.",
+    "chineseText": "下降到 8000 英尺，以 1000 英尺每分或更大的下降率"
+  },
+  {
+    "blueBookOrder": 337,
+    "levelOrder": 316,
+    "level": 3,
+    "englishText": "Maintain own separation and VMC, descend to FL50.",
+    "chineseText": "自己保持间隔和目视气象条件，下降到高度层 50"
+  },
+  {
+    "blueBookOrder": 338,
+    "levelOrder": 63,
+    "level": 2,
+    "englishText": "Increasing rate of climb.",
+    "chineseText": "增加爬升率"
+  },
+  {
+    "blueBookOrder": 339,
+    "levelOrder": 159,
+    "level": 2,
+    "englishText": "Unable expedite climb due weight.",
+    "chineseText": "不能加速爬升，因为重量"
+  },
+  {
+    "blueBookOrder": 340,
+    "levelOrder": 255,
+    "level": 3,
+    "englishText": "Climb to 6000 feet, follow KODAP 01 Departure.",
+    "chineseText": "爬升到 6000 英尺，按照 KODAP01 号标准离场程序"
+  },
+  {
+    "blueBookOrder": 341,
+    "levelOrder": 298,
+    "level": 3,
+    "englishText": "Passing altitude 2300 feet, climbing to FL80.",
+    "chineseText": "通过高度 2300 英尺，爬升到 8000 英尺"
+  },
+  {
+    "blueBookOrder": 342,
+    "levelOrder": 438,
+    "level": 3,
+    "englishText": "Climb to FL210, level restrictions of KODAP01 Departure canceled.",
+    "chineseText": "爬升到高度层 210 ，  取消 KODAP-01 号标准离场程序的高度限制"
+  },
+  {
+    "blueBookOrder": 343,
+    "levelOrder": 391,
+    "level": 3,
+    "englishText": "Climb to FL 210, cross AU at FL100 or below.",
+    "chineseText": "爬升到高度层 210 ，穿越 AU 时不高于高度层 100"
+  },
+  {
+    "blueBookOrder": 344,
+    "levelOrder": 264,
+    "level": 3,
+    "englishText": "Climb to FL290, level at time 55.",
+    "chineseText": "爬升到高度层 290,55 分改平飞"
+  },
+  {
+    "blueBookOrder": 345,
+    "levelOrder": 233,
+    "level": 3,
+    "englishText": "Unable FL390 by boundary, request FL330.",
+    "chineseText": "交接点之前不能到达高度层 390 ，请求高度层 330"
+  },
+  {
+    "blueBookOrder": 346,
+    "levelOrder": 333,
+    "level": 3,
+    "englishText": "Descend to FL100, cross YU FL150 or above.",
+    "chineseText": "下降到高度层 100 英尺，穿越 YU 在高度层 150 或以上"
+  },
+  {
+    "blueBookOrder": 347,
+    "levelOrder": 294,
+    "level": 3,
+    "englishText": "After passing North Cross, descend to FL150.",
+    "chineseText": "过了 North Cross ，下降到高度层 150"
+  },
+  {
+    "blueBookOrder": 348,
+    "levelOrder": 287,
+    "level": 3,
+    "englishText": "We are far above profile. Request holding.",
+    "chineseText": "我们高于下降程序，请求等待"
+  },
+  {
+    "blueBookOrder": 349,
+    "levelOrder": 123,
+    "level": 2,
+    "englishText": "Stop descent at 5000 feet.",
+    "chineseText": "在 5000 停止下降"
+  },
+  {
+    "blueBookOrder": 350,
+    "levelOrder": 173,
+    "level": 2,
+    "englishText": "Expedite descent until passing FL80.",
+    "chineseText": "加速下降直到通过高度层 80"
+  },
+  {
+    "blueBookOrder": 351,
+    "levelOrder": 100,
+    "level": 2,
+    "englishText": "Expect descent after AK.",
+    "chineseText": "预计过 AK 后下降"
+  },
+  {
+    "blueBookOrder": 352,
+    "levelOrder": 489,
+    "level": 4,
+    "englishText": "Continue approach Runway 36R, maintain visual separation with preceding traffic.",
+    "chineseText": "继续进近，跑道 36R ，与前机保持目视间隔"
+  },
+  {
+    "blueBookOrder": 353,
+    "levelOrder": 166,
+    "level": 2,
+    "englishText": "Contact Control 80 miles after BK.",
+    "chineseText": "过 BK80mile 后联系区调"
+  },
+  {
+    "blueBookOrder": 354,
+    "levelOrder": 160,
+    "level": 2,
+    "englishText": "Request change to London Control.",
+    "chineseText": "请求转换至伦敦管制频率"
+  },
+  {
+    "blueBookOrder": 355,
+    "levelOrder": 84,
+    "level": 2,
+    "englishText": "Monitor Tower 118.1.",
+    "chineseText": "守听塔台频率 118.1"
+  },
+  {
+    "blueBookOrder": 356,
+    "levelOrder": 36,
+    "level": 2,
+    "englishText": "Remain this frequency.",
+    "chineseText": "在该频率长受"
+  },
+  {
+    "blueBookOrder": 357,
+    "levelOrder": 334,
+    "level": 3,
+    "englishText": "We can see the approach lights at 200 feet.",
+    "chineseText": "在 200 英尺我们能看到进近灯"
+  },
+  {
+    "blueBookOrder": 358,
+    "levelOrder": 508,
+    "level": 4,
+    "englishText": "Cleared VOR approach Runway 36, followed by circling to Runway 18.",
+    "chineseText": "可以 VOR 进近，跑道 36 ，然后盘旋着陆跑道 18"
+  },
+  {
+    "blueBookOrder": 359,
+    "levelOrder": 223,
+    "level": 3,
+    "englishText": "Expect commencing approach at time 50.",
+    "chineseText": "预计开始进近时间50 分"
+  },
+  {
+    "blueBookOrder": 360,
+    "levelOrder": 385,
+    "level": 3,
+    "englishText": "Unable circling approach due company policy. Request diversion.",
+    "chineseText": "由于公司政策，不能盘旋进近，请求改航"
+  },
+  {
+    "blueBookOrder": 361,
+    "levelOrder": 37,
+    "level": 2,
+    "englishText": "Request RNAV approach.",
+    "chineseText": "请求 RNAV 进近"
+  },
+  {
+    "blueBookOrder": 362,
+    "levelOrder": 475,
+    "level": 4,
+    "englishText": "RNAV approach not available due FMS database. Request VOR approach.",
+    "chineseText": "由于 FMS 数据库原因，RNAV 进近不可用，请求 VOR 进近"
+  },
+  {
+    "blueBookOrder": 363,
+    "levelOrder": 214,
+    "level": 2,
+    "englishText": "Cleared for LDA approach Runway 24.",
+    "chineseText": "可以 LDA 进近，跑道 24"
+  },
+  {
+    "blueBookOrder": 364,
+    "levelOrder": 326,
+    "level": 3,
+    "englishText": "Unable RNAV due equipment, request conventional arrival.",
+    "chineseText": "由于设备，不能 RNAV 进近，请求常规进场"
+  },
+  {
+    "blueBookOrder": 365,
+    "levelOrder": 346,
+    "level": 3,
+    "englishText": "Unable RNAV, loss of RAIM, request NDB approach",
+    "chineseText": "由于 RAIM 丢失，不能 RNAV 进近，请求 NDB 进近"
+  },
+  {
+    "blueBookOrder": 366,
+    "levelOrder": 146,
+    "level": 2,
+    "englishText": "GPS primary lost, going around.",
+    "chineseText": "失去 GPS 主用，复飞了"
+  },
+  {
+    "blueBookOrder": 367,
+    "levelOrder": 64,
+    "level": 2,
+    "englishText": "RAIM alert, going around.\nRAIM",
+    "chineseText": "警告，复飞了"
+  },
+  {
+    "blueBookOrder": 368,
+    "levelOrder": 5,
+    "level": 2,
+    "englishText": "Negative RNAV.",
+    "chineseText": "不能 RNAV 进近"
+  },
+  {
+    "blueBookOrder": 369,
+    "levelOrder": 504,
+    "level": 4,
+    "englishText": "Proceed to AK, hold as published, expect approach clearance at 30",
+    "chineseText": "飞往 AK ，按公布航图等待，预计进近许可 30 分"
+  },
+  {
+    "blueBookOrder": 370,
+    "levelOrder": 444,
+    "level": 4,
+    "englishText": "Request hold for weather improvement, visibility below company minima.",
+    "chineseText": "请求等待天气好转，能见度低于公司最低标准"
+  },
+  {
+    "blueBookOrder": 372,
+    "levelOrder": 505,
+    "level": 4,
+    "englishText": "Holding northwest of W VOR FL120, what is the delay for approach?\nW VOR",
+    "chineseText": "台，西北等待，高度 12000 英尺，请问进近的延误情况"
+  },
+  {
+    "blueBookOrder": 373,
+    "levelOrder": 481,
+    "level": 4,
+    "englishText": "Request to extend the holding pattern for accomplishing the checklist.",
+    "chineseText": "请求延长等待程序以完成检查单"
+  },
+  {
+    "blueBookOrder": 374,
+    "levelOrder": 456,
+    "level": 4,
+    "englishText": "Request extended holding to burn fuel to reduce the weight.",
+    "chineseText": "请求延长等待以消耗燃油减轻重量"
+  },
+  {
+    "blueBookOrder": 375,
+    "levelOrder": 290,
+    "level": 3,
+    "englishText": "Cleared for CAT II ILS approach Runway 24.",
+    "chineseText": "准许二类盲降进近跑道 24"
+  },
+  {
+    "blueBookOrder": 376,
+    "levelOrder": 321,
+    "level": 3,
+    "englishText": "Join right hand downwind, visual approach Runway 24.",
+    "chineseText": "加入右起落三边， 目视进近跑道 24"
+  },
+  {
+    "blueBookOrder": 377,
+    "levelOrder": 317,
+    "level": 3,
+    "englishText": "Continue approach, prepare for possible go around.",
+    "chineseText": "继续进近，做好可能复飞的准备"
+  },
+  {
+    "blueBookOrder": 378,
+    "levelOrder": 241,
+    "level": 3,
+    "englishText": "Disregard. We made the wrong transmission.",
+    "chineseText": "作废，发话错误"
+  },
+  {
+    "blueBookOrder": 379,
+    "levelOrder": 75,
+    "level": 2,
+    "englishText": "Roger, request continue approach.",
+    "chineseText": "收到，请求继续进近"
+  },
+  {
+    "blueBookOrder": 380,
+    "levelOrder": 282,
+    "level": 3,
+    "englishText": "Stand by. We are carrying out procedures.",
+    "chineseText": "稍等，我们正在执行程序"
+  },
+  {
+    "blueBookOrder": 381,
+    "levelOrder": 26,
+    "level": 2,
+    "englishText": "Wilco, words twice.",
+    "chineseText": "照办，发送两次"
+  },
+  {
+    "blueBookOrder": 382,
+    "levelOrder": 257,
+    "level": 3,
+    "englishText": "Maintaining FL350, expect descent after BKM VOR.",
+    "chineseText": "保持 35000 英尺，预计在 BKM VOR 台之后下降"
+  },
+  {
+    "blueBookOrder": 383,
+    "levelOrder": 639,
+    "level": 4,
+    "englishText": "Climb to and maintain FL310. Maintain Mach number decimal 81 or greater until BKM\nVOR.",
+    "chineseText": "爬升并保持 FL310 ，  保持马赫数点 81  或更大 直至 BKM VOR"
+  },
+  {
+    "blueBookOrder": 384,
+    "levelOrder": 563,
+    "level": 4,
+    "englishText": "Descend to and maintain FL 270. Do not exceed Mach number decimal 79.",
+    "chineseText": "下降并保持高度层 270 ，不要超过马赫数 0.79"
+  },
+  {
+    "blueBookOrder": 385,
+    "levelOrder": 420,
+    "level": 3,
+    "englishText": "Continue climb to FL 290, cross BKM VOR not above FL 230.",
+    "chineseText": "继续爬升到高度层 290 ，穿越 BKM VOR 不高于高度层 230"
+  },
+  {
+    "blueBookOrder": 386,
+    "levelOrder": 472,
+    "level": 4,
+    "englishText": "Negative, unable cross BKM VOR at or above FL230 due performance.",
+    "chineseText": "不同意，由于性能原因，不能在高度层 230 或以上穿越 BKM VOR"
+  },
+  {
+    "blueBookOrder": 387,
+    "levelOrder": 113,
+    "level": 2,
+    "englishText": "Maintaining FL310 until advised.",
+    "chineseText": "保持高度层 310 ，等指示"
+  },
+  {
+    "blueBookOrder": 388,
+    "levelOrder": 404,
+    "level": 3,
+    "englishText": "Descend to FL170, cross BKM VOR at or above FL210.",
+    "chineseText": "下降到高度层 170 ，在高度层 210 或以上穿越 BKM VOR"
+  },
+  {
+    "blueBookOrder": 389,
+    "levelOrder": 278,
+    "level": 3,
+    "englishText": "Affirm, cross BKM VOR at or above FL190",
+    "chineseText": "同意，在高度层 190 或以上穿越 BKM VOR"
+  },
+  {
+    "blueBookOrder": 390,
+    "levelOrder": 305,
+    "level": 3,
+    "englishText": "Negative, unable to cross BKM VOR below FL170.",
+    "chineseText": "不同意，飞越 BKM VOR  不能低于 高度层 170"
+  },
+  {
+    "blueBookOrder": 391,
+    "levelOrder": 271,
+    "level": 3,
+    "englishText": "Affirm, cross BKM VOR at or before 55",
+    "chineseText": "同意，在 55 分或之前，穿越 BKM"
+  },
+  {
+    "blueBookOrder": 392,
+    "levelOrder": 401,
+    "level": 3,
+    "englishText": "Negative, unable to cross BKM VOR at 43 or later.",
+    "chineseText": "不同意，不能在 43 分或之后穿越 BKM VOR"
+  },
+  {
+    "blueBookOrder": 393,
+    "levelOrder": 511,
+    "level": 4,
+    "englishText": "Request lose time en route due landing delay at destination airport.",
+    "chineseText": "由于目的地机场落地延误，请求在航路上消耗时间"
+  },
+  {
+    "blueBookOrder": 394,
+    "levelOrder": 405,
+    "level": 3,
+    "englishText": "Request lose time en route to finish the checklist.",
+    "chineseText": "请求在航路上消耗时间以完成检查单"
+  },
+  {
+    "blueBookOrder": 395,
+    "levelOrder": 427,
+    "level": 3,
+    "englishText": "Request parallel offset from current track due weather ahead.",
+    "chineseText": "由于前方天气，请求平行偏离当前航迹"
+  },
+  {
+    "blueBookOrder": 396,
+    "levelOrder": 554,
+    "level": 4,
+    "englishText": "Request parallel offset from current airway for 30 minutes due icing condition.",
+    "chineseText": "由于结冰条件，请求平行偏离当前航路"
+  },
+  {
+    "blueBookOrder": 397,
+    "levelOrder": 459,
+    "level": 4,
+    "englishText": "Proceed offset 10 miles right of track until abeam BKM VOR.",
+    "chineseText": "右偏航迹 10mile 直到正切 BKM VOR"
+  },
+  {
+    "blueBookOrder": 398,
+    "levelOrder": 448,
+    "level": 4,
+    "englishText": "Cleared offset 25 miles left of track for 30 minutes.",
+    "chineseText": "可以左偏离航迹 25 英里飞 30 分钟"
+  },
+  {
+    "blueBookOrder": 399,
+    "levelOrder": 462,
+    "level": 4,
+    "englishText": "Offset canceled, turn right to rejoin the A1 before BKM VOR.",
+    "chineseText": "偏航取消，在到达 BKM 之前，右转重新加入 A1 航路"
+  },
+  {
+    "blueBookOrder": 400,
+    "levelOrder": 354,
+    "level": 3,
+    "englishText": "Clear of weather, request to resume flight route.",
+    "chineseText": "已绕飞天气，请求恢复计划航路"
+  },
+  {
+    "blueBookOrder": 401,
+    "levelOrder": 678,
+    "level": 4,
+    "englishText": "Climb to and maintain FL290, re-cleared to track direct to BKM VOR, the rest\nunchanged.",
+    "chineseText": "爬升并保持高度层 290 ，重新许可直飞 BKMVOR，剩下的不变"
+  },
+  {
+    "blueBookOrder": 402,
+    "levelOrder": 155,
+    "level": 2,
+    "englishText": "Estimating crossing LV NDB 1123.",
+    "chineseText": "预计在 1123 分飞越 LV NDB"
+  },
+  {
+    "blueBookOrder": 403,
+    "levelOrder": 564,
+    "level": 4,
+    "englishText": "Passing POU at 43, maintaining FL310, estimating MLT at 55, next NLD.",
+    "chineseText": "在 43 分通过 POU ，  保持高度层 310 ，  预计 55 分到达 MLT ，下一航路点 NLD"
+  },
+  {
+    "blueBookOrder": 404,
+    "levelOrder": 491,
+    "level": 4,
+    "englishText": "BKM 47, FL170 descending to FL120, abeam NLD VOR at 55.\nBKM47",
+    "chineseText": "分，高度层 170 下降到高度层 120 ，  55 分正切 NLD VOR"
+  },
+  {
+    "blueBookOrder": 405,
+    "levelOrder": 139,
+    "level": 2,
+    "englishText": "Report 25 miles from BKM VOR.",
+    "chineseText": "距离 BKM VOR 台 25mile  报告"
+  },
+  {
+    "blueBookOrder": 406,
+    "levelOrder": 269,
+    "level": 3,
+    "englishText": "Report 34 miles from Top of Descent.",
+    "chineseText": "距离下降顶点 34mile 报告"
+  },
+  {
+    "blueBookOrder": 407,
+    "levelOrder": 168,
+    "level": 2,
+    "englishText": "Report crossing 270 radial BKM VOR.",
+    "chineseText": "过 BKM VOR 台 270 径向线报告"
+  },
+  {
+    "blueBookOrder": 408,
+    "levelOrder": 277,
+    "level": 3,
+    "englishText": "Report 28 miles DME 210 radial BKM VOR.\nBKM VOR 210",
+    "chineseText": "度径向线 28mile 报告"
+  },
+  {
+    "blueBookOrder": 409,
+    "levelOrder": 219,
+    "level": 3,
+    "englishText": "Climb to FL220, report passing FL170.",
+    "chineseText": "上升到高度层 220 ，通过高度层 170 报告"
+  },
+  {
+    "blueBookOrder": 410,
+    "levelOrder": 114,
+    "level": 2,
+    "englishText": "Descending immediately to FL190.",
+    "chineseText": "立刻下降到高度层 190"
+  },
+  {
+    "blueBookOrder": 411,
+    "levelOrder": 103,
+    "level": 2,
+    "englishText": "Leaving FL220 for FL190.",
+    "chineseText": "离开高度层 220 ，下降到高度层 190"
+  },
+  {
+    "blueBookOrder": 412,
+    "levelOrder": 642,
+    "level": 4,
+    "englishText": "Request clearance to enter controlled airspace northeast of BKM VOR at FL240 at time\n43.",
+    "chineseText": "请求许可在 43 分 FL430 BKMVOR 台的东北方向 进入管制空域"
+  },
+  {
+    "blueBookOrder": 413,
+    "levelOrder": 483,
+    "level": 4,
+    "englishText": "Remain outside controlled airspace, expect joining clearance at time 55.",
+    "chineseText": "保持在管制空域外，预计在 55 分许可加入"
+  },
+  {
+    "blueBookOrder": 414,
+    "levelOrder": 309,
+    "level": 3,
+    "englishText": "Request to leave controlled airspace by descent.",
+    "chineseText": "请求通过下降离开管制空域"
+  },
+  {
+    "blueBookOrder": 415,
+    "levelOrder": 299,
+    "level": 3,
+    "englishText": "Request to leave controlled airspace by climb.",
+    "chineseText": "请求通过爬升离开管制空域，"
+  },
+  {
+    "blueBookOrder": 416,
+    "levelOrder": 458,
+    "level": 4,
+    "englishText": "Descending to 5000 feet QNH 1014, report passing 7000 feet.",
+    "chineseText": "下降到 5000 英尺，修正海压 1014 ，通过 7000 英尺报告"
+  },
+  {
+    "blueBookOrder": 417,
+    "levelOrder": 134,
+    "level": 2,
+    "englishText": "Request VMC descent to FL60.",
+    "chineseText": "请求目视条件下降到高度层 60"
+  },
+  {
+    "blueBookOrder": 418,
+    "levelOrder": 626,
+    "level": 4,
+    "englishText": "Descending to FL60, maintain VMC FL90 to FL70, report traffic in sight at FL80.",
+    "chineseText": "下降到高度层 60 ，  在高度层 70 和90 之间保持目视气象条件，在高度层 80 看见\n活动飞机报告"
+  },
+  {
+    "blueBookOrder": 419,
+    "levelOrder": 204,
+    "level": 2,
+    "englishText": "Request join airway A1 at DAPRO.",
+    "chineseText": "请求在 DAPRO 加入航路 A1"
+  },
+  {
+    "blueBookOrder": 420,
+    "levelOrder": 643,
+    "level": 4,
+    "englishText": "Cleared to destination airport via DAPRO, flight planned route, FL240, join A1 at\nFL240.",
+    "chineseText": "允许经由 DAPRO  飞行计划航路 飞往目的地 FL240,在 FL240 加入 A1"
+  },
+  {
+    "blueBookOrder": 421,
+    "levelOrder": 441,
+    "level": 4,
+    "englishText": "Remain outside controlled airspace, expect further clearance at 55.",
+    "chineseText": "保持在管制空域外，预计下一步许可时间55 分"
+  },
+  {
+    "blueBookOrder": 422,
+    "levelOrder": 281,
+    "level": 3,
+    "englishText": "If FL240 not available, we accept FL220.",
+    "chineseText": "如果高度层 240 不可用，我们可以接受高度层 220"
+  },
+  {
+    "blueBookOrder": 423,
+    "levelOrder": 566,
+    "level": 4,
+    "englishText": "Cleared to leave A1 via BKM VOR, maintain FL230 while in controlled airspace.",
+    "chineseText": "准许经由 BKMVOR 台离开 A1 ，在管制空域保持高度层 230"
+  },
+  {
+    "blueBookOrder": 424,
+    "levelOrder": 212,
+    "level": 2,
+    "englishText": "Confirm we are under radar control.",
+    "chineseText": "证实我们在雷达管制区"
+  },
+  {
+    "blueBookOrder": 425,
+    "levelOrder": 170,
+    "level": 2,
+    "englishText": "Confirm radar service is terminated.",
+    "chineseText": "证实雷达服务终止"
+  },
+  {
+    "blueBookOrder": 427,
+    "levelOrder": 161,
+    "level": 2,
+    "englishText": "Confirm radar control is resumed.",
+    "chineseText": "证实雷达管制恢复"
+  },
+  {
+    "blueBookOrder": 429,
+    "levelOrder": 2,
+    "level": 2,
+    "englishText": "Affirm RVSM.",
+    "chineseText": "可以 RVSM"
+  },
+  {
+    "blueBookOrder": 430,
+    "levelOrder": 177,
+    "level": 2,
+    "englishText": "Negative RVSM due equipment downgraded.",
+    "chineseText": "由于设备降级，不可使用 RVSM"
+  },
+  {
+    "blueBookOrder": 431,
+    "levelOrder": 174,
+    "level": 2,
+    "englishText": "Request clearance into RVSM airspace.",
+    "chineseText": "请求加入 RVSM 的许可"
+  },
+  {
+    "blueBookOrder": 432,
+    "levelOrder": 67,
+    "level": 2,
+    "englishText": "Unable RVSM due turbulence.",
+    "chineseText": "由于颠簸 RVSM 不可用"
+  },
+  {
+    "blueBookOrder": 433,
+    "levelOrder": 55,
+    "level": 2,
+    "englishText": "Ready to resume RVSM.",
+    "chineseText": "准备恢复 RVSM"
+  },
+  {
+    "blueBookOrder": 435,
+    "levelOrder": 618,
+    "level": 4,
+    "englishText": "At 150W(west) contact San Francisco Radio, primary 3494, secondary 11342.",
+    "chineseText": "在西经 150 度联系旧金山无线电台，主高频 3494 ，备份高频 11342"
+  },
+  {
+    "blueBookOrder": 436,
+    "levelOrder": 126,
+    "level": 2,
+    "englishText": "At 144E(east) squawk 2000.",
+    "chineseText": "东经 144 度，应答机 2000"
+  },
+  {
+    "blueBookOrder": 437,
+    "levelOrder": 11,
+    "level": 2,
+    "englishText": "CPDLC connected.\nCPDLC",
+    "chineseText": "已连接"
+  },
+  {
+    "blueBookOrder": 438,
+    "levelOrder": 300,
+    "level": 3,
+    "englishText": "Continue CPDLC make position report via CPDLC.",
+    "chineseText": "继续 CPDLC ，由 CPDLC 做位置报告"
+  },
+  {
+    "blueBookOrder": 439,
+    "levelOrder": 228,
+    "level": 3,
+    "englishText": "SELCAL CODE EFFG, request SELCAL check.",
+    "chineseText": "选择呼叫代码 EFFC ，请求选呼检查"
+  },
+  {
+    "blueBookOrder": 440,
+    "levelOrder": 383,
+    "level": 3,
+    "englishText": "CPDLC unserviceable, request to revert to voice communication.\nCPDLC",
+    "chineseText": "不工作，请求恢复话音通信"
+  },
+  {
+    "blueBookOrder": 441,
+    "levelOrder": 254,
+    "level": 3,
+    "englishText": "The air conditioning system has malfunctioned.",
+    "chineseText": "空调系统故障"
+  },
+  {
+    "blueBookOrder": 443,
+    "levelOrder": 568,
+    "level": 4,
+    "englishText": "All our air conditioning packs have malfunctioned. Request rapid descent to MEA .",
+    "chineseText": "全部的空调组件均已故障，请求快速下降到最低航路高度"
+  },
+  {
+    "blueBookOrder": 444,
+    "levelOrder": 674,
+    "level": 4,
+    "englishText": "We had a malfunction of one air conditioning pack. Request descent to a lower level.",
+    "chineseText": "有一个空调组件故障了，请求下降至较低高度"
+  },
+  {
+    "blueBookOrder": 445,
+    "levelOrder": 700,
+    "level": 4,
+    "englishText": "We have lost electrical power to the cabin air compressor. Request immediate descent to\n10,000 feet.",
+    "chineseText": "我们失去了客舱空气压缩机的电源，请求立即下降到 10000ft"
+  },
+  {
+    "blueBookOrder": 447,
+    "levelOrder": 669,
+    "level": 4,
+    "englishText": "We have unusual smell from air conditioning packs. Request stop climb at 7000 feet.",
+    "chineseText": "空调组件有异味，请求在 7000ft 停止爬升"
+  },
+  {
+    "blueBookOrder": 448,
+    "levelOrder": 559,
+    "level": 4,
+    "englishText": "Many passengers are suffering from smoke inhalation. Request medical assistance on\narrival.",
+    "chineseText": "很多旅客遭遇烟雾吸入，请求医疗援助在到达时准备就绪"
+  },
+  {
+    "blueBookOrder": 449,
+    "levelOrder": 182,
+    "level": 2,
+    "englishText": "Our pressurization system has malfunctioned.",
+    "chineseText": "我们的增压系统已故障"
+  },
+  {
+    "blueBookOrder": 450,
+    "levelOrder": 365,
+    "level": 3,
+    "englishText": "We have difficulty in controlling the cabin pressure.",
+    "chineseText": "我们控制座舱压力困难"
+  },
+  {
+    "blueBookOrder": 451,
+    "levelOrder": 206,
+    "level": 2,
+    "englishText": "We have a cabin altitude problem.",
+    "chineseText": "我们座舱高度有问题"
+  },
+  {
+    "blueBookOrder": 452,
+    "levelOrder": 503,
+    "level": 4,
+    "englishText": "Our cabin rate of climb has red-lined. Request immediate descent.",
+    "chineseText": "我们的座舱上升率已经到达红线，请求立即下降"
+  },
+  {
+    "blueBookOrder": 453,
+    "levelOrder": 431,
+    "level": 3,
+    "englishText": "We have a slow cabin decompression. Request immediate descent.",
+    "chineseText": "我们出现缓慢失压，请求立即下降"
+  },
+  {
+    "blueBookOrder": 455,
+    "levelOrder": 534,
+    "level": 4,
+    "englishText": "We are now depressurized and will fly a more shallow descent profile.",
+    "chineseText": "我们现在遭遇失压，需要以较平缓的下降剖面飞行"
+  },
+  {
+    "blueBookOrder": 456,
+    "levelOrder": 591,
+    "level": 4,
+    "englishText": "Request descent rate less than 500 feet per minute due to unpressurized cabin.",
+    "chineseText": "由于客舱失压，请求下降率小于 500 英尺每分钟"
+  },
+  {
+    "blueBookOrder": 458,
+    "levelOrder": 413,
+    "level": 3,
+    "englishText": "We have a problem with the avionics ventilation system.",
+    "chineseText": "我们的电子通风系统有问题"
+  },
+  {
+    "blueBookOrder": 459,
+    "levelOrder": 687,
+    "level": 4,
+    "englishText": "We have an avionics ventilation problem. The skin heat-exchangers and blower fan have\nfailed.",
+    "chineseText": "我们有电子通风问题，蒙皮热交换器和通风扇坏了"
+  },
+  {
+    "blueBookOrder": 460,
+    "levelOrder": 560,
+    "level": 4,
+    "englishText": "The avionics ventilation is unserviceable. Request diversion to the closest suitable\nairport.",
+    "chineseText": "电子通风故障，请求改航到就近合适机场"
+  },
+  {
+    "blueBookOrder": 461,
+    "levelOrder": 473,
+    "level": 4,
+    "englishText": "We have severe vibration coming from the avionics ventilation fan.",
+    "chineseText": "我们的电子通风扇严重抖动"
+  },
+  {
+    "blueBookOrder": 462,
+    "levelOrder": 412,
+    "level": 3,
+    "englishText": "There are unusual noises coming from the avionics bay.",
+    "chineseText": "电子设备舱出现异常噪音"
+  },
+  {
+    "blueBookOrder": 463,
+    "levelOrder": 314,
+    "level": 3,
+    "englishText": "Our FMS has malfunctioned. Request radar vectors.",
+    "chineseText": "飞行管理系统故障，请求雷达引导"
+  },
+  {
+    "blueBookOrder": 464,
+    "levelOrder": 175,
+    "level": 2,
+    "englishText": "Request further climb due wind-shear.",
+    "chineseText": "由于风切变请求进一步爬升"
+  },
+  {
+    "blueBookOrder": 465,
+    "levelOrder": 380,
+    "level": 3,
+    "englishText": "Unable to maintain altitude, request leaving RVSM airspace.",
+    "chineseText": "无法保持高度，请求离开 RVSM 空域"
+  },
+  {
+    "blueBookOrder": 466,
+    "levelOrder": 288,
+    "level": 3,
+    "englishText": "We cannot make RNP approach due equipment.",
+    "chineseText": "由于设备原因，我们无法使用 RNP 进近"
+  },
+  {
+    "blueBookOrder": 467,
+    "levelOrder": 543,
+    "level": 4,
+    "englishText": "Our navigation accuracy is low. Request to climb to minimum safe altitude.",
+    "chineseText": "我们的导航精度低，请求爬升到最低安全高度"
+  },
+  {
+    "blueBookOrder": 468,
+    "levelOrder": 681,
+    "level": 4,
+    "englishText": "We have a navigation map shift, unable to perform the RNAV approach. Request radar\nvectors.",
+    "chineseText": "我们有导航地图漂移，不能执行 RNAV 进近，请求雷达引导"
+  },
+  {
+    "blueBookOrder": 469,
+    "levelOrder": 656,
+    "level": 4,
+    "englishText": "Inertial reference system has failed. We are navigating on raw data. Request\nconventional approach.",
+    "chineseText": "惯性基准系统失效了，  我们正在使用原始数据导航，请求传统进近"
+  },
+  {
+    "blueBookOrder": 471,
+    "levelOrder": 705,
+    "level": 4,
+    "englishText": "The ILS signal seems to be very unstable. Did any other pilot report a similar situation?",
+    "chineseText": "盲降信号似乎非常不稳定，有其他飞行员报告类似情况吗？"
+  },
+  {
+    "blueBookOrder": 473,
+    "levelOrder": 289,
+    "level": 3,
+    "englishText": "The flight path is unstable. Going around.",
+    "chineseText": "飞行轨迹不稳定，复飞了"
+  },
+  {
+    "blueBookOrder": 474,
+    "levelOrder": 449,
+    "level": 4,
+    "englishText": "We made a missed approach due to unstable ILS signals.",
+    "chineseText": "由于盲降信号不稳定，我们执行了复飞"
+  },
+  {
+    "blueBookOrder": 475,
+    "levelOrder": 714,
+    "level": 4,
+    "englishText": "The ILS signal was unstable. Request approach to another runway or request another\ntype of approach.",
+    "chineseText": "盲降信号不稳定 请求近进到另一条跑道，或者换另一仲进近方式"
+  },
+  {
+    "blueBookOrder": 476,
+    "levelOrder": 575,
+    "level": 4,
+    "englishText": "The DME indication is not correct. Confirm the DME is still in service.\nDME",
+    "chineseText": "显示不正确，证实 DME 还在运行中"
+  },
+  {
+    "blueBookOrder": 477,
+    "levelOrder": 537,
+    "level": 4,
+    "englishText": "We have lost our flight plan after a flight management computer reset.",
+    "chineseText": "由于飞行管理计算机重新设置，飞行计划丢失"
+  },
+  {
+    "blueBookOrder": 478,
+    "levelOrder": 645,
+    "level": 4,
+    "englishText": "We need a few minutes to reprogram the flight management computers. Request radar\nvectors.",
+    "chineseText": "我们需要几分钟对飞行管理计算机进行重新编程，  请求雷达引导"
+  },
+  {
+    "blueBookOrder": 479,
+    "levelOrder": 614,
+    "level": 4,
+    "englishText": "We need to reconfigure the flight management computers for approach. Request holding\ninstructions.",
+    "chineseText": "进近前我们需要重新设置飞行管理计算机，请求等待指令"
+  },
+  {
+    "blueBookOrder": 480,
+    "levelOrder": 636,
+    "level": 4,
+    "englishText": "We are now flying with basic navigation due to systems failure. Request radar vectors.",
+    "chineseText": "由于系统失效，我们正在使用基本导航飞行，  请求雷达引导"
+  },
+  {
+    "blueBookOrder": 482,
+    "levelOrder": 544,
+    "level": 4,
+    "englishText": "We do not meet GPS approach requirement due to flight crew qualifications.",
+    "chineseText": "由于飞行员资质原因，我们不符合 GPS 进近要求"
+  },
+  {
+    "blueBookOrder": 483,
+    "levelOrder": 509,
+    "level": 4,
+    "englishText": "Our Airline policy does not allow us to perform CAT IIIC approach.",
+    "chineseText": "我们的公司政策不允许我们执行 IIIC 类进近"
+  },
+  {
+    "blueBookOrder": 484,
+    "levelOrder": 252,
+    "level": 3,
+    "englishText": "Our operations manual forbids this procedure.",
+    "chineseText": "我们的运行手册禁止该程序"
+  },
+  {
+    "blueBookOrder": 485,
+    "levelOrder": 368,
+    "level": 3,
+    "englishText": "Our Aviation Authority does not permit this procedure.",
+    "chineseText": "我们航空当局不允许该程序"
+  },
+  {
+    "blueBookOrder": 486,
+    "levelOrder": 545,
+    "level": 4,
+    "englishText": "We are unable to conform to the noise abatement procedure due performance.",
+    "chineseText": "由于性能原因，我们不能遵守降噪程序"
+  },
+  {
+    "blueBookOrder": 487,
+    "levelOrder": 585,
+    "level": 4,
+    "englishText": "We are not qualified for CAT IIIB approach and auto-land. Request diversion.",
+    "chineseText": "我们不具备 IIIB 类进近和自动着陆资格，请求改航"
+  },
+  {
+    "blueBookOrder": 488,
+    "levelOrder": 583,
+    "level": 4,
+    "englishText": "Our VHF number One receiver has failed. We are no longer monitoring 121.5.",
+    "chineseText": "我们的甚高频 1 号接收机失效，不再守听 121.5"
+  },
+  {
+    "blueBookOrder": 489,
+    "levelOrder": 375,
+    "level": 3,
+    "englishText": "All stations, transmitting blind due to receiver failure.",
+    "chineseText": "所有各台，由于接收机失效，盲发"
+  },
+  {
+    "blueBookOrder": 490,
+    "levelOrder": 637,
+    "level": 4,
+    "englishText": "All of our VHF transmitters have failed, now transmitting on HF radio. Please respond.",
+    "chineseText": "所有的甚高频发射机都失效了，  现在使用高频无线电发话，  请回答"
+  },
+  {
+    "blueBookOrder": 491,
+    "levelOrder": 485,
+    "level": 4,
+    "englishText": "Our SELCAL has malfunctioned. We will continue monitoring your frequency.",
+    "chineseText": "我们的选择呼叫系统失效，我们将继续守听你的频率"
+  },
+  {
+    "blueBookOrder": 492,
+    "levelOrder": 332,
+    "level": 3,
+    "englishText": "We are receiving an ELT signal on 121.5.",
+    "chineseText": "我们正在 121.5 频率接收一个紧急定位发射机信号"
+  },
+  {
+    "blueBookOrder": 493,
+    "levelOrder": 395,
+    "level": 3,
+    "englishText": "We are picking up a broadcast signal on 121.5.",
+    "chineseText": "我们在 121.5 里提取到一个广播信号"
+  },
+  {
+    "blueBookOrder": 494,
+    "levelOrder": 555,
+    "level": 4,
+    "englishText": "Our satellite phone is unserviceable. We are unable to call company operations.",
+    "chineseText": "我们的卫星电话故障了，无法联系公司运控部门"
+  },
+  {
+    "blueBookOrder": 495,
+    "levelOrder": 525,
+    "level": 4,
+    "englishText": "Our data-link has malfunctioned. Request re-release the flight plan by voice.",
+    "chineseText": "我们的数据链故障了，申请话音重新发布飞行计划"
+  },
+  {
+    "blueBookOrder": 496,
+    "levelOrder": 435,
+    "level": 3,
+    "englishText": "Our data-link has malfunctioned. Request ATC clearance by voice.",
+    "chineseText": "我们的数据链故障了，申请话音发布放行许可"
+  },
+  {
+    "blueBookOrder": 497,
+    "levelOrder": 460,
+    "level": 4,
+    "englishText": "My apologies, I wasn",
+    "chineseText": "’t aware the boom mike was transmitting.\n抱歉，我没有意识到吊挂式话筒正在发话"
+  },
+  {
+    "blueBookOrder": 498,
+    "levelOrder": 371,
+    "level": 3,
+    "englishText": "Sorry for blocking the frequency due microphone jammed.",
+    "chineseText": "抱歉占用此频率，话筒故障了"
+  },
+  {
+    "blueBookOrder": 499,
+    "levelOrder": 142,
+    "level": 2,
+    "englishText": "We have an electrical failure.",
+    "chineseText": "我们电力失效了"
+  },
+  {
+    "blueBookOrder": 501,
+    "levelOrder": 515,
+    "level": 4,
+    "englishText": "Request diversion to the nearest suitable airport due AC BUS failure.",
+    "chineseText": "由于交流汇流条失效，请求备降到就近合适机场"
+  },
+  {
+    "blueBookOrder": 502,
+    "levelOrder": 533,
+    "level": 4,
+    "englishText": "We are not supplying power to our DC BUS. Request priority landing.",
+    "chineseText": "我们不再为直流汇流条供电，申请优先着陆"
+  },
+  {
+    "blueBookOrder": 503,
+    "levelOrder": 517,
+    "level": 4,
+    "englishText": "We have a problem with the aircraft battery. Request priority landing.",
+    "chineseText": "我们的飞机电瓶有问题，请求优先着陆"
+  },
+  {
+    "blueBookOrder": 504,
+    "levelOrder": 666,
+    "level": 4,
+    "englishText": "One of our transformers has failed. I",
+    "chineseText": "’ll let you know if a diversion is required.\n有一个变压器坏了，如果需要备降我会告诉你的"
+  },
+  {
+    "blueBookOrder": 506,
+    "levelOrder": 710,
+    "level": 4,
+    "englishText": "We are operating with only the emergency generator. Request track direct to final,\nRunway 26.",
+    "chineseText": "我们仅依靠紧急发电机运转，请求直飞五边，跑道 26"
+  },
+  {
+    "blueBookOrder": 507,
+    "levelOrder": 712,
+    "level": 4,
+    "englishText": "We are flying with batteries only. Is there any airport available within 25 minutes of\nflying?",
+    "chineseText": "我们仅依靠电瓶飞行，有没有 25 分钟之内可以飞抵的机场？"
+  },
+  {
+    "blueBookOrder": 508,
+    "levelOrder": 660,
+    "level": 4,
+    "englishText": "If there is no airport within 100 miles, we have to make a forced landing.",
+    "chineseText": "如果 100 英里以内没有机场，我们将不得不进行迫降"
+  },
+  {
+    "blueBookOrder": 511,
+    "levelOrder": 719,
+    "level": 4,
+    "englishText": "We have cut off the electrical system to the cabin and the onboard fire is under control.",
+    "chineseText": "我们已经切断了客舱的电力系统，  机上火情已经得到控制"
+  },
+  {
+    "blueBookOrder": 512,
+    "levelOrder": 635,
+    "level": 4,
+    "englishText": "We had an electrical fire from the galley, now extinguished. Request return to land.",
+    "chineseText": "我们的厨房电力起火，现在已经扑灭，  请求返航"
+  },
+  {
+    "blueBookOrder": 513,
+    "levelOrder": 578,
+    "level": 4,
+    "englishText": "There was a fire from the avionics bay. Request radar vectors for final.",
+    "chineseText": "航电设备舱起火，请求雷达引导至五边"
+  },
+  {
+    "blueBookOrder": 514,
+    "levelOrder": 450,
+    "level": 4,
+    "englishText": "We have had a bird strike. Our windshield has cracked.",
+    "chineseText": "我们遭遇鸟击，风挡碎裂"
+  },
+  {
+    "blueBookOrder": 519,
+    "levelOrder": 655,
+    "level": 4,
+    "englishText": "We cannot extinguish the engine fire. Request priority landing and emergency services\non arrival.",
+    "chineseText": "我们不能扑灭发动机火情，请求优先着陆和紧急援助到场"
+  },
+  {
+    "blueBookOrder": 522,
+    "levelOrder": 540,
+    "level": 4,
+    "englishText": "The APU is still on fire. We are evacuating. Request emergency services.\nAPU",
+    "chineseText": "仍然起火，我们正在撤离，请求紧急服务"
+  },
+  {
+    "blueBookOrder": 524,
+    "levelOrder": 682,
+    "level": 4,
+    "englishText": "A passenger ignited the lavatory waste bin. Advise the airport police to await our arrival.",
+    "chineseText": "一名乘客点燃了厕所的垃圾桶，告诉机场警察等待我们到场"
+  },
+  {
+    "blueBookOrder": 526,
+    "levelOrder": 632,
+    "level": 4,
+    "englishText": "We have smoke coming from our avionics bay. We are evacuating. Request fire trucks.",
+    "chineseText": "我们的航电设备舱冒烟了，  我们正在撤离，请求消防车"
+  },
+  {
+    "blueBookOrder": 527,
+    "levelOrder": 592,
+    "level": 4,
+    "englishText": "We have smoke coming from our avionics bay. We are disembarking the passengers.",
+    "chineseText": "我们的航电设备舱出现烟雾，我们正在撤离旅客。"
+  },
+  {
+    "blueBookOrder": 528,
+    "levelOrder": 506,
+    "level": 4,
+    "englishText": "Request descent to 10000 feet to ventilate the aircraft due smoke.",
+    "chineseText": "由于烟雾，请求下降到 10000 英尺使飞机得到通风。"
+  },
+  {
+    "blueBookOrder": 529,
+    "levelOrder": 664,
+    "level": 4,
+    "englishText": "We have emptied most of our fire extinguishers, but the cabin fire is still on.",
+    "chineseText": "我们释放了大部分灭火器，但是客舱的火仍然存在"
+  },
+  {
+    "blueBookOrder": 530,
+    "levelOrder": 221,
+    "level": 3,
+    "englishText": "We are having flight control problems.",
+    "chineseText": "我们有飞行操纵问题。"
+  },
+  {
+    "blueBookOrder": 531,
+    "levelOrder": 609,
+    "level": 4,
+    "englishText": "Our flight control computers are not functioning well. We are having difficulty\nmaintainin level flight, unable RVSM.",
+    "chineseText": "我们的飞行控制计算机运转不正常，我们保持平飞有问题，不能在 RVSM 空域飞\n行"
+  },
+  {
+    "blueBookOrder": 533,
+    "levelOrder": 706,
+    "level": 4,
+    "englishText": "The aircraft has a tendency to roll to the right. I need additional airspace to maneuver.",
+    "chineseText": "飞机有向右滚转的趋势，  我需要额外的空域机动"
+  },
+  {
+    "blueBookOrder": 535,
+    "levelOrder": 542,
+    "level": 4,
+    "englishText": "We cannot fully extend the flaps. Request the longest runway for landing.",
+    "chineseText": "我们不能完全放出襟翼，申请使用最长的跑道落地。"
+  },
+  {
+    "blueBookOrder": 537,
+    "levelOrder": 692,
+    "level": 4,
+    "englishText": "Request high speed approach. Part of our flight control surfaces have separated from the\nwing.",
+    "chineseText": "请求高速近进，部分操纵面和机翼分离了"
+  },
+  {
+    "blueBookOrder": 539,
+    "levelOrder": 607,
+    "level": 4,
+    "englishText": "Request vectors for long final. We are controlling the airplane with mechanical backup.",
+    "chineseText": "请求雷达引导至长五边，我们正用机械备用设备操纵飞机"
+  },
+  {
+    "blueBookOrder": 541,
+    "levelOrder": 649,
+    "level": 4,
+    "englishText": "We have a problem with yaw damping. The aircraft is oscillating severely. Request\ndiversion.",
+    "chineseText": "我们的偏航阻尼有问题，  飞机剧烈的摇摆，请求备降"
+  },
+  {
+    "blueBookOrder": 543,
+    "levelOrder": 453,
+    "level": 4,
+    "englishText": "Some of our fuel pumps have low pressure. Request descent.",
+    "chineseText": "一些燃油泵压力低，请求下降。"
+  },
+  {
+    "blueBookOrder": 544,
+    "levelOrder": 599,
+    "level": 4,
+    "englishText": "We have a problem with fuel temperature. Request holding position on the taxiway.",
+    "chineseText": "我们的燃油温度有问题，请求在滑行道上原地等待。"
+  },
+  {
+    "blueBookOrder": 545,
+    "levelOrder": 301,
+    "level": 3,
+    "englishText": "We are leaking fuel slowly. Request diversion.",
+    "chineseText": "我们正慢速漏油，请求改航。"
+  },
+  {
+    "blueBookOrder": 554,
+    "levelOrder": 663,
+    "level": 4,
+    "englishText": "We might have a fuel leak near the wing root. Request fire trucks on arrival.",
+    "chineseText": "我们可能在翼根附近漏油了，  请求消防车到场"
+  },
+  {
+    "blueBookOrder": 556,
+    "levelOrder": 688,
+    "level": 4,
+    "englishText": "We are evacuating. Advise emergency personnel that fuel odors are still present in the\ncabin.",
+    "chineseText": "我们正在撤离，告诉紧急人员，客舱里仍然有燃油的味道"
+  },
+  {
+    "blueBookOrder": 557,
+    "levelOrder": 580,
+    "level": 4,
+    "englishText": "We are too heavy for landing. Request fuel-dump at the fuel dumping area.",
+    "chineseText": "我们的着陆重量过重，请求在放油区域应急放油。"
+  },
+  {
+    "blueBookOrder": 558,
+    "levelOrder": 531,
+    "level": 4,
+    "englishText": "Request climb for dumping fuel and vectors to the fuel dump zone.",
+    "chineseText": "请求爬升进行应急放油，雷达引导至放油区域。"
+  },
+  {
+    "blueBookOrder": 559,
+    "levelOrder": 662,
+    "level": 4,
+    "englishText": "We need about 18 minutes to jettison fuel before coming in for the approach.",
+    "chineseText": "开始进近之前我们需要大约 18 分钟放油"
+  },
+  {
+    "blueBookOrder": 560,
+    "levelOrder": 707,
+    "level": 4,
+    "englishText": "We cannot shut off the fuel dump valve. Request radar vectors for short final, Runway\n17.",
+    "chineseText": "我们不能关断放油活门，请求雷达引导至短五边，跑道 17"
+  },
+  {
+    "blueBookOrder": 561,
+    "levelOrder": 593,
+    "level": 4,
+    "englishText": "We are indicating fuel filter clog. Request descent and to maintain high speed.",
+    "chineseText": "我们显示有燃油过滤阻塞，请求下降并保持大速度。"
+  },
+  {
+    "blueBookOrder": 562,
+    "levelOrder": 343,
+    "level": 3,
+    "englishText": "Our left engine failed due to fuel starvation.",
+    "chineseText": "由于燃油不足，左发失效"
+  },
+  {
+    "blueBookOrder": 563,
+    "levelOrder": 587,
+    "level": 4,
+    "englishText": "We are near the freezing temperature of jet fuel. Request descent to FL 390.",
+    "chineseText": "喷气发动机燃油接近冰点温度，请求下降到高度层 390"
+  },
+  {
+    "blueBookOrder": 564,
+    "levelOrder": 410,
+    "level": 3,
+    "englishText": "We suspect there is contamination in our fuel tanks.",
+    "chineseText": "我们怀疑油箱燃油污染"
+  },
+  {
+    "blueBookOrder": 565,
+    "levelOrder": 428,
+    "level": 3,
+    "englishText": "One of our hydraulic systems has exceeded temperature limits.",
+    "chineseText": "我们的一个液压系统超过温度限制"
+  },
+  {
+    "blueBookOrder": 566,
+    "levelOrder": 397,
+    "level": 3,
+    "englishText": "We have shut down one of the hydraulic systems.",
+    "chineseText": "我们已经关断了一个液压系统"
+  },
+  {
+    "blueBookOrder": 567,
+    "levelOrder": 538,
+    "level": 4,
+    "englishText": "The backup hydraulic system is operational but we still want to divert.",
+    "chineseText": "备份液压系统工作，但我们仍然需要改航"
+  },
+  {
+    "blueBookOrder": 570,
+    "levelOrder": 480,
+    "level": 4,
+    "englishText": "Two of our hydraulic systems have failed. Request immediate diversion.",
+    "chineseText": "我们有两套液压系统失效，请求改航"
+  },
+  {
+    "blueBookOrder": 572,
+    "levelOrder": 633,
+    "level": 4,
+    "englishText": "Request the longest runway and vectors for a wide downwind due to hydraulic failure.",
+    "chineseText": "由于液压失效，  请求最长的跑道，  雷达引导至宽三边"
+  },
+  {
+    "blueBookOrder": 573,
+    "levelOrder": 594,
+    "level": 4,
+    "englishText": "We still have only one hydraulic system. Request the longest runway for landing.",
+    "chineseText": "我们仍然只有一套液压系统，请求最长跑道着陆。"
+  },
+  {
+    "blueBookOrder": 574,
+    "levelOrder": 686,
+    "level": 4,
+    "englishText": "Our left engine anti-ice system has failed. Request immediate climb to leave the icing\narea.",
+    "chineseText": "左发防冰故障了，请求立即爬升以脱离结冰区域"
+  },
+  {
+    "blueBookOrder": 575,
+    "levelOrder": 684,
+    "level": 4,
+    "englishText": "We must descend immediately to exit icing conditions. Our right engine bleed air has\nfailed.",
+    "chineseText": "我们必须立刻下降以脱离结冰区域，我们的右发引气故障了"
+  },
+  {
+    "blueBookOrder": 579,
+    "levelOrder": 588,
+    "level": 4,
+    "englishText": "Our pitot static heating system has failed. We might have an altitude error.",
+    "chineseText": "我们的皮托静压加温系统故障，我们可能会有高度误差"
+  },
+  {
+    "blueBookOrder": 581,
+    "levelOrder": 541,
+    "level": 4,
+    "englishText": "I had to abort takeoff because I didn",
+    "chineseText": "’t receive any airspeed indication.\n我不得不中断起飞，因为我无法看到任何速度指示"
+  },
+  {
+    "blueBookOrder": 582,
+    "levelOrder": 621,
+    "level": 4,
+    "englishText": "We have an error in our airspeed. Request to climb to minimum safe altitude.",
+    "chineseText": "空速有误差，请求爬升到最低安全高度"
+  },
+  {
+    "blueBookOrder": 583,
+    "levelOrder": 691,
+    "level": 4,
+    "englishText": "We have master warning lights in the cockpit. Request landing at the nearest suitable\nairport.",
+    "chineseText": "驾驶舱里有主警告，请求就近合适机场着陆"
+  },
+  {
+    "blueBookOrder": 584,
+    "levelOrder": 617,
+    "level": 4,
+    "englishText": "We have a master caution. I will notify you if a diversion is required.",
+    "chineseText": "我们有一个主警告灯亮了，如果需要改航我会告知你。"
+  },
+  {
+    "blueBookOrder": 585,
+    "levelOrder": 650,
+    "level": 4,
+    "englishText": "Some of our instruments are not indicating correctly. Request level off to perform\nchecklist.",
+    "chineseText": "部分仪表不能正确的显示，  请求改平飞去做检查单"
+  },
+  {
+    "blueBookOrder": 586,
+    "levelOrder": 680,
+    "level": 4,
+    "englishText": "Two of our display units have failed. We are no longer RNP qualified. Request\ndiversion.",
+    "chineseText": "有两个显示器坏了，我们不再具备 RNP 的资格，请求备降"
+  },
+  {
+    "blueBookOrder": 587,
+    "levelOrder": 457,
+    "level": 4,
+    "englishText": "We made the go around due to navigation accuracy downgrade.",
+    "chineseText": "由于导航精度降低，我们复飞了"
+  },
+  {
+    "blueBookOrder": 588,
+    "levelOrder": 447,
+    "level": 4,
+    "englishText": "We made the go around due to FMS position error.",
+    "chineseText": "我们复飞是因为飞行管理系统位置误差"
+  },
+  {
+    "blueBookOrder": 589,
+    "levelOrder": 571,
+    "level": 4,
+    "englishText": "We made the go around due to map drift on our navigation display.",
+    "chineseText": "我们复飞是因为导航显示上的地图漂移"
+  },
+  {
+    "blueBookOrder": 590,
+    "levelOrder": 389,
+    "level": 3,
+    "englishText": "We made the go around due to GPS error.",
+    "chineseText": "我们复飞了是因为 GPS 误差"
+  },
+  {
+    "blueBookOrder": 591,
+    "levelOrder": 454,
+    "level": 4,
+    "englishText": "We made the go around due to lateral deviation exceedance.",
+    "chineseText": "我们复飞是因为横向偏差超出限制"
+  },
+  {
+    "blueBookOrder": 592,
+    "levelOrder": 390,
+    "level": 3,
+    "englishText": "We made the go around due to CDU failure.",
+    "chineseText": "我们复飞是因为 CDU 故障"
+  },
+  {
+    "blueBookOrder": 593,
+    "levelOrder": 539,
+    "level": 4,
+    "englishText": "We made the go around because we exceeded the vertical deviation limit.",
+    "chineseText": "我们复飞是因为我们超出了纵向偏离限制"
+  },
+  {
+    "blueBookOrder": 594,
+    "levelOrder": 474,
+    "level": 4,
+    "englishText": "We no longer have altitude warning. Request leaving RVSM airspace.",
+    "chineseText": "我们不再具有高度警告，请求离开 RVSM 空域"
+  },
+  {
+    "blueBookOrder": 595,
+    "levelOrder": 654,
+    "level": 4,
+    "englishText": "We have autopilot disconnection. We are no longer RVSM qualified. Request leaving\nRVSM airspace.",
+    "chineseText": "我们的自动驾驶断开了，  我们不再具备 RVSM 的资质，  请求离开 RVSM 空域"
+  },
+  {
+    "blueBookOrder": 596,
+    "levelOrder": 443,
+    "level": 4,
+    "englishText": "Our landing capability has degraded. Request terminate our approach.",
+    "chineseText": "我们的着陆能力降级，申请终止进近"
+  },
+  {
+    "blueBookOrder": 597,
+    "levelOrder": 604,
+    "level": 4,
+    "englishText": "Request to climb to minimum safe altitude due to malfunction of navigation computers.",
+    "chineseText": "由于导航计算机故障，申请爬升到最低安全高度"
+  },
+  {
+    "blueBookOrder": 598,
+    "levelOrder": 514,
+    "level": 4,
+    "englishText": "We performed the go-around because we had a ground proximity warning.",
+    "chineseText": "我们执行了复飞是因为出现了近地警告"
+  },
+  {
+    "blueBookOrder": 599,
+    "levelOrder": 698,
+    "level": 4,
+    "englishText": "We have conflicting traffic at one o",
+    "chineseText": "’clock, 6 miles, descending. Request heading 130 for\navoidance.\n我们有冲突的飞机，在 1 点钟方位，相距 6 英里，正在下降，请求航向 130 以避让"
+  },
+  {
+    "blueBookOrder": 600,
+    "levelOrder": 653,
+    "level": 4,
+    "englishText": "We have conflicting traffic at eleven o",
+    "chineseText": "’clock, 8 miles, climbing. Request vectors for\navoidance.  我们有一个冲突的飞机在 11 点方向，  相距 8 英里，  请求雷达引导以\n避让"
+  },
+  {
+    "blueBookOrder": 601,
+    "levelOrder": 715,
+    "level": 4,
+    "englishText": "Traffic at our twelve o",
+    "chineseText": "’clock, 10 miles, climbing. Should we expedite our descent to\ncross altitudes?\n飞机在我们的 12 点方位，正在爬升，我们应该加速下降穿越高度吗"
+  },
+  {
+    "blueBookOrder": 602,
+    "levelOrder": 19,
+    "level": 2,
+    "englishText": "Unable, TCAS RA.",
+    "chineseText": "不同意，TCAC RA 激活"
+  },
+  {
+    "blueBookOrder": 603,
+    "levelOrder": 372,
+    "level": 3,
+    "englishText": "We are clear of conflict. Request further instructions.",
+    "chineseText": "我们已脱离冲突，请求进一步指令"
+  },
+  {
+    "blueBookOrder": 605,
+    "levelOrder": 596,
+    "level": 4,
+    "englishText": "We are having abnormal engine indications. Request to reduce speed to 250 knots.",
+    "chineseText": "我们的发动机显示不正常，请求减速到250 节"
+  },
+  {
+    "blueBookOrder": 606,
+    "levelOrder": 469,
+    "level": 4,
+    "englishText": "Our engine parameters are unstable. Request stop climb at FL220.",
+    "chineseText": "我们的发动机参数不稳定，请求在高度层 220 停止下降"
+  },
+  {
+    "blueBookOrder": 607,
+    "levelOrder": 595,
+    "level": 4,
+    "englishText": "Our oil pressure reading is lower than normal. Request hold at present position.",
+    "chineseText": "我们的滑油压力读数低于正常值，请求原地等待"
+  },
+  {
+    "blueBookOrder": 608,
+    "levelOrder": 602,
+    "level": 4,
+    "englishText": "The oil temperature is higher than normal. We are monitoring other engine parameters.",
+    "chineseText": "滑油温度高于正常值，我们正在监控其他发动机参数"
+  },
+  {
+    "blueBookOrder": 610,
+    "levelOrder": 467,
+    "level": 4,
+    "englishText": "We are reading high engine vibration. Request to delay takeoff.",
+    "chineseText": "发动机抖动显示读数高，请求推迟起飞"
+  },
+  {
+    "blueBookOrder": 611,
+    "levelOrder": 430,
+    "level": 3,
+    "englishText": "Cabin altitude is increasing abnormally. Request to level off.",
+    "chineseText": "座舱高度异常增高，请求改平飞"
+  },
+  {
+    "blueBookOrder": 612,
+    "levelOrder": 324,
+    "level": 3,
+    "englishText": "Our instruments indicate excessive high cabin altitude.",
+    "chineseText": "仪表显示座舱高度过高"
+  },
+  {
+    "blueBookOrder": 613,
+    "levelOrder": 329,
+    "level": 3,
+    "englishText": "Our instrument indicates abnormal cabin pressure differential.",
+    "chineseText": "仪表显示有不正常的座舱压差"
+  },
+  {
+    "blueBookOrder": 615,
+    "levelOrder": 519,
+    "level": 4,
+    "englishText": "Cockpit oxygen cylinder pressure is low. Request to return for landing.",
+    "chineseText": "驾驶舱氧气瓶压力低，请求返航"
+  },
+  {
+    "blueBookOrder": 616,
+    "levelOrder": 677,
+    "level": 4,
+    "englishText": "We are holding at present position. It appears one of the over-wing exits has unlocked.",
+    "chineseText": "我们正在原地等待，似乎有一个翼上紧急出口被打开了"
+  },
+  {
+    "blueBookOrder": 620,
+    "levelOrder": 693,
+    "level": 4,
+    "englishText": "Our brakes have seized. The tyres might burst during touchdown. Request fire trucks on\narrival.",
+    "chineseText": "刹车卡住了，接地过程中可能出现爆胎，请求消防车到场"
+  },
+  {
+    "blueBookOrder": 622,
+    "levelOrder": 625,
+    "level": 4,
+    "englishText": "We have exhausted all options. We will land without the nose gear fully locked.",
+    "chineseText": "我们已经尝尽所有选项，我们将会在前轮没有完全锁住的情况下着陆"
+  },
+  {
+    "blueBookOrder": 623,
+    "levelOrder": 510,
+    "level": 4,
+    "englishText": "We cannot extend the left landing gear. Request foaming the runway.",
+    "chineseText": "我们不能放出左起落架，申请在跑道上喷洒泡沫"
+  },
+  {
+    "blueBookOrder": 624,
+    "levelOrder": 432,
+    "level": 3,
+    "englishText": "Request diversion to a nearby airport with foaming capability.",
+    "chineseText": "申请备降到就近能够喷洒防火泡沫的机场"
+  },
+  {
+    "blueBookOrder": 626,
+    "levelOrder": 685,
+    "level": 4,
+    "englishText": "The tyres are deflated. We will have to hold at present position for maintenance\ninspection.",
+    "chineseText": "轮胎漏气了，我们将原地等待机务检查"
+  },
+  {
+    "blueBookOrder": 627,
+    "levelOrder": 493,
+    "level": 4,
+    "englishText": "I think we blew a nose wheel tyre. Request holding position.",
+    "chineseText": "我认为我们的前轮爆胎了，申请原地等待"
+  },
+  {
+    "blueBookOrder": 628,
+    "levelOrder": 500,
+    "level": 4,
+    "englishText": "We no longer have airspeed and altitude on our primary displays.",
+    "chineseText": "我们的主显示器上没有空速和高度的显示了"
+  },
+  {
+    "blueBookOrder": 629,
+    "levelOrder": 429,
+    "level": 3,
+    "englishText": "We have errors with our navigation. Request radar monitoring.",
+    "chineseText": "我们的导航有误差，申请雷达监控"
+  },
+  {
+    "blueBookOrder": 630,
+    "levelOrder": 646,
+    "level": 4,
+    "englishText": "Our inertial reference system has failed, unable GPS approach. Request ILS or VOR\napproach.",
+    "chineseText": "惯性基准系统失效了，  不能 GPS 进近，  请求 ILS 或者 VOR 进近"
+  },
+  {
+    "blueBookOrder": 631,
+    "levelOrder": 496,
+    "level": 4,
+    "englishText": "We made the go around because the GPWS warning was triggered.",
+    "chineseText": "我们复飞是因为出发了近地警告系统"
+  },
+  {
+    "blueBookOrder": 632,
+    "levelOrder": 600,
+    "level": 4,
+    "englishText": "We have to recalibrate our instruments. Request to level off and maintain heading.",
+    "chineseText": "我们需要重新校准仪表，申请改平飞保持航向"
+  },
+  {
+    "blueBookOrder": 633,
+    "levelOrder": 527,
+    "level": 4,
+    "englishText": "Our ADS-B transmitter appears to be malfunctioning. Terminating further ADS-B\ntransmissions.",
+    "chineseText": "我们的 ADSB 发射机似乎出现故障，停止继续使用ADSB 发话"
+  },
+  {
+    "blueBookOrder": 634,
+    "levelOrder": 482,
+    "level": 4,
+    "englishText": "ADS-B equipment degradation, will advise when able to resume operations.\nADSB",
+    "chineseText": "设备降级，当能够恢复运行时将告知"
+  },
+  {
+    "blueBookOrder": 635,
+    "levelOrder": 187,
+    "level": 2,
+    "englishText": "GPS unreliable, terminating ADS-B transmissions.\nGPS",
+    "chineseText": "不可靠，终止 ADSB 发话"
+  },
+  {
+    "blueBookOrder": 636,
+    "levelOrder": 550,
+    "level": 4,
+    "englishText": "Our ADS-B has malfunctioned. Is there any weather advisory at our destination?",
+    "chineseText": "我们的 ADSB 故障了，请求目的地机场天气报告"
+  },
+  {
+    "blueBookOrder": 637,
+    "levelOrder": 548,
+    "level": 4,
+    "englishText": "We made an overshoot because our ADS-B indicated a possible runway incursion.",
+    "chineseText": "我们复飞了是因为，ADSB 显示可能会有跑道入侵"
+  },
+  {
+    "blueBookOrder": 639,
+    "levelOrder": 608,
+    "level": 4,
+    "englishText": "Our airspeed is unreliable. Request climb to minimum safe altitude to perform checklist.",
+    "chineseText": "空速显示不可靠，请求爬升到最低安全高度以完成检查单"
+  },
+  {
+    "blueBookOrder": 640,
+    "levelOrder": 470,
+    "level": 4,
+    "englishText": "Our airspeed is unreliable. Request radar vectors for long final.",
+    "chineseText": "我们的空速显示不可靠，请求雷达引导到长五边"
+  },
+  {
+    "blueBookOrder": 641,
+    "levelOrder": 518,
+    "level": 4,
+    "englishText": "We made the go-around because the radio altimeter triggered flare mode.",
+    "chineseText": "我们复飞了是因为无线电高度表触发了拉平模式"
+  },
+  {
+    "blueBookOrder": 642,
+    "levelOrder": 620,
+    "level": 4,
+    "englishText": "Our weather radar has failed and we are in IMC. Request return for landing.",
+    "chineseText": "我们气象雷达失效了，我们在仪表气象条件下飞行，请求返航。"
+  },
+  {
+    "blueBookOrder": 643,
+    "levelOrder": 601,
+    "level": 4,
+    "englishText": "Our weather radar has malfunctioned. What is the highest available level for cruise?",
+    "chineseText": "我们气象雷达故障了，最高可用巡航高度是多少？"
+  },
+  {
+    "blueBookOrder": 644,
+    "levelOrder": 640,
+    "level": 4,
+    "englishText": "Our weather radar has failed. How did the preceding aircraft deviate from the weather?",
+    "chineseText": "我们的天气雷达失效了，  前机是怎样绕飞天气的"
+  },
+  {
+    "blueBookOrder": 645,
+    "levelOrder": 703,
+    "level": 4,
+    "englishText": "We do not have that route in our database. Which heading should we maintain for now",
+    "chineseText": "？\n我们数据库里没有那个航路，我们应该保持什么航向？"
+  },
+  {
+    "blueBookOrder": 647,
+    "levelOrder": 716,
+    "level": 4,
+    "englishText": "We have a navigation malfunction. Request diversion to a suitable airport that has less\ncomplex terrain.",
+    "chineseText": "我们有导航故障，请求备降到一个复杂地形比较少的机场"
+  },
+  {
+    "blueBookOrder": 652,
+    "levelOrder": 488,
+    "level": 4,
+    "englishText": "Many passengers have suffered from smoke inhalation. Request medical services.",
+    "chineseText": "许多乘客遭遇烟雾吸入，请求医疗援助"
+  },
+  {
+    "blueBookOrder": 656,
+    "levelOrder": 694,
+    "level": 4,
+    "englishText": "Our APU bleed air malfunctioned during engine startup. We are calling the ground staff,\nstandby.",
+    "chineseText": "发动机启动过程中 APU 引气故障，我们正在呼叫地面人员，  稍等"
+  },
+  {
+    "blueBookOrder": 657,
+    "levelOrder": 556,
+    "level": 4,
+    "englishText": "We are expediting descent to enable a windmill startup. Request further descent.",
+    "chineseText": "我们正加速下降，为使风转启动发动机，请求进一步下降"
+  },
+  {
+    "blueBookOrder": 661,
+    "levelOrder": 667,
+    "level": 4,
+    "englishText": "We are leaking bleed air. Request turn right heading 095 to avoid the icing area.",
+    "chineseText": "我们的引气正在泄露，请求右转航向 095,离开结冰区域"
+  },
+  {
+    "blueBookOrder": 662,
+    "levelOrder": 437,
+    "level": 3,
+    "englishText": "CPDLC has malfunctioned. We are reverting to voice communication.\nCPDLC",
+    "chineseText": "已故障，我们正恢复语音通信"
+  },
+  {
+    "blueBookOrder": 664,
+    "levelOrder": 439,
+    "level": 4,
+    "englishText": "CPDLC terminated due to failure, reverting to voice communication.",
+    "chineseText": "由于故障，CPDLC 终止，恢复话音通信"
+  },
+  {
+    "blueBookOrder": 667,
+    "levelOrder": 562,
+    "level": 4,
+    "englishText": "We are at bay15. We have an APU fire. Request fire services.",
+    "chineseText": "我们在 15 停机位，APU 起火，请求消防服务"
+  },
+  {
+    "blueBookOrder": 671,
+    "levelOrder": 721,
+    "level": 4,
+    "englishText": "We have an abnormal noise coming from one of our cabin doors. Request rapid descent\nto 5000 feet.",
+    "chineseText": "一个客舱门有异常的噪音，  请求快速下降至 5000ft"
+  },
+  {
+    "blueBookOrder": 672,
+    "levelOrder": 720,
+    "level": 4,
+    "englishText": "Smoke is coming from the cabin floor. We are performing an evacuation. All slides have\nbeen deployed.",
+    "chineseText": "客舱地板有烟雾冒出，我们正在撤离，  所有滑梯都已释放"
+  },
+  {
+    "blueBookOrder": 673,
+    "levelOrder": 574,
+    "level": 4,
+    "englishText": "We had a smoke warning from the forward cargo hold. We are evacuating.",
+    "chineseText": "我们的前货舱有烟雾警告，我们正在实施紧急撤离"
+  },
+  {
+    "blueBookOrder": 674,
+    "levelOrder": 605,
+    "level": 4,
+    "englishText": "We have a cargo smoke warning. We are disembarking passengers. Request fire\nservices.",
+    "chineseText": "我们有货舱烟雾警告，我们正在让旅客下飞机，请求消防车"
+  },
+  {
+    "blueBookOrder": 676,
+    "levelOrder": 570,
+    "level": 4,
+    "englishText": "The cockpit windshield has cracked. Request descent to FL220.",
+    "chineseText": "驾驶舱风挡裂了，请求下降到高度层 220"
+  },
+  {
+    "blueBookOrder": 677,
+    "levelOrder": 421,
+    "level": 3,
+    "englishText": "The windshield is cracked on the outside. Request descent.",
+    "chineseText": "风挡外部裂开了，请求下降"
+  },
+  {
+    "blueBookOrder": 678,
+    "levelOrder": 597,
+    "level": 4,
+    "englishText": "Neither of us can see through our windshield. Does your airport permit auto-land?",
+    "chineseText": "我们机长副驾驶都无法通过风挡看清，你机场允许自动着陆吗"
+  },
+  {
+    "blueBookOrder": 680,
+    "levelOrder": 610,
+    "level": 4,
+    "englishText": "Our engine control has malfunctioned. We cannot get much thrust. Request immediate\ndescent.",
+    "chineseText": "我们的发动机控制故障，无法获得较大推力，请求立即下降"
+  },
+  {
+    "blueBookOrder": 683,
+    "levelOrder": 406,
+    "level": 3,
+    "englishText": "We aborted takeoff due loss of engine oil pressure.",
+    "chineseText": "由于发动机滑油压力减小，我们中断起飞了"
+  },
+  {
+    "blueBookOrder": 684,
+    "levelOrder": 344,
+    "level": 3,
+    "englishText": "We have an engine oil leak. Request diversion.",
+    "chineseText": "我们有一个发动机漏油了，请求备降"
+  },
+  {
+    "blueBookOrder": 685,
+    "levelOrder": 589,
+    "level": 4,
+    "englishText": "We have a low oil pressure warning from engine Number Two. Request diversion.",
+    "chineseText": "我们的二号发动机出现了滑油压力警告，请求备降"
+  },
+  {
+    "blueBookOrder": 686,
+    "levelOrder": 558,
+    "level": 4,
+    "englishText": "Engine Number One has a temperature problem. Request holding to perform checklist.",
+    "chineseText": "一号发动机温度有问题，请求等待以完成检查单"
+  },
+  {
+    "blueBookOrder": 688,
+    "levelOrder": 658,
+    "level": 4,
+    "englishText": "We have performed our procedures but engine vibration still exists. Request diversion.",
+    "chineseText": "我们已经执行了程序，但是发动机抖动仍然存在，  请求改航"
+  },
+  {
+    "blueBookOrder": 691,
+    "levelOrder": 629,
+    "level": 4,
+    "englishText": "Engine Number Three has smoke coming out of the pylon section. We are evacuating.",
+    "chineseText": "三号发动机吊架部位出现烟雾，我们正在撤离"
+  },
+  {
+    "blueBookOrder": 695,
+    "levelOrder": 634,
+    "level": 4,
+    "englishText": "Our left engine has ingested FOD. We are shutting down engines and holding position.",
+    "chineseText": "我们的左发吸入外物损坏，我们正在关断发动机并原地等待"
+  },
+  {
+    "blueBookOrder": 698,
+    "levelOrder": 494,
+    "level": 4,
+    "englishText": "We heard an explosion from the cabin. Request to stop climb.",
+    "chineseText": "我们在客舱内听见爆炸声，请求停止爬升"
+  },
+  {
+    "blueBookOrder": 702,
+    "levelOrder": 384,
+    "level": 3,
+    "englishText": "We are encountering moderate icing. Request immediate descent.",
+    "chineseText": "我们正遭遇中度结冰，请求立即下降"
+  },
+  {
+    "blueBookOrder": 703,
+    "levelOrder": 628,
+    "level": 4,
+    "englishText": "We made a diversion due to reports of freezing rain at our original destination.",
+    "chineseText": "由于原先目的地机场有冻雨报告，我们备降了"
+  },
+  {
+    "blueBookOrder": 704,
+    "levelOrder": 340,
+    "level": 3,
+    "englishText": "We are on emergency descent due severe icing.",
+    "chineseText": "由于严重积冰，我们正紧急下降"
+  },
+  {
+    "blueBookOrder": 705,
+    "levelOrder": 565,
+    "level": 4,
+    "englishText": "We are encountering clear ice. Request immediate right turn to heading 130.",
+    "chineseText": "我们遇到了明冰，请求立即右转航向 130"
+  },
+  {
+    "blueBookOrder": 706,
+    "levelOrder": 424,
+    "level": 3,
+    "englishText": "Rime ice was reported by previous aircraft during approach.",
+    "chineseText": "进近过程中，前机报告说有毛冰"
+  },
+  {
+    "blueBookOrder": 707,
+    "levelOrder": 659,
+    "level": 4,
+    "englishText": "We cannot continue holding in icing conditions. Request descent immediately and cancel\nspeed restrictions.",
+    "chineseText": "我们不能在积冰情况下继续等待，请求立即下降，取消速度限制"
+  },
+  {
+    "blueBookOrder": 708,
+    "levelOrder": 713,
+    "level": 4,
+    "englishText": "We have a",
+    "chineseText": "“Wind-shear Ahead” warning message. Request to delay takeoff or change to\nanother runway.\n我们有一条“前方风切变”的警告信息，请求推迟起飞或者换另外一条跑道"
+  },
+  {
+    "blueBookOrder": 709,
+    "levelOrder": 512,
+    "level": 4,
+    "englishText": "We have a",
+    "chineseText": "“Wind-shear Ahead ” warning. Request to delay our approach.\n我们收到 “前方风切变”的告警信息，请求推迟进近"
+  },
+  {
+    "blueBookOrder": 710,
+    "levelOrder": 399,
+    "level": 3,
+    "englishText": "We made the go around due to wind-shear warning.",
+    "chineseText": "我们复飞是由于风切变警告"
+  },
+  {
+    "blueBookOrder": 711,
+    "levelOrder": 631,
+    "level": 4,
+    "englishText": "We have received information of a new volcanic eruption. Will it affect our route?",
+    "chineseText": "我们收到关于火山爆发的最新信息，这是否会对我们的航路构成影响？"
+  },
+  {
+    "blueBookOrder": 712,
+    "levelOrder": 572,
+    "level": 4,
+    "englishText": "We are unsure of our position due heavy fog. We are holding position.",
+    "chineseText": "由于浓雾，我们没法确定当前位置，请求原地等待"
+  },
+  {
+    "blueBookOrder": 713,
+    "levelOrder": 598,
+    "level": 4,
+    "englishText": "We had a rapid airspeed decay due turbulence. Request immediate descent to FL390.",
+    "chineseText": "由于颠簸，我们的空速出现快速衰减，请求立即下降到高度层 390"
+  },
+  {
+    "blueBookOrder": 717,
+    "levelOrder": 709,
+    "level": 4,
+    "englishText": "I apologize for the level bust, but we needed the altitude loss to recover from wind-shear",
+    "chineseText": "抱歉掉高度了，但是我们需要损失高度以改出风切变"
+  },
+  {
+    "blueBookOrder": 719,
+    "levelOrder": 561,
+    "level": 4,
+    "englishText": "We won",
+    "chineseText": "’t have to deviate if you allow us to climb to FL430.\n如果你能允许我们爬升到 FL430 ，  我们就不用偏航了"
+  },
+  {
+    "blueBookOrder": 720,
+    "levelOrder": 657,
+    "level": 4,
+    "englishText": "The thunderstorms will last for about 40 minutes according to the weather update.\nRequest diversion.",
+    "chineseText": "根据最新的天气预报，雷暴将会持续大约 40 分钟，  请求改航"
+  },
+  {
+    "blueBookOrder": 721,
+    "levelOrder": 487,
+    "level": 4,
+    "englishText": "We have encountered severe clear air turbulence. Request immediate descent.",
+    "chineseText": "我们遭遇了重度晴空颠簸，请求立即下降"
+  },
+  {
+    "blueBookOrder": 722,
+    "levelOrder": 528,
+    "level": 4,
+    "englishText": "Request a general heading of 050 due to multiple cells ahead.",
+    "chineseText": "请求平均航向 050  由于前方有多个雷暴单体"
+  },
+  {
+    "blueBookOrder": 726,
+    "levelOrder": 699,
+    "level": 4,
+    "englishText": "We made the go-around because strong convective currents on short final made our\napproach unstable.",
+    "chineseText": "我们复飞了，  因为短五边上的下沉气流使我们的近进不稳定"
+  },
+  {
+    "blueBookOrder": 735,
+    "levelOrder": 603,
+    "level": 4,
+    "englishText": "We were struck by hail. Our airframe is severely damaged. Request emergency services.",
+    "chineseText": "我们被冰雹击中了，我们的机身严重受损，请求紧急服务"
+  },
+  {
+    "blueBookOrder": 738,
+    "levelOrder": 362,
+    "level": 3,
+    "englishText": "Roger heavy rain. Request to terminate our approach.",
+    "chineseText": "收到，暴雨，请求终止进近"
+  },
+  {
+    "blueBookOrder": 739,
+    "levelOrder": 708,
+    "level": 4,
+    "englishText": "Request to cancel our approach. The runway is not long enough and there are water\npatches.",
+    "chineseText": "请求取消近进，跑道不够长，而且有积水"
+  },
+  {
+    "blueBookOrder": 741,
+    "levelOrder": 613,
+    "level": 4,
+    "englishText": "Request holding instructions.We",
+    "chineseText": "’ll attempt another approach when the rain showers\nbecome lighter. 申请等待指令，当阵雨减弱我们将尝试重新进近"
+  },
+  {
+    "blueBookOrder": 743,
+    "levelOrder": 704,
+    "level": 4,
+    "englishText": "We have observed blowing sand in the vicinity of the airport. How long will this last?",
+    "chineseText": "我们观察到机场附近有扬沙，这将会持续多久？"
+  },
+  {
+    "blueBookOrder": 746,
+    "levelOrder": 577,
+    "level": 4,
+    "englishText": "Runway is covered with patches of ice. Braking action is medium to poor.",
+    "chineseText": "跑道被大片结冰覆盖，刹车效应较差"
+  },
+  {
+    "blueBookOrder": 752,
+    "levelOrder": 651,
+    "level": 4,
+    "englishText": "A Pilot overflying reported seeing virga above the runways. Request to terminate our\napproach.",
+    "chineseText": "一个正在飞越机场上空的飞行员报告说 看见了雨幡，请求终止进近"
+  },
+  {
+    "blueBookOrder": 753,
+    "levelOrder": 501,
+    "level": 4,
+    "englishText": "Request immediate one eighty turn to the right due volcanic ash.",
+    "chineseText": "由于火山灰，请求立即右转 180 度"
+  },
+  {
+    "blueBookOrder": 756,
+    "levelOrder": 673,
+    "level": 4,
+    "englishText": "Lining up Runway 35. Runway lights are too bright. Request to dim the runway lights.",
+    "chineseText": "进跑道 35 ，  跑道灯太亮了，请求调暗跑道灯"
+  },
+  {
+    "blueBookOrder": 757,
+    "levelOrder": 461,
+    "level": 4,
+    "englishText": "There are red lights ahead of us. Confirm taxi instructions.",
+    "chineseText": "前方有红色灯，证实滑行指令"
+  },
+  {
+    "blueBookOrder": 758,
+    "levelOrder": 376,
+    "level": 3,
+    "englishText": "There is an obstruction ahead. Confirm taxi instructions.",
+    "chineseText": "前方有障碍物，证实滑行指令"
+  },
+  {
+    "blueBookOrder": 759,
+    "levelOrder": 672,
+    "level": 4,
+    "englishText": "The NOTAM says this part of the taxiway is closed during this period, please verify.",
+    "chineseText": "航行通告说这部分滑行道在这段时间里关闭了，请核实"
+  },
+  {
+    "blueBookOrder": 762,
+    "levelOrder": 586,
+    "level": 4,
+    "englishText": "We are stopping taxi. The boarding bridge is not at its designated position.",
+    "chineseText": "我们停止滑行了，登机桥不在指定位置"
+  },
+  {
+    "blueBookOrder": 772,
+    "levelOrder": 641,
+    "level": 4,
+    "englishText": "Our cabin crew will direct all passengers to stay outside the runway after evacuation.",
+    "chineseText": "我们的乘务员将指挥所有乘客在撤离之后留在跑到外面"
+  },
+  {
+    "blueBookOrder": 774,
+    "levelOrder": 451,
+    "level": 4,
+    "englishText": "We have a suspicious bag on board. Request bomb squad.",
+    "chineseText": "机上有可疑的包，请求拆弹小组"
+  },
+  {
+    "blueBookOrder": 775,
+    "levelOrder": 455,
+    "level": 4,
+    "englishText": "The passengers are evacuating. The bomb is still on board.",
+    "chineseText": "乘客正在撤离，炸弹还在飞机上"
+  },
+  {
+    "blueBookOrder": 777,
+    "levelOrder": 532,
+    "level": 4,
+    "englishText": "Request a remote apron for parking our aircraft due bomb on board.",
+    "chineseText": "由于机上有炸弹，请求将飞机停在远机坪"
+  },
+  {
+    "blueBookOrder": 778,
+    "levelOrder": 718,
+    "level": 4,
+    "englishText": "We have had a tail strike. Request to stop climb at 3000 feet and return for landing.",
+    "chineseText": "我们遭遇了擦机尾，请求在 3000ft 停止爬升，并返航"
+  },
+  {
+    "blueBookOrder": 779,
+    "levelOrder": 702,
+    "level": 4,
+    "englishText": "We have veered off the runway due asymmetric thrust. We are evacuating. Request\nemergency assistance.",
+    "chineseText": "由于推力不对称，我们偏出了跑道，我们正在撤离，请求紧急\n服务"
+  },
+  {
+    "blueBookOrder": 780,
+    "levelOrder": 606,
+    "level": 4,
+    "englishText": "We cannot get good climb profile due engine problems. Request maintain runway\nheading.",
+    "chineseText": "由于发动机问题，我们不能获得良好的爬升剖面，请求保持跑道航向"
+  },
+  {
+    "blueBookOrder": 782,
+    "levelOrder": 697,
+    "level": 4,
+    "englishText": "The center of gravity is disturbed. We will relocate passengers prior to approach.\nRequest holding.",
+    "chineseText": "重心被干扰了，进近前我们将重新安排旅客的座位，请求等待"
+  },
+  {
+    "blueBookOrder": 783,
+    "levelOrder": 471,
+    "level": 4,
+    "englishText": "Request a large airspace to maneuver due flight control problems.",
+    "chineseText": "由于飞行操纵出现问题，请求大空域机动"
+  },
+  {
+    "blueBookOrder": 784,
+    "levelOrder": 612,
+    "level": 4,
+    "englishText": "My apologies for the deviation due the wrong altitude setting. Request further\ninstructions.",
+    "chineseText": "抱歉，由于高度设置错误偏离航道，请求下一步指令"
+  },
+  {
+    "blueBookOrder": 785,
+    "levelOrder": 579,
+    "level": 4,
+    "englishText": "My apologies for the level deviation. We were caught in a strong updraft.",
+    "chineseText": "抱歉高度偏离了，我们遇到了强上升气流"
+  },
+  {
+    "blueBookOrder": 786,
+    "levelOrder": 668,
+    "level": 4,
+    "englishText": "We used too much speed brakes and penetrated our level. Did we cause any conflict?",
+    "chineseText": "我们使用了过多的减速板导致穿透了我们的高度，我们刚才造成冲突了吗"
+  },
+  {
+    "blueBookOrder": 787,
+    "levelOrder": 623,
+    "level": 4,
+    "englishText": "We were not informed of a frequency change. I will now monitor your frequency.",
+    "chineseText": "我们未被告知改变频率，我现在将守听你的频率"
+  },
+  {
+    "blueBookOrder": 788,
+    "levelOrder": 436,
+    "level": 3,
+    "englishText": "Unable visual approach due company policy. Request radar vectors.",
+    "chineseText": "由于公司政策，无法目视进近，请求雷达引导"
+  },
+  {
+    "blueBookOrder": 789,
+    "levelOrder": 386,
+    "level": 3,
+    "englishText": "Unable circling approach due company policy. Request diversion.",
+    "chineseText": "由于公司政策，无法盘旋进近，请求备降"
+  },
+  {
+    "blueBookOrder": 790,
+    "levelOrder": 452,
+    "level": 4,
+    "englishText": "Are we being vectored too close to the parallel aircraft?",
+    "chineseText": "有架飞机平行飞行，我们是不是被雷达引导过近了？"
+  },
+  {
+    "blueBookOrder": 791,
+    "levelOrder": 310,
+    "level": 3,
+    "englishText": "Is the preceding aircraft crossing our altitude?",
+    "chineseText": "前机正穿越我们的高度吗？"
+  },
+  {
+    "blueBookOrder": 793,
+    "levelOrder": 490,
+    "level": 4,
+    "englishText": "I see wild fire at my 10 o",
+    "chineseText": "’clock, about 8 miles.\n我在 10 点钟方向大约8 英里的地方看到了野火"
+  },
+  {
+    "blueBookOrder": 797,
+    "levelOrder": 513,
+    "level": 4,
+    "englishText": "Request offset 10 miles left to avoid the reported strong downdraft.",
+    "chineseText": "请求向左偏离航道 10 英里以避让报告的下沉气流"
+  },
+  {
+    "blueBookOrder": 800,
+    "levelOrder": 546,
+    "level": 4,
+    "englishText": "Request immediate one-eighty turn to the right due to possible hail ahead.",
+    "chineseText": "由于前方可能会有冰雹，请求立即右转 180 度。"
+  },
+  {
+    "blueBookOrder": 801,
+    "levelOrder": 638,
+    "level": 4,
+    "englishText": "We have three serious and five minor injuries on board. Request ambulances on arrival.",
+    "chineseText": "我们机上有 3 个重伤员 5 个轻伤员，请求救护车到场"
+  },
+  {
+    "blueBookOrder": 802,
+    "levelOrder": 717,
+    "level": 4,
+    "englishText": "One passenger is having difficulty breathing. Request descent to a lower level to reduce\ncabin altitude.",
+    "chineseText": "一名乘客有呼吸困难，请求下降到较低高度以减小座舱高度"
+  },
+  {
+    "blueBookOrder": 804,
+    "levelOrder": 652,
+    "level": 4,
+    "englishText": "A stressed passenger attempted to open an emergency exit. Request airport security on\narrival.",
+    "chineseText": "一个闹情绪的旅客试图打开紧急出口，  请求机场安保到场"
+  },
+  {
+    "blueBookOrder": 805,
+    "levelOrder": 647,
+    "level": 4,
+    "englishText": "We have a hostage situation. Request stair vehicles on standby to disembark the\npassengers.",
+    "chineseText": "我们有人质劫持情况，  请求客梯车待命 以便让旅客下机"
+  },
+  {
+    "blueBookOrder": 807,
+    "levelOrder": 683,
+    "level": 4,
+    "englishText": "We have a passenger with a suspected heart attack. Request diversion to a suitable\nairport.",
+    "chineseText": "我们有名乘客有疑似心脏病，请求备降到合适机场着陆"
+  },
+  {
+    "blueBookOrder": 808,
+    "levelOrder": 644,
+    "level": 4,
+    "englishText": "A pregnant passenger is in severe pain. Request priority landing and ambulance on\narrival.",
+    "chineseText": "一名孕妇发生了剧痛，请求优先着陆和救护车到场"
+  },
+  {
+    "blueBookOrder": 811,
+    "levelOrder": 627,
+    "level": 4,
+    "englishText": "We have an 8-month old infant with head injuries. Request ambulance on arrival.",
+    "chineseText": "我们有个 8 个月大的婴儿头部受伤，请求救护车到场"
+  },
+  {
+    "blueBookOrder": 818,
+    "levelOrder": 648,
+    "level": 4,
+    "englishText": "We have a hijack situation on board. Can our destination airport provide armed\nintervention?",
+    "chineseText": "我们的机上有劫机情况，我们的目的地机场能提供武装干预吗"
+  },
+  {
+    "blueBookOrder": 824,
+    "levelOrder": 425,
+    "level": 3,
+    "englishText": "Some of the hijackers are carrying sharp protruding weapons.",
+    "chineseText": "一些劫机犯携带着尖锐的锋利的武器"
+  },
+  {
+    "blueBookOrder": 825,
+    "levelOrder": 622,
+    "level": 4,
+    "englishText": "There is a stand-off in the cabin. Some of the hijackers are carrying blades.",
+    "chineseText": "客舱内陷入僵局，一些劫机犯拿着刀片"
+  },
+  {
+    "blueBookOrder": 826,
+    "levelOrder": 179,
+    "level": 2,
+    "englishText": "Terrorists started to injure passengers.",
+    "chineseText": "恐怖分子开始伤害乘客"
+  },
+  {
+    "blueBookOrder": 828,
+    "levelOrder": 476,
+    "level": 4,
+    "englishText": "Terrorists are threatening to start killing passengers and the crew.",
+    "chineseText": "恐怖分子正威胁说他要开始杀害乘客和机组人员"
+  },
+  {
+    "blueBookOrder": 829,
+    "levelOrder": 695,
+    "level": 4,
+    "englishText": "The air marshal and passengers have restrained five suspects. The situation is now under\ncontrol.",
+    "chineseText": "安全员和乘客制服了五名嫌疑犯，情况现在已经得到控制"
+  },
+  {
+    "blueBookOrder": 830,
+    "levelOrder": 426,
+    "level": 3,
+    "englishText": "A suspicious suitcase was found during the cabin inspection.",
+    "chineseText": "客舱检查过程中发现了可疑的手提箱"
+  },
+  {
+    "blueBookOrder": 831,
+    "levelOrder": 552,
+    "level": 4,
+    "englishText": "The air marshal is searching the aircraft interior for any suspicious articles.",
+    "chineseText": "空保正在搜查飞机内部的任何可疑物体"
+  },
+  {
+    "blueBookOrder": 832,
+    "levelOrder": 582,
+    "level": 4,
+    "englishText": "Some explosives were discovered behind a panel near the back of the cabin.",
+    "chineseText": "客舱后部的一块面板后面发现了一些爆炸物"
+  },
+  {
+    "blueBookOrder": 833,
+    "levelOrder": 351,
+    "level": 3,
+    "englishText": "What do the bomb-disposal experts suggest we do?",
+    "chineseText": "拆弹专家建议我们怎么做？"
+  },
+  {
+    "blueBookOrder": 834,
+    "levelOrder": 419,
+    "level": 3,
+    "englishText": "The cabin crew reports a passenger is behaving strangely.",
+    "chineseText": "乘务员报告说有名乘客举止怪异"
+  },
+  {
+    "blueBookOrder": 835,
+    "levelOrder": 624,
+    "level": 4,
+    "englishText": "A bomb has exploded and the cabin is full of smoke. Request emergency descent.",
+    "chineseText": "炸弹爆炸，客舱满是烟雾，请求紧急下降"
+  },
+  {
+    "blueBookOrder": 836,
+    "levelOrder": 616,
+    "level": 4,
+    "englishText": "We are evacuating on the runway. Be advised the bomb is still on board.",
+    "chineseText": "我们正在跑道上撤离，注意炸弹仍在飞机上"
+  },
+  {
+    "blueBookOrder": 840,
+    "levelOrder": 407,
+    "level": 3,
+    "englishText": "We have navigation map drift. Request climb to MEA.",
+    "chineseText": "我们有导航地图漂移，请求爬升到最低航路高度"
+  },
+  {
+    "blueBookOrder": 841,
+    "levelOrder": 670,
+    "level": 4,
+    "englishText": "Our cargo manifest shows that there are 80 kilograms of lithium batteries on board.",
+    "chineseText": "货物舱单上显示机上有 80kg 锂电池"
+  },
+  {
+    "blueBookOrder": 844,
+    "levelOrder": 551,
+    "level": 4,
+    "englishText": "The cabin crew have used up all the portable extinguishers. Request diversion.",
+    "chineseText": "乘务员已经用完了所有的手提式灭火器，请求备降"
+  },
+  {
+    "blueBookOrder": 846,
+    "levelOrder": 417,
+    "level": 3,
+    "englishText": "We almost had a mid-air collision with another aircraft.",
+    "chineseText": "我们差一点与另一架飞机空中相撞了"
+  },
+  {
+    "blueBookOrder": 847,
+    "levelOrder": 381,
+    "level": 3,
+    "englishText": "The conflicting traffic is military. Request avoiding action.",
+    "chineseText": "冲突飞机是军用机，请求避让措施"
+  },
+  {
+    "blueBookOrder": 848,
+    "levelOrder": 502,
+    "level": 4,
+    "englishText": "Does the flight path of the unknown aircraft converge with ours?",
+    "chineseText": "这个不明航空器的飞行路线与我们汇聚吗？"
+  },
+  {
+    "blueBookOrder": 849,
+    "levelOrder": 433,
+    "level": 3,
+    "englishText": "The conflicting traffic is gray, possibly a military aircraft.",
+    "chineseText": "冲突飞机是灰色的，可能是军用飞机"
+  },
+  {
+    "blueBookOrder": 850,
+    "levelOrder": 507,
+    "level": 4,
+    "englishText": "We have traffic indication at 2 o",
+    "chineseText": "’clock, 300 feet above our level.\n我们有冲突飞机显示在 2 点钟方位，高于我们的高度层 300 英尺"
+  },
+  {
+    "blueBookOrder": 851,
+    "levelOrder": 671,
+    "level": 4,
+    "englishText": "We have a possible traffic conflict at 10 o",
+    "chineseText": "’clock, converging with our flight path.\n我们可能有飞机冲突，在 10 点钟方位，与我们的航迹汇聚"
+  },
+  {
+    "blueBookOrder": 852,
+    "levelOrder": 553,
+    "level": 4,
+    "englishText": "We have a possible traffic conflict ahead. Request radar vectors for avoidance.",
+    "chineseText": "我们前方可能会有交通冲突，请求雷达引导避让"
+  },
+  {
+    "blueBookOrder": 853,
+    "levelOrder": 236,
+    "level": 3,
+    "englishText": "Request right turn for traffic avoidance.",
+    "chineseText": "请求右转避让航空器"
+  },
+  {
+    "blueBookOrder": 854,
+    "levelOrder": 122,
+    "level": 2,
+    "englishText": "Unable to comply, TCAS RA.",
+    "chineseText": "不能照办，有 TCAS RA 指示"
+  },
+  {
+    "blueBookOrder": 856,
+    "levelOrder": 256,
+    "level": 3,
+    "englishText": "Clear of conflict, request further instructions.",
+    "chineseText": "冲突已脱离，请求下一步指令"
+  },
+  {
+    "blueBookOrder": 857,
+    "levelOrder": 557,
+    "level": 4,
+    "englishText": "We have injuries resulting from our TCAS maneuver. Request ambulance on arrival.\nTCAS",
+    "chineseText": "机动导致部分旅客受伤，请求救护车到场"
+  },
+  {
+    "blueBookOrder": 858,
+    "levelOrder": 676,
+    "level": 4,
+    "englishText": "Some of the cabin crew are injured. They were serving meals during the TCAS\nmaneuver.",
+    "chineseText": "一些乘务员受伤了，TCAS 机动时，他们正在供餐"
+  },
+  {
+    "blueBookOrder": 859,
+    "levelOrder": 445,
+    "level": 4,
+    "englishText": "Some passengers were injured because their seatbelts weren",
+    "chineseText": "’t fastened.\n一些旅客受伤了，因为他们没有系紧安全带"
+  },
+  {
+    "blueBookOrder": 860,
+    "levelOrder": 352,
+    "level": 3,
+    "englishText": "Some passengers have been scalded by hot drinks.",
+    "chineseText": "一些乘客被热饮料烫伤了"
+  },
+  {
+    "blueBookOrder": 862,
+    "levelOrder": 523,
+    "level": 4,
+    "englishText": "We overran the runway end. We are evacuating. Request emergency services.",
+    "chineseText": "我们冲出了跑到头，正在撤离，请求紧急服务"
+  },
+  {
+    "blueBookOrder": 863,
+    "levelOrder": 665,
+    "level": 4,
+    "englishText": "We veered off the runway. We are evacuating near the runway and rapid exit J5.",
+    "chineseText": "我们偏出了跑道，我们正在跑道和快速脱离道口 J5 附近撤离"
+  },
+  {
+    "blueBookOrder": 864,
+    "levelOrder": 529,
+    "level": 4,
+    "englishText": "We will reach our minimum fuel if we are delayed any further.",
+    "chineseText": "如果延误情况继续下去，我们将达到最低油量"
+  },
+  {
+    "blueBookOrder": 867,
+    "levelOrder": 535,
+    "level": 4,
+    "englishText": "We are declaring fuel emergency. Request priority landing Runway 03R.",
+    "chineseText": "我们正宣布紧急油量，请求优先着陆跑道 03R"
+  },
+  {
+    "blueBookOrder": 870,
+    "levelOrder": 536,
+    "level": 4,
+    "englishText": "The military aircraft is commanding us to land at the airfield below.",
+    "chineseText": "这架军用机指示我们在下面的机场着陆"
+  },
+  {
+    "blueBookOrder": 871,
+    "levelOrder": 689,
+    "level": 4,
+    "englishText": "The military aircraft has made an abrupt maneuver indicating we may continue on this\nheading.",
+    "chineseText": "军用飞机突然机动，示意我们可以继续此航向"
+  },
+  {
+    "blueBookOrder": 872,
+    "levelOrder": 549,
+    "level": 4,
+    "englishText": "We are being escorted towards the national boundary by two military aircraft.",
+    "chineseText": "我们正被两架军用机护送至国境线"
+  },
+  {
+    "blueBookOrder": 875,
+    "levelOrder": 484,
+    "level": 4,
+    "englishText": "A crew member is incapacitated. Request diversion and medical assistance.",
+    "chineseText": "一名机组人员失能了，请求备降和医疗援助"
+  },
+  {
+    "blueBookOrder": 877,
+    "levelOrder": 590,
+    "level": 4,
+    "englishText": "Confirm we are being vectored to fly overhead the airport for right downwind.",
+    "chineseText": "证实我们正被雷达引导飞越机场加入右起落三边"
+  },
+  {
+    "blueBookOrder": 878,
+    "levelOrder": 378,
+    "level": 3,
+    "englishText": "Confirm we have enough separation from preceding aircraft.",
+    "chineseText": "证实我们与前机有足够的间隔"
+  },
+  {
+    "blueBookOrder": 879,
+    "levelOrder": 237,
+    "level": 3,
+    "englishText": "Unable to expedite climb due performance.",
+    "chineseText": "由于性能，不能加速爬升"
+  },
+  {
+    "blueBookOrder": 880,
+    "levelOrder": 71,
+    "level": 2,
+    "englishText": "Negative contact due visibility.",
+    "chineseText": "由于能见度低，看不见"
+  },
+  {
+    "blueBookOrder": 881,
+    "levelOrder": 117,
+    "level": 2,
+    "englishText": "Unable, we are in IMC.",
+    "chineseText": "不同意，我们在仪表气象条件"
+  },
+  {
+    "blueBookOrder": 882,
+    "levelOrder": 359,
+    "level": 3,
+    "englishText": "Unable, we are only authorized during daytime VMC.",
+    "chineseText": "不能够，我们只具备在白天使用目视气象条件的资格"
+  },
+  {
+    "blueBookOrder": 883,
+    "levelOrder": 242,
+    "level": 3,
+    "englishText": "Unable noise abatement due company policy.",
+    "chineseText": "由于公司政策，不能使用降噪程序"
+  },
+  {
+    "blueBookOrder": 884,
+    "levelOrder": 547,
+    "level": 4,
+    "englishText": "Did the previous controller tell you about our problem during radar handoff?",
+    "chineseText": "前面的管制员有没有在雷达移交时把我们的情况告诉你？"
+  },
+  {
+    "blueBookOrder": 885,
+    "levelOrder": 468,
+    "level": 4,
+    "englishText": "Is there a frequency change at this compulsory reporting point?",
+    "chineseText": "在这个强制报告点有没有频率转换？"
+  },
+  {
+    "blueBookOrder": 888,
+    "levelOrder": 373,
+    "level": 3,
+    "englishText": "Request runway change for departure due high crosswind.",
+    "chineseText": "由于大侧风，请求换跑道起飞"
+  },
+  {
+    "blueBookOrder": 889,
+    "levelOrder": 414,
+    "level": 3,
+    "englishText": "Request delay the approach due tail wind beyond limits.",
+    "chineseText": "由于顺风超出限制，请求推迟进近"
+  },
+  {
+    "blueBookOrder": 890,
+    "levelOrder": 440,
+    "level": 4,
+    "englishText": "Request holding instructions due weather near the runway threshold.",
+    "chineseText": "由于跑道入口附近天气，请求等待指令"
+  },
+  {
+    "blueBookOrder": 892,
+    "levelOrder": 661,
+    "level": 4,
+    "englishText": "Sorry, there was a problem with my audio equipment. How do you read me now?",
+    "chineseText": "抱歉，我们的语音设备有问题，  你听我声音怎样"
+  },
+  {
+    "blueBookOrder": 893,
+    "levelOrder": 347,
+    "level": 3,
+    "englishText": "We had to overshoot because of wake turbulence.",
+    "chineseText": "由于尾流，我们不得不复飞"
+  },
+  {
+    "blueBookOrder": 894,
+    "levelOrder": 611,
+    "level": 4,
+    "englishText": "Not ready for immediate takeoff due possible wake turbulence from departing heavy\naircraft.",
+    "chineseText": "由于刚起飞的重型机可能会产生尾流，我们尚未准备立即起飞"
+  },
+  {
+    "blueBookOrder": 895,
+    "levelOrder": 302,
+    "level": 3,
+    "englishText": "Unable CAT II approach due crew qualification.",
+    "chineseText": "由于机组资质，不能使用二类进近"
+  },
+  {
+    "blueBookOrder": 896,
+    "levelOrder": 151,
+    "level": 2,
+    "englishText": "Transmission blocked, say again.",
+    "chineseText": "发话被干扰，再说一遍"
+  },
+  {
+    "blueBookOrder": 897,
+    "levelOrder": 137,
+    "level": 2,
+    "englishText": "Standby, high pilot workload.",
+    "chineseText": "稍等，飞行员工作负荷大"
+  },
+  {
+    "blueBookOrder": 898,
+    "levelOrder": 619,
+    "level": 4,
+    "englishText": "Are you banning us from entry because of our airline or our aircraft type?",
+    "chineseText": "你禁止我们飞入是因为我们公司还是我们的机型？"
+  },
+  {
+    "blueBookOrder": 900,
+    "levelOrder": 392,
+    "level": 3,
+    "englishText": "We had to go around due to unstable approach.",
+    "chineseText": "我们必须复飞是因为进近不稳定"
+  }
+]
