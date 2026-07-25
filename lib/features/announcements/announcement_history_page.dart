@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/network/api_client.dart';
 import '../../data/models/announcement.dart';
+import '../../widgets/shared/responsive_layout.dart';
 
 /// 历史公告页面
 ///
@@ -117,13 +118,17 @@ class _AnnouncementHistoryPageState
     // 公告列表
     return RefreshIndicator(
       onRefresh: _loadHistory,
-      child: ListView.builder(
-        padding: const EdgeInsets.all(16),
-        itemCount: _announcements!.length,
-        itemBuilder: (context, index) {
-          final announcement = _announcements![index];
-          return _buildAnnouncementCard(announcement);
-        },
+      // 桌面端窗口拉大时约束内容最大宽度并居中，避免卡片铺满超宽屏
+      child: MaxWidthContent(
+        horizontalPadding: 0,
+        child: ListView.builder(
+          padding: const EdgeInsets.all(16),
+          itemCount: _announcements!.length,
+          itemBuilder: (context, index) {
+            final announcement = _announcements![index];
+            return _buildAnnouncementCard(announcement);
+          },
+        ),
       ),
     );
   }

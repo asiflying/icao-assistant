@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../data/models/sentence_model.dart';
 import '../../providers/audio_player_provider.dart';
 import '../../providers/sentence_list_provider.dart';
+import '../../widgets/shared/responsive_layout.dart';
 import 'widgets/sentence_list_tile.dart';
 
 /// 一级界面：播放列表
@@ -136,19 +137,23 @@ class _AudioListPageState extends ConsumerState<AudioListPage> {
       appBar: AppBar(
         title: const Text('听音频'),
       ),
-      body: Column(
-        children: [
-          // 排序选择器
-          _buildSortSelector(context, ref, listState.sortMode),
-          // 分割线
-          Divider(
-              height: 1,
-              color: Theme.of(context).colorScheme.outlineVariant),
-          // 列表区域
-          Expanded(
-            child: _buildBody(context, listState, currentIndex),
-          ),
-        ],
+      // 桌面端窗口拉大时约束内容最大宽度并居中，避免控件铺满超宽屏
+      body: MaxWidthContent(
+        horizontalPadding: 0,
+        child: Column(
+          children: [
+            // 排序选择器
+            _buildSortSelector(context, ref, listState.sortMode),
+            // 分割线
+            Divider(
+                height: 1,
+                color: Theme.of(context).colorScheme.outlineVariant),
+            // 列表区域
+            Expanded(
+              child: _buildBody(context, listState, currentIndex),
+            ),
+          ],
+        ),
       ),
     );
   }

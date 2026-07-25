@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../../widgets/shared/responsive_layout.dart';
 import 'user_agreement_content.dart';
 
 /// 用户协议及免责声明页面（设置页入口）
@@ -15,10 +16,14 @@ class UserAgreementPage extends StatelessWidget {
       appBar: AppBar(
         title: const Text('用户协议及免责声明'),
       ),
+      // 桌面端窗口拉大时约束内容最大宽度并居中，避免协议文字铺满超宽屏
       body: const SafeArea(
-        child: SingleChildScrollView(
-          padding: EdgeInsets.all(24),
-          child: UserAgreementContent(),
+        child: MaxWidthContent(
+          horizontalPadding: 0,
+          child: SingleChildScrollView(
+            padding: EdgeInsets.all(24),
+            child: UserAgreementContent(),
+          ),
         ),
       ),
     );

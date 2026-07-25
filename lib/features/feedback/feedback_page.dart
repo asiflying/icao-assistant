@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../core/network/api_client.dart';
+import '../../widgets/shared/responsive_layout.dart';
 
 /// 意见反馈页面
 ///
@@ -106,60 +107,64 @@ class _FeedbackPageState extends ConsumerState<FeedbackPage> {
       appBar: AppBar(
         title: const Text('意见反馈'),
       ),
-      body: SingleChildScrollView(
-        padding: const EdgeInsets.all(16),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            // 邮箱输入
-            TextField(
-              controller: _emailController,
-              keyboardType: TextInputType.emailAddress,
-              decoration: const InputDecoration(
-                labelText: '邮箱地址 *',
-                hintText: '请输入您的邮箱，方便我们回复',
-                border: OutlineInputBorder(),
-                prefixIcon: Icon(Icons.email),
+      // 桌面端窗口拉大时约束内容最大宽度并居中，避免表单铺满超宽屏
+      body: MaxWidthContent(
+        horizontalPadding: 0,
+        child: SingleChildScrollView(
+          padding: const EdgeInsets.all(16),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              // 邮箱输入
+              TextField(
+                controller: _emailController,
+                keyboardType: TextInputType.emailAddress,
+                decoration: const InputDecoration(
+                  labelText: '邮箱地址 *',
+                  hintText: '请输入您的邮箱，方便我们回复',
+                  border: OutlineInputBorder(),
+                  prefixIcon: Icon(Icons.email),
+                ),
+                enabled: !_isSubmitting,
               ),
-              enabled: !_isSubmitting,
-            ),
-            const SizedBox(height: 16),
+              const SizedBox(height: 16),
 
-            // 反馈内容输入
-            TextField(
-              controller: _contentController,
-              maxLines: 5,
-              decoration: const InputDecoration(
-                labelText: '反馈内容 *',
-                hintText: '请输入您的意见或建议...',
-                border: OutlineInputBorder(),
-                prefixIcon: Icon(Icons.feedback),
-                alignLabelWithHint: true,
+              // 反馈内容输入
+              TextField(
+                controller: _contentController,
+                maxLines: 5,
+                decoration: const InputDecoration(
+                  labelText: '反馈内容 *',
+                  hintText: '请输入您的意见或建议...',
+                  border: OutlineInputBorder(),
+                  prefixIcon: Icon(Icons.feedback),
+                  alignLabelWithHint: true,
+                ),
+                enabled: !_isSubmitting,
               ),
-              enabled: !_isSubmitting,
-            ),
-            const SizedBox(height: 24),
+              const SizedBox(height: 24),
 
-            // 提交按钮
-            ElevatedButton(
-              onPressed: _isSubmitting ? null : _submit,
-              style: ElevatedButton.styleFrom(
-                padding: const EdgeInsets.symmetric(vertical: 14),
-              ),
-              child: _isSubmitting
-                  ? const SizedBox(
-                      width: 20,
-                      height: 20,
-                      child: CircularProgressIndicator(
-                        strokeWidth: 2,
+              // 提交按钮
+              ElevatedButton(
+                onPressed: _isSubmitting ? null : _submit,
+                style: ElevatedButton.styleFrom(
+                  padding: const EdgeInsets.symmetric(vertical: 14),
+                ),
+                child: _isSubmitting
+                    ? const SizedBox(
+                        width: 20,
+                        height: 20,
+                        child: CircularProgressIndicator(
+                          strokeWidth: 2,
+                        ),
+                      )
+                    : const Text(
+                        '提交反馈',
+                        style: TextStyle(fontSize: 16),
                       ),
-                    )
-                  : const Text(
-                      '提交反馈',
-                      style: TextStyle(fontSize: 16),
-                    ),
-            ),
-          ],
+              ),
+            ],
+          ),
         ),
       ),
     );

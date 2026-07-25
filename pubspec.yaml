@@ -19,6 +19,12 @@ dependencies:
 
   # 音频播放引擎（Android 底层使用 ExoPlayer/Media3，原生支持 Opus）
   just_audio: ^0.9.39
+  # Windows 平台音频实现（media_kit / libmpv 后端，使 just_audio 在 Windows 上可出声）
+  # 注意：just_audio_windows 已废弃且不兼容新版 VS，故替换为 just_audio_media_kit。
+  # 原方案指定的 ^0.0.3 在 pub.dev 不存在（最低为 0.0.1），此处使用真实存在的最新版 ^2.1.0。
+  just_audio_media_kit: ^2.1.0
+  # media_kit 在 Windows 上需要 libmpv 原生库才能出声，必须随包捆绑（仅 Windows 生效，不影响移动端）。
+  media_kit_libs_windows_audio: ^1.0.9
 
   # 轻量级持久化（主题/播放模式/倍速/播放位置）
   shared_preferences: ^2.3.0

@@ -8,6 +8,7 @@ import '../../data/models/sentence_model.dart';
 import '../../providers/settings_provider.dart';
 import '../../providers/theme_provider.dart';
 import '../../services/update_service.dart';
+import '../../widgets/shared/responsive_layout.dart';
 
 /// 设置页面
 ///
@@ -55,32 +56,36 @@ class _SettingsPageState extends ConsumerState<SettingsPage> {
       appBar: AppBar(
         title: const Text('设置'),
       ),
-      body: ListView(
-        children: [
-          // ===== 关于（检查更新） =====
-          _buildSectionHeader(context, '关于'),
-          _buildAboutSection(context),
-          const Divider(),
+      // 桌面端窗口拉大时约束内容最大宽度并居中，避免控件铺满超宽屏
+      body: MaxWidthContent(
+        horizontalPadding: 0,
+        child: ListView(
+          children: [
+            // ===== 关于（检查更新） =====
+            _buildSectionHeader(context, '关于'),
+            _buildAboutSection(context),
+            const Divider(),
 
-          // ===== 主题模式 =====
-          _buildSectionHeader(context, '外观'),
-          _buildThemeSection(context, ref, themeMode),
-          const Divider(),
+            // ===== 主题模式 =====
+            _buildSectionHeader(context, '外观'),
+            _buildThemeSection(context, ref, themeMode),
+            const Divider(),
 
-          // ===== 播放模式 =====
-          _buildSectionHeader(context, '播放模式'),
-          _buildPlayModeSection(context, ref, settings.playMode),
-          const Divider(),
+            // ===== 播放模式 =====
+            _buildSectionHeader(context, '播放模式'),
+            _buildPlayModeSection(context, ref, settings.playMode),
+            const Divider(),
 
-          // ===== 播放倍速 =====
-          _buildSectionHeader(context, '播放倍速'),
-          _buildSpeedSection(context, ref, settings.speed),
-          const Divider(),
+            // ===== 播放倍速 =====
+            _buildSectionHeader(context, '播放倍速'),
+            _buildSpeedSection(context, ref, settings.speed),
+            const Divider(),
 
-          // ===== 更多 =====
-          _buildSectionHeader(context, '更多'),
-          _buildMoreSection(context),
-        ],
+            // ===== 更多 =====
+            _buildSectionHeader(context, '更多'),
+            _buildMoreSection(context),
+          ],
+        ),
       ),
     );
   }

@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../providers/audio_player_provider.dart';
+import '../../widgets/shared/responsive_layout.dart';
 import 'widgets/playback_controls.dart';
 import 'widgets/text_display_panel.dart';
 
@@ -65,56 +66,61 @@ class _AudioDetailPageState extends ConsumerState<AudioDetailPage> {
           },
         ),
       ),
-      body: Column(
-        children: [
-          // 英文原文区域（含开关）
-          Expanded(
-            flex: 1,
-            child: Column(
-              children: [
-                _buildSwitchRow(
-                  title: '原文',
-                  value: _showEnglish,
-                  onChanged: (value) {
-                    setState(() => _showEnglish = value);
-                  },
-                ),
-                Expanded(
-                  child: _showEnglish
-                      ? EnglishTextPanel(
-                          text: englishText,
-                          isLoading: playerState.isLoading && sentence == null,
-                        )
-                      : _buildHiddenPanel(),
-                ),
-              ],
+      // 桌面端窗口拉大时约束内容最大宽度并居中，避免文本面板铺满超宽屏
+      body: MaxWidthContent(
+        horizontalPadding: 0,
+        child: Column(
+          children: [
+            // 英文原文区域（含开关）
+            Expanded(
+              flex: 1,
+              child: Column(
+                children: [
+                  _buildSwitchRow(
+                    title: '原文',
+                    value: _showEnglish,
+                    onChanged: (value) {
+                      setState(() => _showEnglish = value);
+                    },
+                  ),
+                  Expanded(
+                    child: _showEnglish
+                        ? EnglishTextPanel(
+                            text: englishText,
+                            isLoading:
+                                playerState.isLoading && sentence == null,
+                          )
+                        : _buildHiddenPanel(),
+                  ),
+                ],
+              ),
             ),
-          ),
-          // 中文释义区域（含开关）
-          Expanded(
-            flex: 1,
-            child: Column(
-              children: [
-                _buildSwitchRow(
-                  title: '释义',
-                  value: _showChinese,
-                  onChanged: (value) {
-                    setState(() => _showChinese = value);
-                  },
-                ),
-                Expanded(
-                  child: _showChinese
-                      ? ChineseTextPanel(text: chineseText)
-                      : _buildHiddenPanel(),
-                ),
-              ],
+            // 中文释义区域（含开关）
+            Expanded(
+              flex: 1,
+              child: Column(
+                children: [
+                  _buildSwitchRow(
+                    title: '释义',
+                    value: _showChinese,
+                    onChanged: (value) {
+                      setState(() => _showChinese = value);
+                    },
+                  ),
+                  Expanded(
+                    child: _showChinese
+                        ? ChineseTextPanel(text: chineseText)
+                        : _buildHiddenPanel(),
+                  ),
+                ],
+              ),
             ),
-          ),
-          // 底部播放控制区（含进度条）
-          const PlaybackControls(),
-          // 底部安全区域间距
-          SizedBox(height: MediaQuery.of(context).padding.bottom),
-        ],
+            // 底部播放控制区（含进度条）
+            const PlaybackControls(),
+            // 底部安全区域间距
+            SizedBox(height: MediaQuery.of(context).padding.bottom),
+          ],
+        ),
       ),
     );
   }

@@ -23,6 +23,9 @@ class ApkInstaller {
     void Function(int received, int total)? onProgress,
     WidgetRef? ref,
   }) async {
+    // Windows 不支持 APK 安装（无 Android 包管理器），直接返回，
+    // 避免调用 getExternalStorageDirectory() 在 Windows 上返回 null 导致崩溃。
+    if (Platform.isWindows) return false;
     try {
       // 获取应用文档目录作为临时下载路径
       final dir = await getExternalStorageDirectory();

@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
+import '../../widgets/shared/responsive_layout.dart';
 import 'user_agreement_content.dart';
 
 /// 用户协议及免责声明页面
@@ -56,50 +57,56 @@ class _TermsPageState extends State<TermsPage> {
         title: const Text('用户协议及免责声明'),
         automaticallyImplyLeading: false,
       ),
+      // 桌面端窗口拉大时约束内容最大宽度并居中，避免协议文字铺满超宽屏
       body: SafeArea(
-        child: Column(
-          children: [
-            // 协议内容（可滚动）
-            const Expanded(
-              child: SingleChildScrollView(
-                padding: EdgeInsets.all(24),
-                child: UserAgreementContent(),
+        child: MaxWidthContent(
+          horizontalPadding: 0,
+          child: Column(
+            children: [
+              // 协议内容（可滚动）
+              const Expanded(
+                child: SingleChildScrollView(
+                  padding: EdgeInsets.all(24),
+                  child: UserAgreementContent(),
+                ),
               ),
-            ),
-            // 分割线
-            Divider(color: colorScheme.outlineVariant),
-            // 底部按钮区域
-            Padding(
-              padding: const EdgeInsets.all(16),
-              child: Row(
-                children: [
-                  // 不同意按钮 — 退出应用
-                  Expanded(
-                    child: OutlinedButton(
-                      onPressed: () {
-                        SystemNavigator.pop();
-                      },
-                      child: const Text('不同意'),
-                    ),
-                  ),
-                  const SizedBox(width: 16),
-                  // 同意按钮 — 倒计时结束后可点击
-                  Expanded(
-                    child: FilledButton(
-                      onPressed: _countdown > 0
-                          ? null
-                          : () {
-                              widget.onAccepted();
-                            },
-                      child: Text(
-                        _countdown > 0 ? '请阅读条款(${_countdown}s)' : '同意',
+              // 分割线
+              Divider(color: colorScheme.outlineVariant),
+              // 底部按钮区域
+              Padding(
+                padding: const EdgeInsets.all(16),
+                child: Row(
+                  children: [
+                    // 不同意按钮 — 退出应用
+                    Expanded(
+                      child: OutlinedButton(
+                        onPressed: () {
+                          SystemNavigator.pop();
+                        },
+                        child: const Text('不同意'),
                       ),
                     ),
-                  ),
-                ],
+                    const SizedBox(width: 16),
+                    // 同意按钮 — 倒计时结束后可点击
+                    Expanded(
+                      child: FilledButton(
+                        onPressed: _countdown > 0
+                            ? null
+                            : () {
+                                widget.onAccepted();
+                              },
+                        child: Text(
+                          _countdown > 0
+                              ? '请阅读条款(${_countdown}s)'
+                              : '同意',
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
               ),
-            ),
-          ],
+            ],
+          ),
         ),
       ),
     );

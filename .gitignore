@@ -48,3 +48,11 @@ app.*.map.json
 # Gradle wrapper distribution — downloaded automatically
 /android/gradle/wrapper/gradle-*.zip
 /gradle-9.1.0-all.zip
+
+# Inno Setup 构建产物（安装包走 GitHub Release 附件，不进源码库）
+/windows/installer/output/
+# 本地 libmpv 备用缓存（已移至仓库外）
+*.7z
+# 杂项构建日志
+build_windows_log.txt
+nul

@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -131,11 +133,12 @@ class _UpdateDialogState extends ConsumerState<UpdateDialog> {
               onPressed: _downloading ? null : _handleManualUpdate,
               child: const Text('手动更新'),
             ),
-          // 自动更新
-          FilledButton(
-            onPressed: _downloading ? null : _handleAutoUpdate,
-            child: const Text('自动更新'),
-          ),
+          // 自动更新（Windows 上无 APK 安装能力，隐藏按钮，保留手动更新网盘链接）
+          if (!Platform.isWindows)
+            FilledButton(
+              onPressed: _downloading ? null : _handleAutoUpdate,
+              child: const Text('自动更新'),
+            ),
         ],
       ),
     );
