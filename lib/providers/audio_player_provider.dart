@@ -112,7 +112,19 @@ class AudioPlayerNotifier extends Notifier<AudioPlayerState> {
 
     // 监听播放完成事件
     _processingStateSub = _player.processingStateStream.listen((processingState) {
+      // 当处于加载/缓冲阶段时，UI 应显示加载圈，避免"按钮不可用"的误判
+      final shouldBeLoading = processingState == ProcessingState.loading ||
+          processingState == ProcessingState.buffering;
+      if (state.isLoading != shouldBeLoading) {
+        state = state.copyWith(isLoading: shouldBeLoading);
+      }
+
       if (processingState == ProcessingState.completed) {
+        // completed 时主动将 isPlaying 同步为 false，
+        // 防止 playingStream 未发出事件时按钮一直显示为暂停图标
+        if (state.isPlaying) {
+          state = state.copyWith(isPlaying: false, position: Duration.zero);
+        }
         _onAudioComplete();
       }
     });
@@ -201,10 +213,13 @@ class AudioPlayerNotifier extends Notifier<AudioPlayerState> {
     if (index < 0 || index >= sortedSentences.length) return;
 
     final sentence = sortedSentences[index];
+    // 标记 isLoading=true 并重置播放进度，让 UI 立刻显示加载圈
+    // isLoading 会在 processingState 变为 ready/completed 时由监听器自动重置
     state = state.copyWith(
       currentIndex: index,
       currentSentence: sentence,
       isLoading: true,
+      isPlaying: false,
       position: Duration.zero,
       duration: Duration.zero,
     );
@@ -217,11 +232,15 @@ class AudioPlayerNotifier extends Notifier<AudioPlayerState> {
       // 确保倍速正确
       final speed = ref.read(settingsProvider).speed;
       await _player.setSpeed(speed);
-      // 先设置 isLoading 为 false，避免按钮一直转圈
-      // playingStream 监听器会自动设置 isPlaying = true
-      state = state.copyWith(isLoading: false);
-      // 不 await play()，让 playingStream 自动处理 isPlaying 状态
-      _player.play();
+      // isLoading 由 processingState 监听器自动管理
+      // 启动播放
+      await _player.play();
+      // 关键修复：play() 后主动同步 isPlaying 状态，
+      // 避免 playingStream 异步触发导致按钮在短暂窗口内显示错误图标
+      // （旧音频播完 → 切换新音频 → 看到 play 图标但实际已开始播放的"暂停按钮不可用"问题）
+      if (state.isPlaying != _player.playing) {
+        state = state.copyWith(isPlaying: _player.playing);
+      }
     } catch (e) {
       state = state.copyWith(isLoading: false, isPlaying: false);
     }

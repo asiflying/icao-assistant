@@ -7,6 +7,7 @@ import '../features/audio_list/audio_list_page.dart';
 import '../features/feedback/feedback_page.dart';
 import '../features/home/home_page.dart';
 import '../features/quote/quote_page.dart';
+import '../features/settings/about_page.dart';
 import '../features/settings/settings_page.dart';
 import '../features/terms/user_agreement_page.dart';
 
@@ -75,6 +76,11 @@ final appRouterProvider = Provider<GoRouter>((ref) {
       GoRoute(
         path: '/feedback',
         builder: (context, state) => const FeedbackPage(),
+      ),
+      // 独立路由：关于本应用（不在 Shell 内，底部导航栏隐藏）
+      GoRoute(
+        path: '/settings/about',
+        builder: (context, state) => const AboutPage(),
       ),
     ],
   );
