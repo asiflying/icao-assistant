@@ -7,6 +7,7 @@ import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../core/constants/app_constants.dart';
+import '../../services/update_service.dart';
 import '../../widgets/shared/responsive_layout.dart';
 
 /// 应用相关链接常量
@@ -179,6 +180,18 @@ class _AboutPageState extends ConsumerState<AboutPage> {
               ),
             ),
             const SizedBox(height: 32),
+
+            // ===== 检查更新（移植自 v1.1.0 设置页） =====
+            ListTile(
+              leading: const Icon(Icons.system_update),
+              title: const Text('检查更新'),
+              subtitle: _version.isNotEmpty ? Text('当前版本 v$_version') : null,
+              trailing: const Icon(Icons.chevron_right),
+              onTap: () {
+                UpdateService.manualCheckUpdate(context, ref);
+              },
+            ),
+            const Divider(height: 1),
 
             // ===== 列表项 =====
             _buildListTile(
