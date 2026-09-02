@@ -25,7 +25,7 @@ AllowNoIcons=yes
 LicenseFile=license.txt
 InfoBeforeFile=info_before.txt
 OutputDir=..\
-OutputBaseFilename=阿思ICAO助手_v{#MyAppVersion}_setup_v2
+OutputBaseFilename=阿思ICAO助手_v{#MyAppVersion}_setup
 SetupIconFile=..\assets\images\app_logo.ico
 ; 优化：使用 lzma2/normal 平衡速度和压缩率（ultra64 太慢）
 Compression=lzma2/normal
