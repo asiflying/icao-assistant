@@ -82,6 +82,12 @@ class AudioPlayerNotifier extends Notifier<AudioPlayerState> {
   /// 待恢复的上次播放索引（从 SharedPreferences 加载）
   int? _pendingIndex;
 
+  /// 位置锁定标志：completed 状态下点播放恢复时，
+  /// stop() 会把底层 position 归零导致进度条从满格瞬跳到起点。
+  /// 设为 true 后，positionStream 的更新被抑制，UI 滑块停在原位；
+  /// 延迟 120ms 后自动解除，此时音频已开始正常走位。
+  bool _holdPosition = false;
+
   @override
   AudioPlayerState build() {
     _player = AudioPlayer();
@@ -91,6 +97,10 @@ class AudioPlayerNotifier extends Notifier<AudioPlayerState> {
 
     // 监听播放进度
     _positionSub = _player.positionStream.listen((position) {
+      // completed→恢复播放时，stop() 会把底层 position 归零。
+      // 若不抑制，滑块会从满格瞬跳到起点（"进度条闪"）。
+      // 锁定期间保持 UI 位置不变，等音频真正走起来再放开。
+      if (_holdPosition) return;
       if (state.position != position) {
         state = state.copyWith(position: position);
       }
@@ -112,18 +122,25 @@ class AudioPlayerNotifier extends Notifier<AudioPlayerState> {
 
     // 监听播放完成事件
     _processingStateSub = _player.processingStateStream.listen((processingState) {
-      // 当处于加载/缓冲阶段时，UI 应显示加载圈，避免"按钮不可用"的误判
-      final shouldBeLoading = processingState == ProcessingState.loading ||
-          processingState == ProcessingState.buffering;
-      if (state.isLoading != shouldBeLoading) {
-        state = state.copyWith(isLoading: shouldBeLoading);
+      // 资源就绪（ready/completed）时，若仍处于加载态则复位为 false。
+      // 关键：这里【只复位、不置位】isLoading —— true 仅由 playIndex()
+      // 在加载新资源时显式设置。否则 stop()/play() 等恢复操作会让
+      // processingState 短暂经过 loading/buffering，导致播放/暂停按钮被
+      // 加载圈替换又恢复，产生"闪一下"的观感（自动暂停/点播放时均会触发）。
+      if ((processingState == ProcessingState.ready ||
+              processingState == ProcessingState.completed) &&
+          state.isLoading) {
+        state = state.copyWith(isLoading: false);
       }
 
       if (processingState == ProcessingState.completed) {
         // completed 时主动将 isPlaying 同步为 false，
-        // 防止 playingStream 未发出事件时按钮一直显示为暂停图标
+        // 防止 playingStream 未发出事件时按钮一直显示为暂停图标。
+        // 注意：此处【不】将 position 重置为 0，保留在结尾，
+        // 避免进度条在自动暂停瞬间从满格跳回 0 造成视觉跳动；
+        // 用户再次播放时由 togglePlayPause 的 seek(0) 从头开始。
         if (state.isPlaying) {
-          state = state.copyWith(isPlaying: false, position: Duration.zero);
+          state = state.copyWith(isPlaying: false);
         }
         _onAudioComplete();
       }
@@ -252,12 +269,34 @@ class AudioPlayerNotifier extends Notifier<AudioPlayerState> {
 
     if (state.isPlaying) {
       await _player.pause();
-    } else {
-      // 如果播放已完成，从头开始播放
-      if (_player.processingState == ProcessingState.completed) {
-        await _player.seek(Duration.zero);
+      // 主动同步，避免 playingStream 异步事件未触发导致状态不一致
+      if (state.isPlaying != _player.playing) {
+        state = state.copyWith(isPlaying: _player.playing);
       }
+    } else {
+      // 如果播放已完成，必须先 stop 重置播放器状态（completed → idle），
+      // 再 seek+play。仅 seek+play 在 media_kit/libmpv 的 completed 状态下
+      // 无法真正恢复播放（play() 返回但进度条不动、无声音）。
+      if (_player.processingState == ProcessingState.completed) {
+        // 锁定位置：stop() 会把底层 position 归零，
+        // 抑制更新可避免进度条从满格瞬跳到起点（"闪"）。
+        _holdPosition = true;
+        // 120ms 后解除锁定（足够 stop→seek→play 完成，
+        // 且音频已开始正常走位，位置从 0 开始自然增长）
+        Future.delayed(const Duration(milliseconds: 120), () {
+          _holdPosition = false;
+        });
+        await _player.stop();
+      }
+      await _player.seek(Duration.zero);
       await _player.play();
+      // 关键修复：play() 后主动同步 isPlaying 状态，
+      // 避免 playingStream 在 completed→play 边界未发出 true 事件，
+      // 导致按钮卡在暂停图标（三角号）而后台音频实际已恢复播放。
+      // （与 playIndex 中的处理保持一致）
+      if (state.isPlaying != _player.playing) {
+        state = state.copyWith(isPlaying: _player.playing);
+      }
     }
   }
 
@@ -284,6 +323,7 @@ class AudioPlayerNotifier extends Notifier<AudioPlayerState> {
 
   /// 跳转到指定播放位置
   Future<void> seekTo(Duration position) async {
+    _holdPosition = false; // 用户主动拖动/跳转时立即解锁
     await _player.seek(position);
     state = state.copyWith(position: position);
   }
@@ -292,6 +332,7 @@ class AudioPlayerNotifier extends Notifier<AudioPlayerState> {
   ///
   /// 暂停当前播放并将播放位置重置到开头，用于离开详情页时停止播放。
   Future<void> stop() async {
+    _holdPosition = false; // 离开页面停止时立即解锁并归位
     await _player.pause();
     await _player.seek(Duration.zero);
     state = state.copyWith(isPlaying: false, position: Duration.zero);
@@ -312,7 +353,9 @@ class AudioPlayerNotifier extends Notifier<AudioPlayerState> {
         _player.seek(Duration.zero);
         _player.play();
       case PlayMode.pauseAfter:
-        state = state.copyWith(isPlaying: false, position: Duration.zero);
+        // 暂停模式：isPlaying 已在上方的 completed 监听中置为 false，
+        // 此处无需重复设置，避免多余的状态重建导致界面再次刷新。
+        break;
     }
   }
 }
