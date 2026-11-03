@@ -17,8 +17,8 @@ class _Links {
   /// GitHub 开源地址
   static const String github = 'https://github.com/asiflying/icao-assistant';
 
-  /// 官网（国内下载）链接
-  static const String officialSite = 'https://mp.weixin.qq.com/s/JZ6Ex7ymEVCZB4Yf2rpOCA';
+  /// 官网链接（托管在 Cloudflare，随服务端一起迁移，不再依赖旧服务器）
+  static const String officialSite = 'https://ashh.qzz.io';
 
   /// 分享文本
   static const String shareText = '阿思ICAO助手 - 你的航空英语学习好帮手！\n';
