@@ -19,26 +19,50 @@ class AppConstants {
   /// 默认播放倍速
   static const double defaultSpeed = 1.0;
 
+  /// 默认「播放完暂停后延时」秒数
+  static const int defaultPauseThenNextDelay = 5;
+
   /// SharedPreferences 键名
   static const String keyThemeMode = 'theme_mode';
   static const String keyPlayMode = 'play_mode';
   static const String keySpeed = 'play_speed';
+
+  /// SharedPreferences 键名：「播放完暂停后延时」秒数（int）
+  static const String keyPauseThenNextDelay = 'pause_then_next_delay';
   static const String keyLastPlayedIndex = 'last_played_index';
   static const String keyTermsAccepted = 'terms_accepted';
 
   /// SharedPreferences 键名：排序模式（String: "blueBook" | "level"）
   static const String keySortMode = 'sort_mode';
 
+  /// SharedPreferences 键名：已收藏句子的 blueBookOrder 列表
+  /// （String: JSON 数组 "[12,35,88]"）
+  static const String keyFavoriteIds = 'favorite_ids';
+
+  /// SharedPreferences 键名：收藏夹排序模式（String: "blueBook" | "level"）
+  ///
+  /// 与「听音频」一级界面的 [keySortMode] 相互独立，互不影响。
+  static const String keyFavoritesSortMode = 'favorites_sort_mode';
+
   // ===== v3 新增 =====
 
+  /// 后端主机地址（2026-11 由自建服务器迁移至 Cloudflare Workers）
+  ///
+  /// 可在构建时覆盖，便于测试环境切换：
+  ///   flutter build apk --dart-define=API_HOST=https://api.example.com
+  static const String serverHost = String.fromEnvironment(
+    'API_HOST',
+    defaultValue: 'https://ashh.qzz.io',
+  );
+
   /// API 基础 URL
-  static const String apiBaseUrl = 'http://8.149.128.178/api';
+  static String get apiBaseUrl => '$serverHost/api';
 
   /// APK 下载基础 URL
-  static const String apkBaseUrl = 'http://8.149.128.178/apks';
+  static String get apkBaseUrl => '$serverHost/apks';
 
   /// 服务端根 URL（用于拼接 download_url 相对路径）
-  static const String serverBaseUrl = 'http://8.149.128.178';
+  static String get serverBaseUrl => serverHost;
 
   /// SharedPreferences 键名：上次自动检查日期（String: "yyyy-MM-dd"）
   static const String keyLastAutoCheckDate = 'last_auto_check_date';

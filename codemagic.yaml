@@ -1,24 +1,23 @@
-# Codemagic CI/CD 配置文件
+# Codemagic CI/CD 配置
 # 文档: https://docs.codemagic.io/yaml-basic-configuration/yaml-getting-started/
 #
-# 使用方法:
-# 1. 将 pa/ 目录作为 GitHub 仓库根目录推送
-# 2. 在 Codemagic 中连接你的 GitHub 仓库
-# 3. Codemagic 会自动识别此 codemagic.yaml
-# 4. 在 Codemagic 环境变量中设置签名参数（见下方注释）
+# 用途：Windows 上无法编译 iOS，这里用 Codemagic 的 macOS 机器出包。
+#
+# 当前状态（2026-11）：账号没有 Apple 开发者账号，因此只能产出
+# 「未签名」的 Runner.app 与 unsigned.ipa —— 无法安装到真机，
+# 也不能上传 App Store。拿到开发者账号后，按文件末尾的说明改成签名构建即可。
 
 workflows:
-  # ===== iOS 构建工作流 =====
-  ios-workflow:
-    name: iOS Build
+  # ===== iOS 未签名构建 =====
+  ios-unsigned:
+    name: iOS 未签名包
     instance_type: mac_mini_m2
     max_build_duration: 60
 
     environment:
       flutter: stable
       xcode: latest
-      vars:
-        BUNDLE_ID: com.asi.icao.assistant
+      cocoapods: default
 
     triggering:
       events:
@@ -31,27 +30,55 @@ workflows:
       cancel_previous_builds: true
 
     scripts:
-      - name: Install dependencies
+      - name: 拉取依赖
         script: |
           flutter pub get
 
-      - name: Flutter analyze
+      - name: 静态检查
         script: |
           flutter analyze --no-fatal-infos --no-fatal-warnings
         ignore_failure: true
 
-      - name: Build iOS (unsigned)
+      - name: 构建 iOS（不签名）
         script: |
           flutter build ios --release --no-codesign
 
+      - name: 打包未签名 IPA
+        script: |
+          VERSION=$(grep '^version:' pubspec.yaml | awk '{print $2}' | cut -d+ -f1)
+          cd build/ios/iphoneos
+          rm -rf Payload
+          mkdir -p Payload
+          cp -R Runner.app Payload/
+          zip -qry "../../阿思ICAO助手_v${VERSION}_unsigned.ipa" Payload
+          ls -lh ../../*.ipa
+
     artifacts:
+      - build/ios/iphoneos/*.ipa
       - build/ios/iphoneos/Runner.app
-      - build/ios/archive/Runner.xcarchive
+      - /tmp/xcodebuild_logs/*.log
 
     publishing:
+      # 构建完成后邮件通知（把地址换成你自己的邮箱）
       email:
         recipients:
           - your-email@example.com
         notify:
           success: true
           failure: true
+
+# ===== 拿到 Apple 开发者账号后怎么改成签名构建 =====
+#
+# 1. 在 Codemagic → Teams → Code signing identities 里上传
+#    App Store 分发证书（.p12）与 Provisioning Profile（.mobileprovision）。
+# 2. 在 Codemagic 应用的环境变量里配置：
+#      APP_STORE_ISSUER_ID / APP_STORE_KEY_ID / APP_STORE_PRIVATE_KEY
+# 3. 把上面的「构建 iOS（不签名）」脚本替换为：
+#      flutter build ipa --release \
+#        --export-options-plist=ios/ExportOptions.plist
+# 4. 产物改为 build/ios/ipa/*.ipa，并在 publishing 下增加 app_store_connect 段：
+#      app_store_connect:
+#        api_key: $APP_STORE_CONNECT_PRIVATE_KEY
+#        key_id: $APP_STORE_KEY_ID
+#        issuer_id: $APP_STORE_ISSUER_ID
+#        submit_to_testflight: true
