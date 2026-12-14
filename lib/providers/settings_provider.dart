@@ -14,18 +14,25 @@ class SettingsState {
   /// 播放倍速（0.8/1.0/1.2/1.5）
   final double speed;
 
+  /// 「播放完暂停后延时」秒数（仅 [PlayMode.pauseThenNext] 生效）
+  final int pauseThenNextDelay;
+
   const SettingsState({
     this.playMode = PlayMode.autoNext,
     this.speed = AppConstants.defaultSpeed,
+    this.pauseThenNextDelay = AppConstants.defaultPauseThenNextDelay,
   });
 
   SettingsState copyWith({
     PlayMode? playMode,
     double? speed,
+    int? pauseThenNextDelay,
   }) {
     return SettingsState(
       playMode: playMode ?? this.playMode,
       speed: speed ?? this.speed,
+      pauseThenNextDelay:
+          pauseThenNextDelay ?? this.pauseThenNextDelay,
     );
   }
 }
@@ -50,11 +57,20 @@ class SettingsNotifier extends Notifier<SettingsState> {
     _prefs = await SharedPreferences.getInstance();
     final savedPlayMode = _prefs!.getString(AppConstants.keyPlayMode);
     final savedSpeed = _prefs!.getDouble(AppConstants.keySpeed);
+    final savedDelay =
+        _prefs!.getInt(AppConstants.keyPauseThenNextDelay);
 
     state = SettingsState(
       playMode: PlayMode.fromString(savedPlayMode),
       speed: savedSpeed ?? AppConstants.defaultSpeed,
+      pauseThenNextDelay:
+          savedDelay ?? AppConstants.defaultPauseThenNextDelay,
     );
+  }
+
+  /// 重新从 SharedPreferences 读取（用户数据导入后立即刷新 UI 用）
+  Future<void> reloadFromPrefs() async {
+    await _loadSettings();
   }
 
   /// 设置播放模式并持久化
@@ -69,6 +85,16 @@ class SettingsNotifier extends Notifier<SettingsState> {
     _prefs ??= await SharedPreferences.getInstance();
     await _prefs!.setDouble(AppConstants.keySpeed, speed);
     state = state.copyWith(speed: speed);
+  }
+
+  /// 设置「播放完暂停后延时」秒数并持久化
+  ///
+  /// 仅 [PlayMode.pauseThenNext] 模式下生效。
+  Future<void> setPauseThenNextDelay(int seconds) async {
+    _prefs ??= await SharedPreferences.getInstance();
+    await _prefs!
+        .setInt(AppConstants.keyPauseThenNextDelay, seconds);
+    state = state.copyWith(pauseThenNextDelay: seconds);
   }
 
 }

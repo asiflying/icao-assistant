@@ -56,3 +56,7 @@ app.*.map.json
 # 杂项构建日志
 build_windows_log.txt
 nul
+
+# Flutter 本地工具状态（构建时生成，随机器变化，不入库）
+.flutter
+.flutter_tool_state

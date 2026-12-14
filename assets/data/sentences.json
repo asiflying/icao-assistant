@@ -668,8 +668,8 @@
     "blueBookOrder": 104,
     "levelOrder": 261,
     "level": 3,
-    "englishText": "QNH 997, I say again, QNH 997.\nQNH997",
-    "chineseText": "，我再说一次 ，QNH997"
+    "englishText": "QNH 997, I say again, QNH 997.",
+    "chineseText": "QNH997 ，我再说一次 ，QNH997"
   },
   {
     "blueBookOrder": 105,
@@ -1837,15 +1837,15 @@
     "blueBookOrder": 271,
     "levelOrder": 573,
     "level": 4,
-    "englishText": "We have traffic at our 12 o",
-    "chineseText": "’clock, 5 miles, 500 feet below, climbing.\n我们有冲突活动，在 12 点方位，无英里，  低于我们500 英尺，正在爬升"
+    "englishText": "We have traffic at our 12 o’clock, 5 miles, 500 feet below, climbing.",
+    "chineseText": "我们有冲突活动，在 12 点方位，无英里，  低于我们500 英尺，正在爬升"
   },
   {
     "blueBookOrder": 272,
     "levelOrder": 520,
     "level": 4,
-    "englishText": "Traffic indication at our 1o",
-    "chineseText": "’clock, 4 miles, same altitude, converging.\n显示飞机活动在 1 点钟方向，4 英里，相同高度，正在汇聚"
+    "englishText": "Traffic indication at our 1o’clock, 4 miles, same altitude, converging.",
+    "chineseText": "显示飞机活动在 1 点钟方向，4 英里，相同高度，正在汇聚"
   },
   {
     "blueBookOrder": 273,
@@ -2222,8 +2222,8 @@
     "blueBookOrder": 328,
     "levelOrder": 225,
     "level": 3,
-    "englishText": "QNH1003, threshold elevation 196 feet.\nQNH1003",
-    "chineseText": "，跑道入口标高 196 英尺"
+    "englishText": "QNH1003, threshold elevation 196 feet.",
+    "chineseText": "QNH1003 ，跑道入口标高 196 英尺"
   },
   {
     "blueBookOrder": 329,
@@ -2523,8 +2523,8 @@
     "blueBookOrder": 372,
     "levelOrder": 505,
     "level": 4,
-    "englishText": "Holding northwest of W VOR FL120, what is the delay for approach?\nW VOR",
-    "chineseText": "台，西北等待，高度 12000 英尺，请问进近的延误情况"
+    "englishText": "Holding northwest of W VOR FL120, what is the delay for approach?",
+    "chineseText": "W VOR 台，西北等待，高度 12000 英尺，请问进近的延误情况"
   },
   {
     "blueBookOrder": 373,
@@ -2747,8 +2747,8 @@
     "blueBookOrder": 404,
     "levelOrder": 491,
     "level": 4,
-    "englishText": "BKM 47, FL170 descending to FL120, abeam NLD VOR at 55.\nBKM47",
-    "chineseText": "分，高度层 170 下降到高度层 120 ，  55 分正切 NLD VOR"
+    "englishText": "BKM 47, FL170 descending to FL120, abeam NLD VOR at 55.",
+    "chineseText": "BKM47 分，高度层 170 下降到高度层 120 ，  55 分正切 NLD VOR"
   },
   {
     "blueBookOrder": 405,
@@ -2775,8 +2775,8 @@
     "blueBookOrder": 408,
     "levelOrder": 277,
     "level": 3,
-    "englishText": "Report 28 miles DME 210 radial BKM VOR.\nBKM VOR 210",
-    "chineseText": "度径向线 28mile 报告"
+    "englishText": "Report 28 miles DME 210 radial BKM VOR.",
+    "chineseText": "BKM VOR 210 度径向线 28mile 报告"
   },
   {
     "blueBookOrder": 409,
@@ -2957,8 +2957,8 @@
     "blueBookOrder": 437,
     "levelOrder": 11,
     "level": 2,
-    "englishText": "CPDLC connected.\nCPDLC",
-    "chineseText": "已连接"
+    "englishText": "CPDLC connected.",
+    "chineseText": "CPDLC  已连接"
   },
   {
     "blueBookOrder": 438,
@@ -3328,8 +3328,8 @@
     "blueBookOrder": 497,
     "levelOrder": 460,
     "level": 4,
-    "englishText": "My apologies, I wasn",
-    "chineseText": "’t aware the boom mike was transmitting.\n抱歉，我没有意识到吊挂式话筒正在发话"
+    "englishText": "My apologies, I wasn’t aware the boom mike was transmitting.",
+    "chineseText": "抱歉，我没有意识到吊挂式话筒正在发话"
   },
   {
     "blueBookOrder": 498,
@@ -3370,8 +3370,8 @@
     "blueBookOrder": 504,
     "levelOrder": 666,
     "level": 4,
-    "englishText": "One of our transformers has failed. I",
-    "chineseText": "’ll let you know if a diversion is required.\n有一个变压器坏了，如果需要备降我会告诉你的"
+    "englishText": "One of our transformers has failed. I’ll let you know if a diversion is required.",
+    "chineseText": "有一个变压器坏了，如果需要备降我会告诉你的"
   },
   {
     "blueBookOrder": 506,
@@ -3678,8 +3678,8 @@
     "blueBookOrder": 581,
     "levelOrder": 541,
     "level": 4,
-    "englishText": "I had to abort takeoff because I didn",
-    "chineseText": "’t receive any airspeed indication.\n我不得不中断起飞，因为我无法看到任何速度指示"
+    "englishText": "I had to abort takeoff because I didn’t receive any airspeed indication.",
+    "chineseText": "我不得不中断起飞，因为我无法看到任何速度指示"
   },
   {
     "blueBookOrder": 582,
@@ -3804,22 +3804,22 @@
     "blueBookOrder": 599,
     "levelOrder": 698,
     "level": 4,
-    "englishText": "We have conflicting traffic at one o",
-    "chineseText": "’clock, 6 miles, descending. Request heading 130 for\navoidance.\n我们有冲突的飞机，在 1 点钟方位，相距 6 英里，正在下降，请求航向 130 以避让"
+    "englishText": "We have conflicting traffic at one o’clock, 6 miles, descending. Request heading 130 for avoidance.",
+    "chineseText": "我们有冲突的飞机，在 1 点钟方位，相距 6 英里，正在下降，请求航向 130 以避让"
   },
   {
     "blueBookOrder": 600,
     "levelOrder": 653,
     "level": 4,
-    "englishText": "We have conflicting traffic at eleven o",
-    "chineseText": "’clock, 8 miles, climbing. Request vectors for\navoidance.  我们有一个冲突的飞机在 11 点方向，  相距 8 英里，  请求雷达引导以\n避让"
+    "englishText": "We have conflicting traffic at eleven o’clock, 8 miles, climbing. Request vectors for avoidance.",
+    "chineseText": "我们有一个冲突的飞机在 11 点方向，  相距 8 英里，  请求雷达引导以避让"
   },
   {
     "blueBookOrder": 601,
     "levelOrder": 715,
     "level": 4,
-    "englishText": "Traffic at our twelve o",
-    "chineseText": "’clock, 10 miles, climbing. Should we expedite our descent to\ncross altitudes?\n飞机在我们的 12 点方位，正在爬升，我们应该加速下降穿越高度吗"
+    "englishText": "Traffic at our twelve o’clock, 10 miles, climbing. Should we expedite our descent to cross altitudes?",
+    "chineseText": "飞机在我们的 12 点方位，正在爬升，我们应该加速下降穿越高度吗"
   },
   {
     "blueBookOrder": 602,
@@ -4063,8 +4063,8 @@
     "blueBookOrder": 645,
     "levelOrder": 703,
     "level": 4,
-    "englishText": "We do not have that route in our database. Which heading should we maintain for now",
-    "chineseText": "？\n我们数据库里没有那个航路，我们应该保持什么航向？"
+    "englishText": "We do not have that route in our database. Which heading should we maintain for now？",
+    "chineseText": "我们数据库里没有那个航路，我们应该保持什么航向？"
   },
   {
     "blueBookOrder": 647,
@@ -4105,8 +4105,8 @@
     "blueBookOrder": 662,
     "levelOrder": 437,
     "level": 3,
-    "englishText": "CPDLC has malfunctioned. We are reverting to voice communication.\nCPDLC",
-    "chineseText": "已故障，我们正恢复语音通信"
+    "englishText": "CPDLC has malfunctioned. We are reverting to voice communication.",
+    "chineseText": "CPDLC 已故障，我们正恢复语音通信"
   },
   {
     "blueBookOrder": 664,
@@ -4280,15 +4280,15 @@
     "blueBookOrder": 708,
     "levelOrder": 713,
     "level": 4,
-    "englishText": "We have a",
-    "chineseText": "“Wind-shear Ahead” warning message. Request to delay takeoff or change to\nanother runway.\n我们有一条“前方风切变”的警告信息，请求推迟起飞或者换另外一条跑道"
+    "englishText": "We have a “Wind-shear Ahead” warning message. Request to delay takeoff or change to another runway.",
+    "chineseText": "我们有一条“前方风切变”的警告信息，请求推迟起飞或者换另外一条跑道"
   },
   {
     "blueBookOrder": 709,
     "levelOrder": 512,
     "level": 4,
-    "englishText": "We have a",
-    "chineseText": "“Wind-shear Ahead ” warning. Request to delay our approach.\n我们收到 “前方风切变”的告警信息，请求推迟进近"
+    "englishText": "We have a “Wind-shear Ahead ” warning. Request to delay our approach.",
+    "chineseText": "我们收到 “前方风切变”的告警信息，请求推迟进近"
   },
   {
     "blueBookOrder": 710,
@@ -4329,8 +4329,8 @@
     "blueBookOrder": 719,
     "levelOrder": 561,
     "level": 4,
-    "englishText": "We won",
-    "chineseText": "’t have to deviate if you allow us to climb to FL430.\n如果你能允许我们爬升到 FL430 ，  我们就不用偏航了"
+    "englishText": "We won’t have to deviate if you allow us to climb to FL430.",
+    "chineseText": "如果你能允许我们爬升到 FL430 ，  我们就不用偏航了"
   },
   {
     "blueBookOrder": 720,
@@ -4385,8 +4385,8 @@
     "blueBookOrder": 741,
     "levelOrder": 613,
     "level": 4,
-    "englishText": "Request holding instructions.We",
-    "chineseText": "’ll attempt another approach when the rain showers\nbecome lighter. 申请等待指令，当阵雨减弱我们将尝试重新进近"
+    "englishText": "Request holding instructions.We’ll attempt another approach when the rain showers become lighter.",
+    "chineseText": "申请等待指令，当阵雨减弱我们将尝试重新进近"
   },
   {
     "blueBookOrder": 743,
@@ -4574,8 +4574,8 @@
     "blueBookOrder": 793,
     "levelOrder": 490,
     "level": 4,
-    "englishText": "I see wild fire at my 10 o",
-    "chineseText": "’clock, about 8 miles.\n我在 10 点钟方向大约8 英里的地方看到了野火"
+    "englishText": "I see wild fire at my 10 o’clock, about 8 miles.",
+    "chineseText": "我在 10 点钟方向大约8 英里的地方看到了野火"
   },
   {
     "blueBookOrder": 797,
@@ -4784,15 +4784,15 @@
     "blueBookOrder": 850,
     "levelOrder": 507,
     "level": 4,
-    "englishText": "We have traffic indication at 2 o",
-    "chineseText": "’clock, 300 feet above our level.\n我们有冲突飞机显示在 2 点钟方位，高于我们的高度层 300 英尺"
+    "englishText": "We have traffic indication at 2 o’clock, 300 feet above our level.",
+    "chineseText": "我们有冲突飞机显示在 2 点钟方位，高于我们的高度层 300 英尺"
   },
   {
     "blueBookOrder": 851,
     "levelOrder": 671,
     "level": 4,
-    "englishText": "We have a possible traffic conflict at 10 o",
-    "chineseText": "’clock, converging with our flight path.\n我们可能有飞机冲突，在 10 点钟方位，与我们的航迹汇聚"
+    "englishText": "We have a possible traffic conflict at 10 o’clock, converging with our flight path.",
+    "chineseText": "我们可能有飞机冲突，在 10 点钟方位，与我们的航迹汇聚"
   },
   {
     "blueBookOrder": 852,
@@ -4840,8 +4840,8 @@
     "blueBookOrder": 859,
     "levelOrder": 445,
     "level": 4,
-    "englishText": "Some passengers were injured because their seatbelts weren",
-    "chineseText": "’t fastened.\n一些旅客受伤了，因为他们没有系紧安全带"
+    "englishText": "Some passengers were injured because their seatbelts weren’t fastened.",
+    "chineseText": "一些旅客受伤了，因为他们没有系紧安全带"
   },
   {
     "blueBookOrder": 860,

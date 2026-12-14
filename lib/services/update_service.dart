@@ -5,9 +5,9 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../core/constants/app_constants.dart';
 import '../core/network/api_client.dart';
-import '../data/models/update_info.dart';
 import '../features/update/update_dialog.dart';
 import '../providers/announcement_provider.dart';
+import '../routing/app_router.dart';
 import '../widgets/shared/announcement_dialog.dart';
 
 /// 版本号工具类
@@ -63,26 +63,33 @@ class VersionUtils {
 class UpdateService {
   /// 启动时自动检查（更新 + 公告）
   ///
-  /// [context] BuildContext 用于显示弹窗
   /// [ref] WidgetRef 用于读取 Provider
   ///
   /// 流程：
   /// 1. 延迟 5 秒
-  /// 2. 检查今天是否已检查过（SharedPreferences 日期比对）
-  /// 3. 检查更新 → 有新版本则弹出 UpdateDialog
-  /// 4. 获取公告 → 逐条弹出未读 AnnouncementDialog
-  /// 5. 仅在 API 请求成功时保存今天日期（避免网络失败时跳过次日检查）
-  /// 6. 所有网络错误静默处理
-  static Future<void> performStartupCheck(
-    BuildContext context,
-    WidgetRef ref,
-  ) async {
+  /// 2. 解析出有效的 Navigator context（GoRouter 的 root navigatorKey）
+  /// 3. 检查今天是否已检查过（SharedPreferences 日期比对）
+  /// 4. 检查更新 → 有新版本则弹出 UpdateDialog
+  /// 5. 获取公告 → 逐条弹出未读 AnnouncementDialog
+  /// 6. 仅在 API 请求成功时保存今天日期（避免网络失败时跳过次日检查）
+  /// 7. 所有网络错误静默处理
+  ///
+  /// 注意：不再使用 App 根 context 弹窗。App 根 Widget 的 context 位于
+  /// MaterialApp.router 之上，Navigator.of(context) 向上找不到 Navigator，
+  /// 会导致 showDialog 抛未捕获异常、弹窗不显示且跳过保存日期。
+  /// 改为从 GoRouter 的 root navigatorKey 取得位于 Navigator 子树内的 context。
+  static Future<void> performStartupCheck(WidgetRef ref) async {
     // 延迟 5 秒
     await Future.delayed(
       Duration(seconds: AppConstants.startupCheckDelaySeconds),
     );
 
-    if (!context.mounted) return;
+    // 解析出有效的 Navigator context：
+    // App 根 context 在 MaterialApp.router 之上，Navigator.of 向上找不到
+    // Navigator，会导致 showDialog 抛未捕获异常、弹窗不显示。
+    // 改用 GoRouter 的 root navigatorKey 获取位于 Navigator 子树内的 context。
+    final navContext = rootNavigatorKey.currentContext;
+    if (navContext == null || !navContext.mounted) return;
 
     final prefs = await SharedPreferences.getInstance();
 
@@ -104,16 +111,16 @@ class UpdateService {
     try {
       final updateInfo = await apiClient.getVersion();
 
-      if (updateInfo != null && context.mounted) {
+      if (updateInfo != null && navContext.mounted) {
         // 获取当前版本号
         final packageInfo = await PackageInfo.fromPlatform();
         final currentVersion = packageInfo.version;
 
         // 比对版本号
         if (VersionUtils.needsUpdate(currentVersion, updateInfo.version) &&
-            context.mounted) {
+            navContext.mounted) {
           await UpdateDialog.show(
-            context,
+            navContext,
             updateInfo: updateInfo,
             isAutoCheck: true,
           );
@@ -123,13 +130,13 @@ class UpdateService {
       // 启动检查失败时静默处理
     }
 
-    if (!context.mounted) return;
+    if (!navContext.mounted) return;
 
     // 检查公告
     try {
       final announcements = await apiClient.getAnnouncements();
 
-      if (announcements.isEmpty || !context.mounted) return;
+      if (announcements.isEmpty || !navContext.mounted) return;
 
       // 获取已读公告 ID
       final announcementNotifier =
@@ -143,9 +150,9 @@ class UpdateService {
 
       // 逐条弹出未读公告
       for (final announcement in unreadAnnouncements) {
-        if (!context.mounted) break;
+        if (!navContext.mounted) break;
         await AnnouncementDialog.show(
-          context,
+          navContext,
           announcement: announcement,
           onRead: () {
             announcementNotifier.markAsRead(announcement.id);

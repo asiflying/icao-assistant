@@ -2,7 +2,7 @@ name: icao_assistant
 description: "阿思ICAO助手 - 航空英语听写练习应用"
 publish_to: 'none'
 
-version: 2.1.0+9
+version: 3.0.1+10
 
 environment:
   sdk: ^3.12.2
@@ -56,6 +56,20 @@ dependencies:
 
   # 系统分享（用于"分享应用"功能）
   share_plus: ^10.0.0
+
+  # === v3.0.1 新增（原为 transitive，此处提为 direct）===
+
+  # ZIP 容器（收藏夹导出 .docx = 一个最小 OOXML zip 包）
+  # 只在 export_service / docx_builder 中使用，不引入 docx 模板依赖。
+  archive: ^4.0.9
+
+  # XML 构建（用 XmlBuilder 生成 word/document.xml，天然保证 & < > 转义）
+  xml: ^7.0.1
+
+  # === v3.0.1 修订新增 ===
+
+  # 选择本地 JSON 文件（「数据备份」导入用户数据用；只读路径，不读文件内容）
+  file_picker: ^8.3.7
 dev_dependencies:
   flutter_test:
     sdk: flutter

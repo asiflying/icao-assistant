@@ -1,0 +1,38 @@
+%% 流程 3：收藏夹内播放 / 切换夹后的索引重定位（保证既有「到边界不循环」「取消收藏不打断」语义）
+sequenceDiagram
+    autonumber
+    title 收藏夹播放源与索引重定位
+
+    participant FD as FolderDetailPage
+    participant RT as go_router
+    participant DP as AudioDetailPage
+    participant AP as AudioPlayerNotifier
+    participant PR as folderSentencesProvider(folderId)
+    participant FP as FoldersNotifier
+
+    FD->>RT: push('/detail/$index?source=folder&folder=$folderId')
+    RT->>DP: AudioDetailPage(index, source=folder, folderId)
+    DP->>AP: playIndex(index, source: folder, folderId: folderId)
+    AP->>AP: state = state.copyWith(playlistSource: folder, currentFolderId: folderId)
+    AP->>PR: 取播放列表（= 夹内有序句子，已过滤失效 ID）
+    alt index 越界
+        AP-->>DP: 直接 return，不播放（不改 state）
+    else index 合法
+        AP->>AP: currentIndex = index, currentSentence = list[index]
+        AP->>AP: 仅当 source == all 时写 last_played_index
+        AP->>PR: setAsset / play（原有流程，不改动机）
+    end
+
+    Note over AP,PR: 夹内容变化（加/移句子、拖拽排序、改名、删除夹）时
+    FP-->>AP: ref.listen(favoritesState) 触发 _onFoldersChanged()
+    AP->>PR: 重取最新列表
+    AP->>AP: newIndex = indexWhere(blueBookOrder == currentSentence.order)
+    alt newIndex == -1（当前句已移出该夹）
+        AP->>AP: 保持 currentIndex 不变，继续播完（不打断）
+        Note right of AP: 之后 playNext/playPrevious 按最新列表计算，越界即不播（不循环）
+    else newIndex != -1 且 != currentIndex
+        AP->>AP: currentIndex = newIndex（新增/移出前序句子后防跳句）
+    end
+
+    Note over AP: playNext / playPrevious 仍走 _currentPlaylist()：
+    FD,DP 只传「夹内位置」，不传绝对次序，避免跨夹复用索引播错句

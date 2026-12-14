@@ -1,0 +1,254 @@
+%% 阿思ICAO助手 v3.0.1 增量类图（数据模型 / 服务 / 状态）
+%% 生成：架构师高见远　依据：docs/prd-v3.0.1-incremental.md
+%% 说明：仅描述 v3.0.1 新增与修改的类型；Sentence / SentenceListState / SettingsState 等未变更类型不重复列出。
+classDiagram
+    direction LR
+
+    %% ========== 数据模型 ==========
+    class FavoriteFolder {
+        +String id
+        +String name
+        +List~int~ sentenceIds
+        +DateTime createdAt
+        +fromJson(Map) FavoriteFolder
+        +toJson() Map
+        +copyWith(...) FavoriteFolder
+    }
+
+    class DailyStats {
+        +String date
+        +int listeningSeconds
+        +int launchCount
+        +int sentenceCount
+        +Map~int,int~ hourlySeconds
+        +Map~int,int~ sentenceCounts
+        +fromJson(Map) DailyStats
+        +toJson() Map
+        +copyWith(...) DailyStats
+    }
+
+    class SentenceStats {
+        +int blueBookOrder
+        +int playCount
+        +int lastPlayedAt
+        +fromJson(Map) SentenceStats
+        +toJson() Map
+    }
+
+    class ExportScope {
+        <<enumeration>>
+        zh
+        en
+        both
+    }
+
+    class StudySettings {
+        +DateTime? examDate
+        +DateTime? stageStart
+        +DateTime? stageEnd
+        +ExportScope exportScope
+        +copyWith(...) StudySettings
+    }
+
+    class RangeStats {
+        +Duration listening
+        +int launchCount
+        +int sentenceCount
+        +int distinctSentences
+        +int activeDays
+        +int studyDays
+        +int maxStreak
+        +Map~int,int~ hourSeconds
+        +Map~int,int~ countsByOrder
+        +List~MapEntry~ top5
+    }
+
+    class SeedMode {
+        <<enumeration>>
+        system
+        preset
+        custom
+    }
+
+    class ThemeSettings {
+        +ThemeModePreference mode
+        +SeedMode seedMode
+        +Color? seedColor
+        +copyWith(...) ThemeSettings
+    }
+
+    class PlaylistSource {
+        <<enumeration>>
+        all
+        folder
+        +fromString(String) PlaylistSource
+    }
+
+    class AudioPlayerState {
+        +int? currentIndex
+        +bool isPlaying
+        +Duration position
+        +Duration duration
+        +Sentence? currentSentence
+        +bool isLoading
+        +PlaylistSource playlistSource
+        +String? currentFolderId
+    }
+
+    %% ========== 持久化与采集 ==========
+    class StatsStore {
+        -Map~String,DailyStats~ _days
+        -Map~int,SentenceStats~ _sentences
+        -int _lastLaunchMs
+        +load() Future
+        +daily(String date) DailyStats
+        +addListening(DateTime at, int ms) void
+        +incrementLaunch(DateTime at) bool
+        +incrementSentence(int order, DateTime at) void
+        +flushIfNeeded() Future
+        +flush(bool force) Future
+        +clearAll() Future
+    }
+
+    class StatsCollector {
+        -int? _order
+        -int _lastPosMs
+        -DateTime _lastTickAt
+        -int _sessionAccumMs
+        -bool _sessionCounted
+        -bool _sessionEnded
+        -int _thresholdMs
+        +attach() void
+        +onSentenceChanged(Sentence) void
+        +onLifecyclePaused() Future
+        +dispose() void
+    }
+
+    class StatsAggregator {
+        <<static>>
+        +range(Map days, DateTime from, DateTime to) RangeStats
+        +recent7(Map days, DateTime now) RangeStats
+        +stage(Map days, StudySettings s, DateTime now) RangeStats
+        +learningDays(Map days) int
+        +maxStreak(Map days) int
+        +topN(Map counts, int n) List
+        +bestHour(Map hourSeconds) int
+    }
+
+    %% ========== 导出 ==========
+    class DocxBuilder {
+        <<static>>
+        +build(FavoriteFolder, List~Sentence~, ExportScope, DateTime) Uint8List
+        -_contentTypesXml() String
+        -_rootRelsXml() String
+        -_documentRelsXml() String
+        -_documentXml(...) String
+        -_paragraph(...) String
+    }
+
+    class ExportResult {
+        +bool ok
+        +String path
+        +int skippedCount
+        +ExportError error
+    }
+
+    class ExportError {
+        <<enumeration>>
+        noSpace
+        noPermission
+        busy
+        emptyFolder
+        unknown
+    }
+
+    class ExportService {
+        +exportFolder(FavoriteFolder, List~Sentence~, ExportScope) Future~ExportResult~
+        +resolveDirectory() Future~Directory~
+        +buildFileName(String name, DateTime day, Set~String~ taken) String
+        +classifyError(Object e) ExportError
+        +openFile(String path) Future~bool~
+    }
+
+    %% ========== Notifier / 状态 ==========
+    class FoldersState {
+        +List~FavoriteFolder~ folders
+        +bool isLoaded
+        +Set~int~ allOrders
+    }
+
+    class FoldersNotifier {
+        +build() FoldersState
+        +create(String name) Future~FavoriteFolder~
+        +rename(String id, String name) Future
+        +remove(String id) Future
+        +reorder(String id, int oldIndex, int newIndex) Future
+        +sortBy(String id, SortMode mode) List~int~
+        +addSentence(String folderId, int order) Future
+        +removeSentence(String folderId, int order) Future
+        +isInAnyFolder(int order) bool
+    }
+
+    class StatsState {
+        +bool isLoaded
+        +Map~String,DailyStats~ days
+        +Map~int,SentenceStats~ sentences
+    }
+
+    class StatsNotifier {
+        +build() StatsState
+        +reload() Future
+        +clearAll() Future
+    }
+
+    class StudySettingsNotifier {
+        +build() StudySettings
+        +setExamDate(DateTime) Future
+        +setStage(DateTime, DateTime) Future
+        +newStage() Future
+        +setExportScope(ExportScope) Future
+    }
+
+    class ThemeNotifier {
+        +build() ThemeSettings
+        +setMode(ThemeModePreference) Future
+        +setSeed(SeedMode, Color) Future
+    }
+
+    class ClockNotifier {
+        +build() DateTime
+        +refresh() void
+    }
+
+    %% ========== 关系 ==========
+    FoldersNotifier --> FoldersState : owns
+    FoldersState "1" o-- "*" FavoriteFolder : contains
+    FoldersNotifier ..> FavoriteFolder : CRUD
+    FoldersNotifier ..> SortMode : 一键重排
+
+    StatsNotifier --> StatsState : owns
+    StatsState "1" o-- "*" DailyStats
+    StatsState "1" o-- "*" SentenceStats
+    StatsNotifier ..> StatsStore : read / clearAll
+
+    StatsCollector ..> StatsStore : addListening / incrementSentence
+    StatsCollector ..> AudioPlayerState : read(order/isPlaying/duration)
+    StatsCollector ..> StatsAggregator : flush 后触发 reload
+
+    StatsAggregator ..> DailyStats : aggregate
+    StatsAggregator ..> StudySettings : stage window
+    StatsAggregator ..> RangeStats : produce
+
+    ExportService --> DocxBuilder : uses
+    ExportService ..> ExportResult : produce
+    ExportService ..> ExportError : classify
+    ExportService ..> FavoriteFolder : name / sentenceIds
+    DocxBuilder ..> ExportScope : content filter
+
+    AudioPlayerState --> PlaylistSource : discriminator
+    AudioPlayerState ..> FavoriteFolder : currentFolderId
+
+    ThemeNotifier ..> ThemeSettings : owns
+    ThemeSettings --> SeedMode : discriminator
+    StudySettingsNotifier ..> StudySettings : owns
+    StudySettings --> ExportScope : field

@@ -8,7 +8,7 @@ import 'package:go_router/go_router.dart';
 /// 符合桌面端导航习惯。
 ///
 /// 三个 Tab：
-/// - 一言
+/// - 首页（原「一言」页升级为备考首页，路由仍为 `/quote`）
 /// - 听音频
 /// - 设置
 ///
@@ -48,9 +48,9 @@ class HomePage extends StatelessWidget {
     // 三个导航项的数据（图标、选中图标、标签）——与窄屏保持一致。
     const items = <_RailItem>[
       _RailItem(
-        icon: Icons.format_quote_outlined,
-        selectedIcon: Icons.format_quote,
-        label: '一言',
+        icon: Icons.home_outlined,
+        selectedIcon: Icons.home,
+        label: '首页',
       ),
       _RailItem(
         icon: Icons.headphones_outlined,
@@ -113,9 +113,9 @@ class HomePage extends StatelessWidget {
             onDestinationSelected: _onTabTapped,
             destinations: const [
               NavigationDestination(
-                icon: Icon(Icons.format_quote_outlined),
-                selectedIcon: Icon(Icons.format_quote),
-                label: '一言',
+                icon: Icon(Icons.home_outlined),
+                selectedIcon: Icon(Icons.home),
+                label: '首页',
               ),
               NavigationDestination(
                 icon: Icon(Icons.headphones_outlined),

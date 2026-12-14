@@ -1,0 +1,59 @@
+%% 阿思ICAO助手 v3.0.1 关键流程时序图
+%% 1) 统计时长采集与落盘  2) 收藏夹导出 Word  3) 收藏夹内播放与索引重定位
+%% 依据：docs/prd-v3.0.1-incremental.md §6.1 / §6.2 / §5.4
+
+sequenceDiagram
+    autonumber
+    title 流程 1：听力时长采集与落盘（含单句计次）
+
+    participant App as App(_AppState)
+    participant CP as ClockProvider
+    participant AP as AudioPlayerNotifier
+    participant RAW as AudioPlayer(原生 player)
+    participant SC as StatsCollector
+    participant ST as StatsStore
+    participant SP as SharedPreferences
+    participant STP as StatsNotifier
+
+    App->>SC: main/app 启动时 ref.read(statsCollectorProvider)
+    SC->>AP: 读取 notifier.player（共享实例，不新建）
+    SC->>RAW: positionStream.listen()
+    SC->>RAW: processingStateStream.listen()
+    ST->>SP: load() 读 stats_day_* / stats_sentences_v1
+
+    Note over RAW,SC: 用户点播放：playIndex(12)
+    RAW-->>SC: position = 0.20s（_lastTickAt = T0）
+    SC->>SC: Δpos = 200ms ∈ (0,1500] → wall = min(实测, Δpos/speed+250)
+    SC->>ST: addListening(T0, wall)
+    SC->>SC: 同一句会话累计 _sessionAccumMs += wall
+
+    loop 每 ~200ms 位置采样
+        RAW-->>SC: position += Δ
+        alt 0 < Δpos ≤ 1500ms 且 isPlaying
+            SC->>ST: addListening(段起始时刻, wall)
+            SC->>SC: _sessionAccumMs += wall
+        else Δpos ≤ 0（seek 回退）或 Δpos > 1500ms（seek 跳变）
+            SC->>SC: 仅重置锚点，丢弃该段（不计数）
+        else isPlaying == false（暂停 / 缓冲 / pauseThenNext 等待窗）
+            SC->>SC: 丢弃该段
+        end
+    end
+
+    Note over SC: 会话累计达阈值 T = clamp(总时长×0.5, 2s, 5s)，仅 +1 一次
+    SC->>ST: incrementSentence(order=12, now)
+    ST->>ST: _sentences[12].playCount++ / lastPlayedAt=now<br/>+ _days[today].sentenceCounts[12]++ / sentenceCount++
+
+    RAW-->>SC: processingState = completed
+    SC->>SC: _sessionEnded = true（下一次累计即新会话）
+
+    Note over SC: 落盘节奏：内存累计，距上次写盘 ≥ 5s
+    SC->>ST: flushIfNeeded()
+    ST->>SP: setString('stats_day_2026-05-19', json)
+    ST->>SP: setString('stats_sentences_v1', json)
+
+    App->>SC: onLifecycleStateChanged(paused / detached)
+    SC->>ST: flush(force: true)
+    ST->>SP: 写盘（崩溃最多丢 5s）
+    SC->>STP: reload() → 首页/统计页指标刷新
+
+    Note over SC,ST: 跨零点：一段增量按 [段起始, 段起始+wall) 与零点求交，<br/>分别累加到两天；hourlySeconds 按段起始小时归档

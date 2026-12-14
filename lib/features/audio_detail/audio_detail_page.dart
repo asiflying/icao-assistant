@@ -2,8 +2,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../data/models/sentence_model.dart';
 import '../../providers/audio_player_provider.dart';
+import '../../providers/folders_provider.dart';
 import '../../widgets/shared/responsive_layout.dart';
+import 'widgets/favorite_folder_sheet.dart';
 import 'widgets/playback_controls.dart';
 import 'widgets/text_display_panel.dart';
 
@@ -14,14 +17,32 @@ import 'widgets/text_display_panel.dart';
 /// - 中部：中文文本面板（含"释义"开关）
 /// - 底部：播放控制区（固定高度，含进度条）
 ///
-/// 进入页面时自动调用 playIndex(index) 开始播放。
+/// AppBar 右上角星标 = 收藏夹选择器（一句可归入多个收藏夹，实心 = 属于任一夹）。
+///
+/// 进入页面时自动调用 playIndex(index, source: source, folderId: folderId)
+/// 开始播放；[folderId] 必须与 [source] 一起传递，否则索引口径会漂移。
 /// 返回时（无论是系统返回键还是软件内返回按钮）均会停止音频播放，
 /// 由 PopScope 统一处理，确保两种返回路径行为一致。
 class AudioDetailPage extends ConsumerStatefulWidget {
-  /// 进入时要播放的句子索引（在排序列表中的位置）
+  /// 进入时要播放的句子索引（在 [source] 指定的列表中的位置）
   final int index;
 
-  const AudioDetailPage({super.key, required this.index});
+  /// 播放列表来源
+  ///
+  /// 从「听音频」一级界面进入为 [PlaylistSource.all]，
+  /// 从收藏夹详情进入为 [PlaylistSource.folder]，
+  /// 决定上一句 / 下一句在哪个列表内计算。
+  final PlaylistSource source;
+
+  /// 收藏夹 ID（仅 [source] == [PlaylistSource.folder] 时有意义）
+  final String? folderId;
+
+  const AudioDetailPage({
+    super.key,
+    required this.index,
+    this.source = PlaylistSource.all,
+    this.folderId,
+  });
 
   @override
   ConsumerState<AudioDetailPage> createState() => _AudioDetailPageState();
@@ -37,9 +58,13 @@ class _AudioDetailPageState extends ConsumerState<AudioDetailPage> {
   @override
   void initState() {
     super.initState();
-    // 进入页面时自动播放指定索引的句子
+    // 进入页面时自动播放指定索引的句子（同时切换播放源与所属收藏夹）
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      ref.read(audioPlayerProvider.notifier).playIndex(widget.index);
+      ref.read(audioPlayerProvider.notifier).playIndex(
+            widget.index,
+            source: widget.source,
+            folderId: widget.folderId,
+          );
     });
   }
 
@@ -49,6 +74,10 @@ class _AudioDetailPageState extends ConsumerState<AudioDetailPage> {
     final sentence = playerState.currentSentence;
     final englishText = sentence?.englishText ?? '';
     final chineseText = sentence?.chineseText ?? '';
+    // 只监听收藏并集，星标实时刷新（一句属于任一夹即实心）
+    final favoritedOrders = ref.watch(favoritedOrdersProvider);
+    final isFavorite =
+        sentence != null && favoritedOrders.contains(sentence.blueBookOrder);
 
     // 使用 PopScope 统一处理系统返回键、软件内返回按钮两种路径
     // 无论通过哪种方式离开详情页，都确保停止音频播放
@@ -62,6 +91,8 @@ class _AudioDetailPageState extends ConsumerState<AudioDetailPage> {
       },
       child: Scaffold(
         appBar: AppBar(
+          // 标题只保留「第 N 句」：收听次数只在「听音频」列表里展示，
+          // 详情页重复展示会让标题行冗长（R-v3.0.1-1）。
           title: Text(
             sentence != null
                 ? '第 ${playerState.currentIndex != null ? playerState.currentIndex! + 1 : widget.index + 1} 句'
@@ -72,6 +103,18 @@ class _AudioDetailPageState extends ConsumerState<AudioDetailPage> {
             // 仅触发 pop，stop() 由 PopScope 统一处理（与系统返回键行为一致）
             onPressed: () => context.pop(),
           ),
+          actions: [
+            // 收藏夹选择器（当前句子为 null 时不显示，避免无意义操作）
+            if (sentence != null)
+              IconButton(
+                icon: Icon(
+                  isFavorite ? Icons.star : Icons.star_border,
+                  color: isFavorite ? Theme.of(context).colorScheme.primary : null,
+                ),
+                tooltip: isFavorite ? '编辑收藏夹' : '加入收藏夹',
+                onPressed: () => FavoriteFolderSheet.show(context, sentence),
+              ),
+          ],
         ),
         // 桌面端窗口拉大时约束内容最大宽度并居中，避免文本面板铺满超宽屏
         body: MaxWidthContent(

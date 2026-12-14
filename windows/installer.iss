@@ -1,8 +1,8 @@
-; 阿思ICAO助手 v1.1.3 - Inno Setup Installer Script
+; 阿思ICAO助手 v3.0.1 - Inno Setup Installer Script
 ; 支持：全新安装 / 更新 / 修复(重装) / 卸载
 
 #define MyAppName "阿思ICAO助手"
-#define MyAppVersion "1.1.3"
+#define MyAppVersion "3.0.1"
 #define MyAppPublisher "AsiFlying"
 #define MyAppURL "https://github.com/asiflying/icao-assistant"
 #define MyAppExeName "icao_assistant.exe"
@@ -47,7 +47,8 @@ Name: "chinesesimplified"; MessagesFile: "compiler:Languages\ChineseSimplified.i
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked
 
 [Files]
-Source: "..\build\windows\x64\runner\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
+; 只打包 Release 子目录，避免把 runner 根目录下的 vcxproj / Release 副本也打进安装包
+Source: "..\build\windows\x64\runner\Release\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
 
 [Icons]
 Name: "{group}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"

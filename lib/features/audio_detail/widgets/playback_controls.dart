@@ -73,21 +73,25 @@ class PlaybackControls extends ConsumerWidget {
                   max: hasDuration ? duration.inMilliseconds.toDouble() : 1.0,
                   onChangeStart: hasDuration
                       ? (_) {
-                          // 拖动开始时暂停位置更新（可选优化）
+                          ref
+                              .read(audioPlayerProvider.notifier)
+                              .setDragging(true);
                         }
                       : null,
                   onChanged: hasDuration
                       ? (value) {
-                          // 拖动时更新位置（即时反馈）
-                          ref.read(audioPlayerProvider.notifier).seekTo(
+                          ref
+                              .read(audioPlayerProvider.notifier)
+                              .updateSeekPreview(
                                 Duration(milliseconds: value.round()),
                               );
                         }
                       : null,
                   onChangeEnd: hasDuration
                       ? (value) {
-                          // 拖动结束时跳转
-                          ref.read(audioPlayerProvider.notifier).seekTo(
+                          ref
+                              .read(audioPlayerProvider.notifier)
+                              .commitSeek(
                                 Duration(milliseconds: value.round()),
                               );
                         }
@@ -150,6 +154,7 @@ class PlaybackControls extends ConsumerWidget {
               ),
             ],
           ),
+          const SizedBox(height: 4),
         ],
       ),
     );

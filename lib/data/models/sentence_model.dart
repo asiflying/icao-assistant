@@ -47,7 +47,10 @@ enum PlayMode {
   loopCurrent,
 
   /// 播放完后暂停
-  pauseAfter;
+  pauseAfter,
+
+  /// 播放完暂停 N 秒后自动播放下一句
+  pauseThenNext;
 
   /// 中文标签
   String get label {
@@ -58,6 +61,8 @@ enum PlayMode {
         return '连续循环播放';
       case PlayMode.pauseAfter:
         return '播放完暂停';
+      case PlayMode.pauseThenNext:
+        return '播放完暂停后自动下一句';
     }
   }
 
@@ -67,6 +72,42 @@ enum PlayMode {
       (e) => e.name == value,
       orElse: () => PlayMode.autoNext,
     );
+  }
+}
+
+/// 播放列表来源枚举
+///
+/// 播放器的 `currentIndex` 始终表示「在当前播放列表中的位置」，
+/// 而全量列表与某个收藏夹列表的长度和顺序都不同，因此必须显式记录
+/// 索引所属的列表（收藏夹还需记录是「哪一个夹」），否则上一句 / 下一句
+/// 会播放到错误的句子。
+///
+/// v3.0.1 把 v2 的 `favorites` 单例改为 `folder` + `currentFolderId`：
+/// 一句可同时属于多个收藏夹，仅凭 `favorites` 无法确定播放列表。
+enum PlaylistSource {
+  /// 全量句子列表（「听音频」一级界面，取 sentenceListProvider.sortedSentences）
+  all,
+
+  /// 某个收藏夹内的有序句式（取 folderSentencesProvider(folderId)）
+  folder;
+
+  /// 中文标签（用于日志与调试）
+  String get label {
+    switch (this) {
+      case PlaylistSource.all:
+        return '全部句子';
+      case PlaylistSource.folder:
+        return '收藏夹';
+    }
+  }
+
+  /// 从字符串解析播放列表来源
+  ///
+  /// 兼容旧深链：v2 的 `source=favorites` 仍映射到 [PlaylistSource.folder]，
+  /// 由 `folder` 查询参数（缺省回落默认夹）决定具体列表。
+  static PlaylistSource fromString(String? value) {
+    if (value == 'favorites' || value == 'folder') return PlaylistSource.folder;
+    return PlaylistSource.all;
   }
 }
 

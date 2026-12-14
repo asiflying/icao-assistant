@@ -158,6 +158,21 @@ void main() {
       expect(ThemeModePreference.fromString('invalid'), ThemeModePreference.system);
     });
   });
+
+  group('PlaylistSource', () {
+    test('folder 与旧值 favorites 都解析为 folder（深链兼容）', () {
+      expect(PlaylistSource.fromString('folder'), PlaylistSource.folder);
+      // v2 分享链接里是 source=favorites，v3 必须仍然落到收藏夹来源，
+      // 否则旧链接会退回「全部句子」并把 index 指向错误列表。
+      expect(PlaylistSource.fromString('favorites'), PlaylistSource.folder);
+    });
+
+    test('缺省与非法值回落 all', () {
+      expect(PlaylistSource.fromString(null), PlaylistSource.all);
+      expect(PlaylistSource.fromString(''), PlaylistSource.all);
+      expect(PlaylistSource.fromString('invalid'), PlaylistSource.all);
+    });
+  });
 }
 
 /// 创建测试用 Sentence 对象的辅助方法

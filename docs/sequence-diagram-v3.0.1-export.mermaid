@@ -1,0 +1,51 @@
+%% 流程 2：收藏夹导出 Word（R-09 / §5.4）
+sequenceDiagram
+    autonumber
+    title 收藏夹导出 Word
+
+    participant UI as FolderDetailPage
+    participant SS as StudySettingsNotifier
+    participant FP as FoldersNotifier
+    participant SL as SentenceListProvider
+    participant ES as ExportService
+    participant DB as DocxBuilder
+    participant PP as path_provider
+    participant FS as dart:io File
+    participant OF as OpenFilex
+
+    UI->>UI: 点击 AppBar「导出」，按钮置 loading（禁重复触发）
+    UI->>FP: folder = folderOf(folderId)
+    FP-->>UI: FavoriteFolder(ids 有序)
+    alt sentenceIds.isEmpty
+        UI-->>UI: AlertDialog「收藏夹为空，无法导出」→ 结束（不生成文件）
+    end
+
+    UI->>SS: scope = studySettings.exportScope
+    SS-->>UI: zh / en / both（默认 both）
+
+    UI->>SL: sentences（全量）
+    SL-->>UI: List<Sentence>
+    UI->>UI: 按 folder.sentenceIds 顺序映射，缺失 ID 记 skipped
+
+    UI->>ES: exportFolder(folder, mapped, scope)
+    ES->>DB: build(folder, mapped, scope, DateTime.now())
+    DB->>DB: 生成 [Content_Types].xml / _rels/.rels /<br/>word/document.xml / word/_rels/document.xml.rels
+    DB-->>ES: Uint8List（ZipEncoder.encodeBytes）
+    ES->>PP: getApplicationDocumentsDirectory()
+    PP-->>ES: Directory
+    ES->>ES: 拼 导出子目录（Android: 导出/；Windows: ICAO助手/导出/），不存在则 create
+    ES->>ES: buildFileName('{夹名}_{yyyyMMdd}.docx')，同名追加 (2)..(9)
+    ES->>FS: writeAsBytes(bytes, flush: true)
+
+    alt 写盘成功
+        FS-->>ES: ok
+        ES->>OF: openFile(path)
+        OF-->>ES: true / false（无法打开时仅保留路径）
+        ES-->>UI: ExportResult(ok, path, skippedCount)
+        UI-->>UI: AlertDialog「已导出」：完整路径 + [打开文件] [复制路径] + 跳过提示
+    else 写盘失败
+        FS-->>ES: FileSystemException(errno)
+        ES->>ES: classifyError → noSpace / noPermission / busy / unknown
+        ES-->>UI: ExportResult(ok=false, error)
+        UI-->>UI: AlertDialog「导出失败」：原因 + [重试] [取消]
+    end

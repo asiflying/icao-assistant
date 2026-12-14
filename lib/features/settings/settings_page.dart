@@ -1,154 +1,54 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
-import '../../core/constants/app_constants.dart';
-import '../../data/models/sentence_model.dart';
-import '../../providers/settings_provider.dart';
-import '../../providers/theme_provider.dart';
 import '../../widgets/shared/responsive_layout.dart';
+import 'widgets/appearance_section.dart';
+import 'widgets/data_backup_section.dart';
+import 'widgets/playback_sections.dart';
+import 'widgets/study_sections.dart';
 
 /// 设置主页面
 ///
-/// 外观、播放设置直接在页面内展开，关于本应用作为独立入口跳转到二级页。
-class SettingsPage extends ConsumerWidget {
+/// 只做「分组编排」，每组的具体交互落在 `widgets/*_section.dart`，
+/// 保证单文件体量可控（架构 D12）。分组顺序（PRD §5.5）：
+/// 外观 → 播放模式 → 播放倍速 → 学习与考试 → 导出 → 统计数据 → 数据备份
+/// → 关于本应用（「数据备份」是 v3.0.1 修订新增的迁移入口）。
+class SettingsPage extends StatelessWidget {
   const SettingsPage({super.key});
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final themeMode = ref.watch(themeProvider);
-    final settings = ref.watch(settingsProvider);
-
+  Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('设置'),
-      ),
+      appBar: AppBar(title: const Text('设置')),
       body: MaxWidthContent(
         horizontalPadding: 0,
         child: ListView(
           children: [
-            // ===== 外观：主题模式 =====
-            Padding(
-              padding: const EdgeInsets.fromLTRB(16, 16, 16, 8),
-              child: Text(
-                '外观',
-                style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                      color: Theme.of(context).colorScheme.primary,
-                      fontWeight: FontWeight.w600,
-                    ),
-              ),
-            ),
-            RadioGroup<ThemeModePreference>(
-              groupValue: themeMode,
-              onChanged: (value) {
-                if (value != null) {
-                  ref.read(themeProvider.notifier).setMode(value);
-                }
-              },
-              child: Column(
-                children: ThemeModePreference.values.map((mode) {
-                  return RadioListTile<ThemeModePreference>(
-                    value: mode,
-                    title: Text(mode.label),
-                    secondary: Icon(_getThemeIcon(mode)),
-                  );
-                }).toList(),
-              ),
-            ),
+            const AppearanceSection(),
             const Divider(height: 1),
-
-            // ===== 播放：播放模式 =====
-            Padding(
-              padding: const EdgeInsets.fromLTRB(16, 16, 16, 8),
-              child: Text(
-                '播放模式',
-                style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                      color: Theme.of(context).colorScheme.primary,
-                      fontWeight: FontWeight.w600,
-                    ),
-              ),
-            ),
-            RadioGroup<PlayMode>(
-              groupValue: settings.playMode,
-              onChanged: (value) {
-                if (value != null) {
-                  ref.read(settingsProvider.notifier).setPlayMode(value);
-                }
-              },
-              child: Column(
-                children: PlayMode.values.map((mode) {
-                  return RadioListTile<PlayMode>(
-                    value: mode,
-                    title: Text(mode.label),
-                    secondary: Icon(_getPlayModeIcon(mode)),
-                  );
-                }).toList(),
-              ),
-            ),
+            const PlaybackModeSection(),
             const Divider(height: 1),
-
-            // ===== 播放：播放倍速 =====
-            Padding(
-              padding: const EdgeInsets.fromLTRB(16, 16, 16, 8),
-              child: Text(
-                '播放倍速',
-                style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                      color: Theme.of(context).colorScheme.primary,
-                      fontWeight: FontWeight.w600,
-                    ),
-              ),
-            ),
-            RadioGroup<double>(
-              groupValue: settings.speed,
-              onChanged: (value) {
-                if (value != null) {
-                  ref.read(settingsProvider.notifier).setSpeed(value);
-                }
-              },
-              child: Column(
-                children: AppConstants.availableSpeeds.map((speed) {
-                  return RadioListTile<double>(
-                    value: speed,
-                    title: Text('${speed}x'),
-                    secondary: const Icon(Icons.speed),
-                  );
-                }).toList(),
-              ),
-            ),
+            const PlaybackSpeedSection(),
             const Divider(height: 1),
-
-            // ===== 关于本应用（入口） =====
+            const StudyExamSection(),
+            const Divider(height: 1),
+            const ExportScopeSection(),
+            const Divider(height: 1),
+            const StatsDataSection(),
+            const Divider(height: 1),
+            const DataBackupSection(),
+            const Divider(height: 1),
+            // 关于本应用入口（二级页，底部导航自动隐藏）
             ListTile(
               leading: const Icon(Icons.info_outline),
               title: const Text('关于本应用'),
               trailing: const Icon(Icons.chevron_right),
               onTap: () => context.push('/settings/about'),
             ),
+            const SizedBox(height: 24),
           ],
         ),
       ),
     );
-  }
-
-  IconData _getThemeIcon(ThemeModePreference mode) {
-    switch (mode) {
-      case ThemeModePreference.system:
-        return Icons.brightness_auto;
-      case ThemeModePreference.light:
-        return Icons.light_mode;
-      case ThemeModePreference.dark:
-        return Icons.dark_mode;
-    }
-  }
-
-  IconData _getPlayModeIcon(PlayMode mode) {
-    switch (mode) {
-      case PlayMode.autoNext:
-        return Icons.playlist_play;
-      case PlayMode.loopCurrent:
-        return Icons.repeat_one;
-      case PlayMode.pauseAfter:
-        return Icons.pause_circle_outline;
-    }
   }
 }
