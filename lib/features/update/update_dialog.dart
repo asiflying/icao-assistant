@@ -7,6 +7,11 @@ import 'package:url_launcher/url_launcher.dart';
 import '../../data/models/update_info.dart';
 import '../../services/apk_installer.dart';
 
+/// 解析实际下载地址：后端未开通 R2 时不会下发 download_url，只下发 pan_link。
+/// 回落到 pan_link 可保证「自动更新」在只有网盘/直链时依然可用。
+String resolveUpdateDownloadUrl(UpdateInfo info) =>
+    info.downloadUrl.isNotEmpty ? info.downloadUrl : info.panLink;
+
 /// 更新弹窗组件
 ///
 /// 展示新版本信息，提供三种更新方式：
@@ -146,6 +151,21 @@ class _UpdateDialogState extends ConsumerState<UpdateDialog> {
 
   /// 处理自动更新（下载 APK 并安装）
   Future<void> _handleAutoUpdate() async {
+    final url = resolveUpdateDownloadUrl(widget.updateInfo);
+    if (url.isEmpty) {
+      setState(() {
+        _downloading = false;
+        _statusText = '';
+      });
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+          content: Text('暂无下载地址，请稍后再试'),
+          duration: Duration(seconds: 3),
+        ),
+      );
+      return;
+    }
+
     setState(() {
       _downloading = true;
       _statusText = '准备下载...';
@@ -153,7 +173,7 @@ class _UpdateDialogState extends ConsumerState<UpdateDialog> {
     });
 
     final success = await ApkInstaller.downloadAndInstall(
-      widget.updateInfo.downloadUrl,
+      url,
       ref: ref,
       onProgress: (received, total) {
         if (total > 0) {
