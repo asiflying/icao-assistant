@@ -13,7 +13,7 @@ on:
 jobs:
   build-ios:
     name: 构建 iOS（未签名）
-    runs-on: macos-15
+    runs-on: macos-latest
     timeout-minutes: 45
 
     # pubspec.lock 里的包来自 pub.flutter-io.cn，这里保持同一个源，
