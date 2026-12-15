@@ -2,7 +2,7 @@ name: icao_assistant
 description: "阿思ICAO助手 - 航空英语听写练习应用"
 publish_to: 'none'
 
-version: 3.0.1+10
+version: 3.0.1-r2+11
 
 environment:
   sdk: ^3.12.2

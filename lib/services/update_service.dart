@@ -18,31 +18,49 @@ class VersionUtils {
 
   /// 比较两个版本号
   ///
-  /// [v1] 版本号 1（如 "1.0.0"）
-  /// [v2] 版本号 2（如 "1.1.0"）
+  /// [v1] 版本号 1（如 "1.0.0"、"3.0.1R2"）
+  /// [v2] 版本号 2（如 "1.1.0"、"3.0.1R2"）
+  ///
+  /// 支持可选的修订后缀 `R2` / `-r2`（同一主版本内的修订版，`3.0.1R2 > 3.0.1`，
+  /// `3.0.1R2 < 3.0.2`），并忽略 `+build` 构建号。
   ///
   /// Returns:
   /// - 负数：v1 < v2
   /// - 0：v1 == v2
   /// - 正数：v1 > v2
   static int compareVersions(String v1, String v2) {
-    // 去除 build number（+ 后面的部分）
-    final cleanV1 = v1.split('+').first.trim();
-    final cleanV2 = v2.split('+').first.trim();
-
-    final parts1 = cleanV1.split('.');
-    final parts2 = cleanV2.split('.');
-
-    // 取前 3 段比较（major.minor.patch）
-    final maxLen = 3;
-    for (var i = 0; i < maxLen; i++) {
-      final p1 = i < parts1.length ? int.tryParse(parts1[i]) ?? 0 : 0;
-      final p2 = i < parts2.length ? int.tryParse(parts2[i]) ?? 0 : 0;
-      if (p1 != p2) {
-        return p1.compareTo(p2);
+    final parsed1 = _parseVersion(v1);
+    final parsed2 = _parseVersion(v2);
+    for (var i = 0; i < 3; i++) {
+      if (parsed1.numbers[i] != parsed2.numbers[i]) {
+        return parsed1.numbers[i].compareTo(parsed2.numbers[i]);
       }
     }
-    return 0;
+    return parsed1.revision.compareTo(parsed2.revision);
+  }
+
+  /// 解析版本号：`x.y.z` + 可选 `R<n>` / `-r<n>` 修订后缀，忽略 `+build`
+  static ({List<int> numbers, int revision}) _parseVersion(String raw) {
+    final clean = raw.split('+').first.trim();
+    final match =
+        RegExp(r'^(\d+(?:\.\d+)*)(?:[-_]?[Rr](\d+))?$').firstMatch(clean);
+    if (match != null) {
+      final numbers =
+          match.group(1)!.split('.').map((part) => int.tryParse(part) ?? 0).toList();
+      while (numbers.length < 3) {
+        numbers.add(0);
+      }
+      final revision =
+          match.group(2) == null ? 0 : int.tryParse(match.group(2)!) ?? 0;
+      return (numbers: numbers.sublist(0, 3), revision: revision);
+    }
+    // 兜底：未知格式按旧的逐段解析逻辑（非数字段按 0 处理）
+    final parts = clean.split('.');
+    final numbers = <int>[];
+    for (var i = 0; i < 3; i++) {
+      numbers.add(i < parts.length ? int.tryParse(parts[i]) ?? 0 : 0);
+    }
+    return (numbers: numbers, revision: 0);
   }
 
   /// 判断是否需要更新

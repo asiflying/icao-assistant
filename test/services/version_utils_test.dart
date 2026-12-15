@@ -22,6 +22,21 @@ void main() {
       expect(VersionUtils.compareVersions('2.0.0', '1.0.0'), greaterThan(0));
       expect(VersionUtils.compareVersions('2.0.0', '1.9.9'), greaterThan(0));
     });
+
+    test('修订后缀 R2：同主版本内 R2 > 无后缀，R2 < 下一补丁', () {
+      expect(VersionUtils.compareVersions('3.0.1R2', '3.0.1'), greaterThan(0));
+      expect(VersionUtils.compareVersions('3.0.1', '3.0.1R2'), lessThan(0));
+      expect(VersionUtils.compareVersions('3.0.1R2', '3.0.1R2'), 0);
+      expect(VersionUtils.compareVersions('3.0.1R1', '3.0.1R2'), lessThan(0));
+      expect(VersionUtils.compareVersions('3.0.1R2', '3.0.2'), lessThan(0));
+      expect(VersionUtils.compareVersions('3.0.1R2', '3.1.0'), lessThan(0));
+    });
+
+    test('兼容 -r2 小写写法和 +build 后缀', () {
+      expect(VersionUtils.compareVersions('3.0.1-r2+11', '3.0.1R2'), 0);
+      expect(VersionUtils.compareVersions('3.0.1-r2+11', '3.0.1+10'), greaterThan(0));
+      expect(VersionUtils.compareVersions('3.0.1-r2+11', '3.0.1-r2+12'), 0);
+    });
   });
 
   group('VersionUtils.needsUpdate', () {
@@ -44,6 +59,13 @@ void main() {
     test('当前版本更高 → needsUpdate = false', () {
       expect(VersionUtils.needsUpdate('1.1.0', '1.0.0'), isFalse);
       expect(VersionUtils.needsUpdate('2.0.0', '1.9.9'), isFalse);
+    });
+
+    test('3.0.1 → 3.0.1R2 需要更新；同为 R2 不再更新', () {
+      expect(VersionUtils.needsUpdate('3.0.1', '3.0.1R2'), isTrue);
+      expect(VersionUtils.needsUpdate('3.0.1R2', '3.0.1R2'), isFalse);
+      expect(VersionUtils.needsUpdate('3.0.1R2', '3.0.2'), isTrue);
+      expect(VersionUtils.needsUpdate('3.0.1R2', '3.0.1'), isFalse);
     });
 
     test('忽略 build number → needsUpdate = false', () {

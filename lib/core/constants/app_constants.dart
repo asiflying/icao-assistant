@@ -66,6 +66,22 @@ class AppConstants {
   /// 考试日期（String: "yyyy-MM-dd"）
   static const String keyExamDate = 'exam_date';
 
+  /// 匿名设备标识（String: 随机十六进制串，仅用于考试日期每日上报去重）
+  ///
+  /// 不包含任何个人信息，也不参与用户数据备份。
+  static const String keyDeviceId = 'device_install_id';
+
+  /// 上次成功上报考试日期统计的本地日期（String: "yyyy-MM-dd"）
+  static const String keyExamReportDate = 'exam_report_date';
+
+  /// 上次成功上报的考试日期值（String: "yyyy-MM-dd"）
+  static const String keyExamReportExamDate = 'exam_report_exam_date';
+
+  /// 考前一日祝福弹窗已展示的日期（String: "yyyy-MM-dd"）
+  ///
+  /// 保证当天只弹一次；跨天后即使考试日期仍为「明天」（例如改期）可再次触发。
+  static const String keyExamBlessingShownDate = 'exam_blessing_shown_date';
+
   /// 复习阶段开始日（String: "yyyy-MM-dd"）
   static const String keyStageStart = 'stage_start';
 

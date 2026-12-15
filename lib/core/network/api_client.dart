@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/constants/app_constants.dart';
 import '../../data/models/announcement.dart';
 import '../../data/models/daily_quote.dart';
+import '../../data/models/exam_blessing.dart';
 import '../../data/models/update_info.dart';
 
 /// HTTP API 客户端封装
@@ -144,6 +145,56 @@ class ApiClient {
       return DailyQuote.fromJson(data);
     } catch (e) {
       return null;
+    }
+  }
+
+  /// 获取生效的考试祝福语列表（前台自定义，离线/失败返回空列表由调用方兜底）
+  Future<List<ExamBlessing>> getExamBlessings() async {
+    try {
+      final response = await _dio.get<Map<String, dynamic>>(
+        '/exam/blessings',
+        options: Options(
+          sendTimeout: const Duration(seconds: 4),
+          receiveTimeout: const Duration(seconds: 4),
+        ),
+      );
+      final code = response.data?['code'] as int? ?? 1;
+      if (code != 0) return const [];
+      final data = response.data?['data'];
+      if (data == null || data is! List) return const [];
+      return data
+          .whereType<Map<String, dynamic>>()
+          .map(ExamBlessing.fromJson)
+          .where((b) => b.content.trim().isNotEmpty)
+          .toList();
+    } catch (e) {
+      return const [];
+    }
+  }
+
+  /// 上报当前设置的考试日期（匿名设备标识 + yyyy-MM-dd，用于后台按日统计）
+  ///
+  /// Returns: true 上报成功，false 失败（调用方不落盘，下次启动重试）
+  Future<bool> reportExamDate({
+    required String deviceId,
+    required String examDate,
+  }) async {
+    try {
+      final response = await _dio.post<Map<String, dynamic>>(
+        '/exam/report',
+        data: {
+          'device_id': deviceId,
+          'exam_date': examDate,
+        },
+        options: Options(
+          sendTimeout: const Duration(seconds: 4),
+          receiveTimeout: const Duration(seconds: 4),
+        ),
+      );
+      final code = response.data?['code'] as int? ?? 1;
+      return code == 0;
+    } catch (e) {
+      return false;
     }
   }
 

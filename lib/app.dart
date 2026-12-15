@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:dynamic_color/dynamic_color.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -10,8 +12,10 @@ import './features/onboarding/onboarding_page.dart';
 import './features/terms/terms_page.dart';
 import './providers/clock_provider.dart';
 import './providers/stats_provider.dart';
+import './providers/study_settings_provider.dart';
 import './providers/theme_provider.dart';
 import './routing/app_router.dart';
+import './services/exam_service.dart';
 import './services/update_service.dart';
 
 /// 应用根 Widget
@@ -69,6 +73,7 @@ class _AppState extends ConsumerState<App> with WidgetsBindingObserver {
         // 回前台：计次 + 校准日期（跨零点后首页倒计时/日历立即正确）
         _recordLaunch();
         ref.read(clockProvider.notifier).refresh();
+        _scheduleExamTasks();
       case AppLifecycleState.paused:
       case AppLifecycleState.detached:
         // 立刻把内存中的统计落盘（最多丢 5 秒 -> 这里直接 0 丢）
@@ -97,6 +102,11 @@ class _AppState extends ConsumerState<App> with WidgetsBindingObserver {
         _initialized = true;
       });
 
+      // 考试日期每日上报 + 考前一日祝福（仅在条款已接受且引导已完成时）
+      if (accepted && onboardingDone) {
+        _scheduleExamTasks();
+      }
+
       // 条款已接受时，触发启动自动检查（仅一次）
       if (accepted && !_startupCheckTriggered) {
         _startupCheckTriggered = true;
@@ -114,6 +124,24 @@ class _AppState extends ConsumerState<App> with WidgetsBindingObserver {
   void _finishOnboarding() {
     if (!mounted) return;
     setState(() => _onboardingDone = true);
+    _scheduleExamTasks();
+  }
+
+  /// 安排考试相关任务：每日上报考试日期 + 考前一日祝福弹窗
+  ///
+  /// 仅在条款已接受且引导已完成时执行；多次调用由 [ExamService] 内部幂等去重。
+  void _scheduleExamTasks() {
+    if (!_termsAccepted || !_onboardingDone) return;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted || !_termsAccepted || !_onboardingDone) return;
+      unawaited(ExamService.syncReport(ref));
+      unawaited(
+        Future<void>.delayed(const Duration(milliseconds: 600), () async {
+          if (!mounted) return;
+          await ExamService.maybeShowEveBlessing(ref);
+        }),
+      );
+    });
   }
 
   /// 标记用户已接受条款并持久化
@@ -123,7 +151,8 @@ class _AppState extends ConsumerState<App> with WidgetsBindingObserver {
     if (mounted) {
       setState(() => _termsAccepted = true);
 
-      // 首次接受条款后，触发启动自动检查
+      // 首次接受条款后，安排考试任务 + 启动自动检查
+      _scheduleExamTasks();
       if (!_startupCheckTriggered) {
         _startupCheckTriggered = true;
         WidgetsBinding.instance.addPostFrameCallback((_) {
@@ -142,6 +171,18 @@ class _AppState extends ConsumerState<App> with WidgetsBindingObserver {
     // 只有「跟随系统」时才把系统动态色交给主题；选了预设/自定义则绕过动态色
     final useDynamicColor = themeSettings.seedMode == SeedMode.system;
     final seed = themeSettings.effectiveSeed;
+
+    // 考试日期变化（设置/修改）时立即上报最新考试日期（同日改期也会覆盖上报）
+    ref.listen(studySettingsProvider, (previous, next) {
+      if (previous?.examDate != next.examDate) {
+        unawaited(
+          Future<void>.delayed(
+            Duration.zero,
+            () => ExamService.syncReport(ref),
+          ),
+        );
+      }
+    });
 
     return DynamicColorBuilder(
       builder: (ColorScheme? lightDynamic, ColorScheme? darkDynamic) {
