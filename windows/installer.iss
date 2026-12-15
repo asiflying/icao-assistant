@@ -1,8 +1,8 @@
-; 阿思ICAO助手 v3.0.1R2 - Inno Setup Installer Script
+; 阿思ICAO助手 v3.1.0 - Inno Setup Installer Script
 ; 支持：全新安装 / 更新 / 修复(重装) / 卸载
 
 #define MyAppName "阿思ICAO助手"
-#define MyAppVersion "3.0.1R2"
+#define MyAppVersion "3.1.0"
 #define MyAppPublisher "AsiFlying"
 #define MyAppURL "https://github.com/asiflying/icao-assistant"
 #define MyAppExeName "icao_assistant.exe"
@@ -38,7 +38,7 @@ UninstallDisplayIcon={app}\{#MyAppExeName}
 UninstallDisplayName={#MyAppName}
 VersionInfoCompany={#MyAppPublisher}
 VersionInfoDescription={#MyAppName} 安装程序
-VersionInfoVersion=3.0.1.0
+VersionInfoVersion=3.1.0.0
 
 [Languages]
 Name: "chinesesimplified"; MessagesFile: "compiler:Languages\ChineseSimplified.isl"

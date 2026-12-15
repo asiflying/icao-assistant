@@ -22,7 +22,7 @@ android {
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
-        // pubspec 里用 semver 合法的 3.0.1-r2，Android 展示为 3.0.1R2
+        // pubspec 的版本号可能是 3.0.1-r2 这种 R 修订形式，Android 展示为 3.0.1R2
         versionName = flutter.versionName.replace("-r", "R")
     }
 

@@ -8,19 +8,19 @@ import 'support/repo_files.dart';
 /// 版本号散落在 4 处（pubspec / installer / 关于页 / 备份文件头），
 /// 任一处漏改都会导致"装完显示的版本不对"或"备份被判为不兼容"。
 void main() {
-  test('pubspec.yaml = 3.0.1-r2+11（Android 展示 3.0.1R2）', () {
+  test('pubspec.yaml = 3.1.0+12', () {
     final pubspec = RepoFiles.read('pubspec.yaml');
     final match = RegExp(r'^version:\s*(\S+)$', multiLine: true).firstMatch(pubspec);
     expect(match, isNotNull, reason: 'pubspec 里必须有 version 行');
-    expect(match!.group(1), '3.0.1-r2+11');
+    expect(match!.group(1), '3.1.0+12');
   });
 
-  test('windows/installer.iss 的 MyAppVersion = 3.0.1R2', () {
+  test('windows/installer.iss 的 MyAppVersion = 3.1.0', () {
     final iss = RepoFiles.read('windows/installer.iss');
     final match =
         RegExp(r'#define\s+MyAppVersion\s+"([^"]+)"').firstMatch(iss);
     expect(match, isNotNull);
-    expect(match!.group(1), '3.0.1R2');
+    expect(match!.group(1), '3.1.0');
     expect(iss.contains('OutputBaseFilename=阿思ICAO助手_v{#MyAppVersion}_setup'), isTrue);
   });
 
@@ -35,7 +35,7 @@ void main() {
     expect(RegExp(r"'2\.[0-9]+\.[0-9]+'").hasMatch(about), isFalse);
   });
 
-  test('Android versionName 将 3.0.1-r2 展示为 3.0.1R2', () {
+  test('Android versionName 读取 flutter.versionName（保留 -r 兼容处理）', () {
     final gradle = RepoFiles.read('android/app/build.gradle.kts');
     expect(
       gradle.contains('versionName = flutter.versionName.replace("-r", "R")'),
@@ -44,7 +44,7 @@ void main() {
   });
 
   test('备份文件头版本与 pubspec 主版本一致（否则跨版本导入会误判）', () {
-    expect(DataBackupService.appVersion, '3.0.1R2');
+    expect(DataBackupService.appVersion, '3.1.0');
     expect(DataBackupService.schemaVersion, 1);
     expect(DataBackupService.appTag, 'icao_assistant');
   });
