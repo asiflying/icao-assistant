@@ -75,6 +75,12 @@ void main() {
       expect(VersionUtils.needsUpdate('3.1.0', '3.0.1R2'), isFalse);
     });
 
+    test('3.1.0 → 3.2.1 需要更新；同为 3.2.1 不再更新', () {
+      expect(VersionUtils.needsUpdate('3.1.0', '3.2.1'), isTrue);
+      expect(VersionUtils.needsUpdate('3.2.1', '3.2.1'), isFalse);
+      expect(VersionUtils.needsUpdate('3.2.1', '3.1.0'), isFalse);
+    });
+
     test('忽略 build number → needsUpdate = false', () {
       // build number 不参与比较
       expect(VersionUtils.needsUpdate('1.0.0+1', '1.0.0+2'), isFalse);

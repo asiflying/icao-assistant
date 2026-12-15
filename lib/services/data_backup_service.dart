@@ -26,8 +26,8 @@ class DataBackupService {
   /// 备份文件标识（防止把其他 App 的 JSON 误当成本应用备份）
   static const String appTag = 'icao_assistant';
 
-  /// 写入备份文件的版本号（与 `pubspec.yaml` 的 `3.1.0+12` 主版本保持一致）
-  static const String appVersion = '3.1.0';
+  /// 写入备份文件的版本号（与 `pubspec.yaml` 的 `3.2.1+13` 主版本保持一致）
+  static const String appVersion = '3.2.1';
 
   /// 目录解析器（测试注入临时目录；生产走 [ExportService.resolveDirectory]）
   final Future<Directory> Function() _resolveDirectory;

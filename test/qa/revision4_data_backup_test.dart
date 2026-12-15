@@ -78,7 +78,7 @@ void main() {
         jsonDecode(await File(export.path!).readAsString()) as Map<String, dynamic>;
     expect(doc['schema'], 1);
     expect(doc['app'], 'icao_assistant');
-    expect(doc['version'], '3.1.0');
+    expect(doc['version'], '3.2.1');
     expect(doc['exportedAt'], isA<String>());
     final prefsPayload = doc['prefs'] as Map<String, dynamic>;
 

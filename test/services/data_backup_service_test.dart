@@ -55,7 +55,7 @@ void main() {
     final doc = jsonDecode(await file.readAsString()) as Map<String, dynamic>;
     expect(doc['schema'], 1);
     expect(doc['app'], 'icao_assistant');
-    expect(doc['version'], '3.1.0');
+    expect(doc['version'], '3.2.1');
     expect(doc['exportedAt'], isA<String>());
     final prefsJson = doc['prefs'] as Map<String, dynamic>;
     expect(prefsJson.containsKey(AppConstants.keyTermsAccepted), isFalse);

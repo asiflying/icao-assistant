@@ -6,6 +6,7 @@ import '../../data/models/announcement.dart';
 import '../../data/models/daily_quote.dart';
 import '../../data/models/exam_blessing.dart';
 import '../../data/models/update_info.dart';
+import '../../services/multi_part_downloader.dart';
 
 /// HTTP API 客户端封装
 ///
@@ -228,14 +229,24 @@ class ApiClient {
     );
 
     try {
-      await downloadDio.download(
+      // 优先多线程 Range 分片下载（单连接在跨境链路上易被限速）
+      final usedMultiPart = await MultiPartDownloader.download(
         fullUrl,
         savePath,
-        onReceiveProgress: onProgress,
-        options: Options(
-          receiveDataWhenStatusError: true,
-        ),
+        onProgress: onProgress,
+        dio: downloadDio,
       );
+      if (!usedMultiPart) {
+        // 小文件 / 不支持 Range / 分片失败 → 回退单连接整包下载
+        await downloadDio.download(
+          fullUrl,
+          savePath,
+          onReceiveProgress: onProgress,
+          options: Options(
+            receiveDataWhenStatusError: true,
+          ),
+        );
+      }
     } finally {
       downloadDio.close();
     }
